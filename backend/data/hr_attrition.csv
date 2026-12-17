@@ -1,0 +1,1201 @@
+employee_id,department,job_role,job_level,age,gender,tenure_years,monthly_income,overtime,work_life_balance,job_satisfaction,environment_satisfaction,distance_from_home,remote_days_per_week,years_since_last_promotion,training_hours,manager_rating,years_in_current_role,attrition
+EMP-1001,Marketing,Content Strategist,Senior,32,Male,8.3,9619,No,3,3,1,16,0,0.5,25,3,3.2,No
+EMP-1002,Product,Product Analyst,Senior,37,Male,4.4,12362,No,3,4,3,9,1,4.4,45,5,4.0,No
+EMP-1003,Operations,Operations Specialist,Lead,27,Female,8.2,12098,No,2,3,2,17,1,3.8,27,4,5.0,No
+EMP-1004,Customer Success,Support Lead,Senior,40,Male,2.7,11324,No,3,1,2,23,0,2.7,12,3,2.0,Yes
+EMP-1005,Engineering,QA Engineer,Junior,32,Female,3.7,5835,Yes,3,4,3,20,3,3.7,18,3,2.2,No
+EMP-1006,Finance,FP&A Manager,Junior,25,Male,2.6,4327,Yes,3,2,3,29,1,2.6,49,4,2.2,No
+EMP-1007,Marketing,Content Strategist,Senior,37,Male,5.9,9645,Yes,1,2,3,20,3,3.3,46,2,4.1,Yes
+EMP-1008,Marketing,Product Marketing Mgr,Mid,32,Female,1.2,5953,No,3,1,4,6,2,1.2,35,3,1.0,Yes
+EMP-1009,Engineering,Platform Engineer,Mid,26,Female,4.9,9272,Yes,1,2,4,2,2,0.8,9,3,2.3,Yes
+EMP-1010,Product,Group PM,Mid,31,Male,2.3,6193,No,3,2,3,3,2,0.5,32,4,1.1,No
+EMP-1011,Sales,Account Executive,Senior,30,Female,4.2,8379,No,1,2,4,14,3,0.1,33,3,2.6,No
+EMP-1012,Finance,Financial Analyst,Lead,35,Male,10.9,14122,No,2,3,1,13,1,1.9,28,3,3.8,No
+EMP-1013,Customer Success,Onboarding Specialist,Senior,39,Male,5.3,10124,Yes,2,3,2,6,2,0.5,21,5,4.1,No
+EMP-1014,Operations,Supply Analyst,Mid,33,Male,4.1,7656,No,4,4,3,7,3,1.5,24,2,2.2,No
+EMP-1015,Product,Product Analyst,Mid,26,Female,3.9,9261,No,1,1,3,3,3,1.0,20,4,2.7,Yes
+EMP-1016,Engineering,Platform Engineer,Mid,26,Male,6.0,9178,No,3,2,3,8,1,2.2,14,2,2.4,No
+EMP-1017,Customer Success,Support Lead,Mid,26,Male,5.1,6579,Yes,3,3,3,24,0,0.2,44,4,2.3,No
+EMP-1018,Engineering,Platform Engineer,Senior,37,Female,4.8,12978,No,4,1,4,23,3,2.3,39,3,3.5,No
+EMP-1019,Operations,Supply Analyst,Senior,30,Female,4.5,8132,Yes,3,2,2,9,2,0.1,25,3,2.4,No
+EMP-1020,Customer Success,Support Lead,Junior,27,Female,2.9,3336,Yes,1,3,4,19,2,0.8,32,3,1.4,Yes
+EMP-1021,Marketing,Content Strategist,Junior,28,Female,2.5,4774,No,2,4,3,39,3,2.5,33,5,1.2,Yes
+EMP-1022,Sales,Enterprise AE,Junior,25,Male,1.0,3955,Yes,2,2,3,11,0,0.5,56,3,0.5,No
+EMP-1023,Finance,FP&A Manager,Lead,43,Male,5.8,13819,Yes,2,3,2,9,2,4.0,38,1,4.2,Yes
+EMP-1024,Operations,Program Coordinator,Senior,33,Male,3.2,9334,No,4,3,2,8,2,3.2,38,1,1.4,No
+EMP-1025,Marketing,Content Strategist,Junior,24,Female,2.3,4653,No,4,4,3,18,5,0.7,28,4,1.3,No
+EMP-1026,Engineering,Platform Engineer,Lead,34,Female,6.7,17410,Yes,4,2,3,9,3,2.3,23,4,5.1,No
+EMP-1027,Product,Product Manager,Mid,34,Female,3.2,8625,Yes,2,3,3,10,2,0.1,45,3,2.1,No
+EMP-1028,Engineering,QA Engineer,Mid,26,Male,3.1,8374,Yes,3,3,2,17,3,3.1,36,3,2.2,Yes
+EMP-1029,Engineering,Engineering Lead,Manager,43,Male,5.3,16621,No,3,2,3,12,3,0.5,18,4,2.7,No
+EMP-1030,Customer Success,Onboarding Specialist,Junior,25,Female,2.1,4275,Yes,1,3,3,21,1,2.1,33,3,1.9,Yes
+EMP-1031,Marketing,Content Strategist,Junior,21,Male,8.7,4709,No,2,3,4,7,2,1.4,38,2,5.2,No
+EMP-1032,Finance,Financial Analyst,Senior,31,Female,9.5,11359,No,2,2,3,17,0,0.4,4,3,5.0,No
+EMP-1033,Sales,Sales Development Rep,Junior,31,Female,7.8,6700,Yes,1,3,3,10,0,0.6,17,3,7.0,Yes
+EMP-1034,Sales,Account Executive,Senior,35,Female,4.8,10317,Yes,3,3,3,30,2,4.8,32,5,3.6,No
+EMP-1035,Product,Group PM,Junior,21,Non-binary,1.6,5384,Yes,3,4,3,2,2,1.4,5,4,1.1,No
+EMP-1036,Engineering,QA Engineer,Junior,26,Male,4.7,5182,Yes,1,1,3,11,3,3.8,7,2,4.1,Yes
+EMP-1037,Engineering,Software Engineer,Junior,24,Male,2.1,6052,Yes,3,3,2,28,2,2.0,25,4,0.8,Yes
+EMP-1038,Product,Product Manager,Mid,45,Female,5.7,8959,No,2,2,4,26,4,3.2,34,3,4.9,Yes
+EMP-1039,Engineering,Engineering Lead,Junior,26,Female,1.6,5832,No,2,3,3,4,3,0.5,34,5,1.2,Yes
+EMP-1040,Customer Success,Support Lead,Junior,23,Male,3.4,4437,No,1,3,3,24,2,1.5,47,3,1.9,Yes
+EMP-1041,Product,Group PM,Lead,44,Female,7.6,17094,No,3,3,3,7,2,1.7,29,5,3.8,No
+EMP-1042,Operations,Operations Specialist,Mid,21,Male,2.8,7502,No,3,3,3,8,4,1.3,24,5,1.2,No
+EMP-1043,Customer Success,Customer Success Mgr,Mid,29,Male,2.8,6584,Yes,3,2,2,27,1,1.3,12,5,2.6,No
+EMP-1044,Sales,Account Executive,Junior,34,Female,0.8,4419,Yes,4,2,2,11,2,0.8,23,1,0.3,Yes
+EMP-1045,Operations,Program Coordinator,Mid,28,Male,2.3,7140,No,2,3,2,3,1,2.3,36,4,1.2,Yes
+EMP-1046,Marketing,Product Marketing Mgr,Mid,21,Non-binary,3.9,6181,No,3,1,2,5,1,1.9,37,4,3.0,No
+EMP-1047,Sales,Sales Manager,Senior,32,Male,5.1,9277,No,2,4,1,15,2,0.2,31,3,4.0,Yes
+EMP-1048,Sales,Account Executive,Junior,32,Male,3.9,4724,No,2,3,3,11,1,0.5,35,3,1.7,Yes
+EMP-1049,Customer Success,Customer Success Mgr,Lead,40,Male,2.7,9005,No,3,4,2,11,0,2.0,43,4,2.3,No
+EMP-1050,Engineering,Engineering Lead,Manager,37,Female,4.5,19016,Yes,1,2,4,21,2,0.2,29,5,3.0,No
+EMP-1051,Engineering,Engineering Lead,Junior,22,Male,0.9,4659,Yes,2,3,4,18,1,0.5,44,4,0.8,Yes
+EMP-1052,Engineering,QA Engineer,Junior,22,Female,3.1,5185,No,2,1,2,11,5,1.3,19,3,1.2,No
+EMP-1053,Marketing,Growth Marketer,Junior,27,Male,0.7,4268,No,2,4,3,26,3,0.7,27,4,0.3,No
+EMP-1054,Customer Success,Customer Success Mgr,Senior,40,Male,2.6,8942,No,4,3,3,21,0,1.3,22,2,1.9,No
+EMP-1055,Customer Success,Customer Success Mgr,Junior,30,Male,4.4,4225,No,2,3,4,17,2,0.1,38,3,1.9,No
+EMP-1056,Marketing,Product Marketing Mgr,Lead,40,Male,3.8,12295,No,3,3,3,10,3,0.4,16,4,2.5,No
+EMP-1057,Product,Group PM,Senior,28,Male,7.7,11847,No,4,2,3,29,3,4.0,24,4,2.8,No
+EMP-1058,Customer Success,Onboarding Specialist,Lead,32,Female,6.0,11447,No,3,3,2,11,2,1.1,6,4,4.9,No
+EMP-1059,Engineering,Platform Engineer,Mid,31,Female,2.8,7382,Yes,3,4,4,11,0,2.8,35,3,2.5,No
+EMP-1060,Engineering,Engineering Lead,Manager,35,Female,7.3,20547,No,4,1,2,39,1,0.3,43,3,6.2,No
+EMP-1061,Customer Success,Customer Success Mgr,Junior,24,Male,2.3,3167,No,2,4,4,7,2,2.3,39,4,2.1,No
+EMP-1062,Product,Group PM,Mid,30,Female,4.9,7892,No,2,4,2,7,3,0.9,38,2,4.4,Yes
+EMP-1063,Customer Success,Support Lead,Mid,24,Female,2.2,5941,Yes,2,4,3,12,2,0.9,38,5,1.4,No
+EMP-1064,Marketing,Product Marketing Mgr,Manager,36,Male,7.5,16001,No,3,4,3,6,0,4.9,36,5,4.4,No
+EMP-1065,Customer Success,Support Lead,Senior,34,Female,2.3,7305,Yes,3,2,1,6,3,2.3,35,5,2.0,Yes
+EMP-1066,Customer Success,Onboarding Specialist,Lead,40,Female,3.2,10802,Yes,1,3,2,38,1,3.2,36,5,2.9,Yes
+EMP-1067,Customer Success,Onboarding Specialist,Junior,30,Female,1.3,4104,No,3,1,2,12,2,1.3,20,3,1.2,No
+EMP-1068,Sales,Sales Development Rep,Manager,44,Female,4.1,16512,No,3,3,3,18,0,2.5,26,3,3.3,No
+EMP-1069,Engineering,Engineering Lead,Mid,29,Male,4.0,8653,No,4,2,3,4,3,4.0,29,4,1.9,No
+EMP-1070,Product,Product Analyst,Mid,26,Female,3.3,6741,No,2,4,2,6,5,0.2,24,3,3.0,No
+EMP-1071,Engineering,Software Engineer,Manager,36,Female,6.7,16944,No,2,2,3,42,1,1.6,9,4,6.2,No
+EMP-1072,Sales,Sales Manager,Mid,27,Non-binary,6.2,8165,Yes,3,2,1,6,2,1.5,13,2,4.6,No
+EMP-1073,Operations,Operations Specialist,Mid,31,Male,1.4,5424,No,3,1,3,18,2,0.6,31,5,1.2,No
+EMP-1074,Sales,Enterprise AE,Senior,36,Male,7.5,10494,Yes,1,3,4,1,0,0.7,39,3,5.2,No
+EMP-1075,Engineering,Software Engineer,Junior,21,Male,2.3,5407,No,1,2,4,4,1,1.7,28,4,2.1,Yes
+EMP-1076,Sales,Enterprise AE,Mid,25,Male,8.4,7314,Yes,2,2,4,11,2,0.1,61,3,3.4,No
+EMP-1077,Sales,Sales Development Rep,Junior,30,Female,1.5,6012,No,3,2,2,26,0,1.5,17,4,1.3,Yes
+EMP-1078,Customer Success,Onboarding Specialist,Junior,25,Male,0.6,3896,No,3,2,2,14,0,0.2,33,5,0.2,Yes
+EMP-1079,Customer Success,Support Lead,Lead,32,Male,6.1,12772,No,4,4,4,12,3,0.5,43,3,3.4,No
+EMP-1080,Marketing,Product Marketing Mgr,Senior,45,Female,5.4,9079,No,2,3,2,22,3,1.7,41,3,2.3,No
+EMP-1081,Customer Success,Onboarding Specialist,Mid,29,Female,1.8,6643,Yes,1,2,1,16,2,0.6,36,2,1.1,Yes
+EMP-1082,Sales,Sales Manager,Mid,31,Female,1.9,7528,No,3,2,2,3,2,1.9,41,4,0.9,No
+EMP-1083,Operations,Supply Analyst,Mid,31,Male,5.2,6325,No,4,1,3,14,1,1.7,29,4,4.8,No
+EMP-1084,Engineering,Software Engineer,Senior,32,Male,4.9,11791,No,2,2,3,10,3,2.0,48,4,3.4,No
+EMP-1085,Engineering,Software Engineer,Manager,38,Male,4.5,15440,No,3,1,4,12,0,0.1,43,1,4.0,No
+EMP-1086,Engineering,Software Engineer,Manager,51,Female,6.1,15361,No,2,1,2,9,2,5.8,18,1,3.2,No
+EMP-1087,Marketing,Product Marketing Mgr,Mid,34,Female,3.8,7782,No,2,1,2,14,3,1.3,32,5,1.4,No
+EMP-1088,Product,Product Analyst,Mid,33,Female,2.0,7155,No,4,2,3,19,5,0.5,9,4,1.6,No
+EMP-1089,Engineering,Platform Engineer,Mid,32,Male,5.4,6064,No,1,3,4,5,2,0.8,46,2,4.2,No
+EMP-1090,Product,Product Designer,Senior,29,Male,5.6,13934,No,1,1,2,8,5,3.8,31,2,3.8,No
+EMP-1091,Engineering,Engineering Lead,Mid,35,Male,3.3,7423,No,3,3,4,21,3,3.3,44,2,2.8,No
+EMP-1092,Customer Success,Onboarding Specialist,Senior,30,Male,6.0,9195,Yes,2,3,3,23,1,1.6,27,4,5.1,Yes
+EMP-1093,Product,Product Manager,Senior,35,Male,9.9,14826,Yes,2,4,4,35,2,0.5,6,4,7.0,No
+EMP-1094,Sales,Account Executive,Mid,22,Non-binary,1.9,6700,Yes,2,2,4,14,0,0.3,60,4,1.8,No
+EMP-1095,Sales,Sales Development Rep,Mid,21,Male,2.8,6798,No,2,4,3,8,2,0.0,30,4,2.2,No
+EMP-1096,Customer Success,Onboarding Specialist,Mid,30,Female,2.9,5439,No,3,4,3,8,0,1.1,16,4,2.2,No
+EMP-1097,Sales,Sales Manager,Junior,21,Female,4.4,3857,Yes,2,4,2,14,1,4.4,42,3,2.5,Yes
+EMP-1098,Engineering,QA Engineer,Junior,21,Female,1.7,5244,No,1,4,4,6,1,1.7,52,3,0.6,No
+EMP-1099,Engineering,Engineering Lead,Senior,36,Female,5.8,12589,No,3,1,4,33,5,0.5,26,3,2.9,No
+EMP-1100,Finance,Accounting Specialist,Mid,39,Female,2.5,7585,No,2,4,3,9,1,1.9,27,5,2.0,No
+EMP-1101,Operations,Supply Analyst,Junior,31,Male,1.1,3987,No,4,4,2,30,1,1.1,31,3,0.9,No
+EMP-1102,Customer Success,Onboarding Specialist,Senior,33,Female,4.3,9210,No,4,2,4,6,1,1.4,15,3,2.4,No
+EMP-1103,Sales,Enterprise AE,Senior,34,Male,3.3,7655,No,4,2,4,12,0,2.3,20,4,2.4,No
+EMP-1104,Finance,FP&A Manager,Mid,33,Male,3.6,7882,Yes,1,4,3,11,1,0.4,49,2,1.7,No
+EMP-1105,Marketing,Growth Marketer,Lead,43,Male,5.5,13035,No,2,2,4,4,3,3.1,26,3,2.8,No
+EMP-1106,Marketing,Content Strategist,Manager,39,Male,3.2,17434,No,4,4,3,11,3,3.2,18,4,2.9,No
+EMP-1107,Product,Product Designer,Senior,34,Female,3.5,11074,No,3,3,3,16,2,0.1,23,5,2.1,No
+EMP-1108,Sales,Sales Manager,Senior,35,Male,4.3,8873,Yes,3,3,3,2,3,2.5,41,2,2.1,Yes
+EMP-1109,Engineering,Engineering Lead,Junior,27,Female,4.5,5606,No,4,1,1,20,0,2.1,4,3,2.9,No
+EMP-1110,Operations,Supply Analyst,Manager,40,Male,6.6,13807,Yes,2,3,3,17,3,0.2,31,5,3.8,No
+EMP-1111,Product,Group PM,Mid,28,Female,2.1,8080,No,1,3,3,13,0,1.8,58,4,1.7,No
+EMP-1112,Engineering,QA Engineer,Manager,47,Female,4.8,17450,No,3,4,1,23,4,0.8,52,4,4.5,No
+EMP-1113,Sales,Account Executive,Senior,39,Male,5.1,8617,No,3,2,2,24,3,3.7,35,3,3.6,Yes
+EMP-1114,Customer Success,Onboarding Specialist,Junior,27,Male,2.2,3398,No,2,1,3,55,3,2.2,44,2,1.6,Yes
+EMP-1115,Engineering,Engineering Lead,Junior,33,Female,1.5,5498,No,3,2,4,4,0,1.5,44,3,0.9,No
+EMP-1116,Operations,Operations Specialist,Senior,32,Male,4.1,10910,No,3,1,4,36,1,1.8,26,3,2.8,No
+EMP-1117,Marketing,Growth Marketer,Senior,41,Female,4.9,10003,No,2,4,2,27,4,0.1,39,4,2.7,No
+EMP-1118,Marketing,Growth Marketer,Junior,27,Male,1.3,4865,No,2,1,4,17,2,0.1,49,4,0.5,No
+EMP-1119,Product,Group PM,Senior,49,Female,5.4,12849,No,3,2,2,6,2,0.2,13,4,4.7,No
+EMP-1120,Customer Success,Onboarding Specialist,Lead,33,Female,4.9,12238,Yes,3,4,2,10,1,1.0,35,2,3.0,No
+EMP-1121,Customer Success,Support Lead,Mid,26,Female,4.6,5941,No,4,2,3,9,0,4.1,32,3,3.0,No
+EMP-1122,Customer Success,Support Lead,Mid,31,Female,3.2,6566,Yes,2,2,3,12,1,1.1,29,4,1.3,Yes
+EMP-1123,Engineering,QA Engineer,Junior,27,Female,7.5,6813,No,4,3,4,22,0,0.1,28,2,6.4,No
+EMP-1124,Sales,Enterprise AE,Lead,47,Female,5.4,13859,No,3,3,2,32,2,4.2,31,2,2.4,No
+EMP-1125,Engineering,Platform Engineer,Mid,26,Female,4.9,9220,Yes,2,4,2,43,2,4.5,32,3,2.9,Yes
+EMP-1126,Product,Product Manager,Lead,42,Female,5.9,13938,No,2,3,3,10,1,0.2,41,2,5.0,No
+EMP-1127,Sales,Sales Development Rep,Mid,34,Male,3.0,6791,No,1,2,1,15,0,1.7,34,2,1.9,Yes
+EMP-1128,Engineering,QA Engineer,Senior,37,Female,4.6,11636,No,3,3,2,7,5,1.0,26,3,4.2,No
+EMP-1129,Engineering,Software Engineer,Mid,25,Male,2.4,8025,Yes,1,4,2,27,3,2.0,18,5,1.1,Yes
+EMP-1130,Customer Success,Customer Success Mgr,Junior,31,Male,7.2,5283,Yes,2,2,2,18,2,5.8,22,1,5.6,Yes
+EMP-1131,Engineering,Software Engineer,Senior,40,Female,5.1,8557,No,4,3,3,12,3,0.7,31,3,4.8,No
+EMP-1132,Finance,FP&A Manager,Mid,32,Male,2.1,7287,No,2,3,2,4,2,2.1,20,3,1.4,Yes
+EMP-1133,Customer Success,Support Lead,Mid,30,Female,6.8,6785,No,4,3,3,16,1,1.8,39,3,5.2,Yes
+EMP-1134,Sales,Sales Manager,Manager,42,Female,4.8,12383,Yes,3,3,3,17,2,1.9,33,3,2.8,No
+EMP-1135,Customer Success,Onboarding Specialist,Manager,41,Male,7.1,15327,No,4,1,3,3,0,1.8,42,1,5.7,No
+EMP-1136,Engineering,QA Engineer,Lead,41,Male,2.8,13306,No,2,3,3,5,3,2.0,20,1,2.5,No
+EMP-1137,Finance,FP&A Manager,Junior,25,Male,5.4,4963,No,3,1,3,15,0,0.6,18,3,4.2,Yes
+EMP-1138,Product,Product Analyst,Senior,30,Female,5.0,13897,Yes,3,3,4,41,4,1.0,42,5,4.6,No
+EMP-1139,Marketing,Growth Marketer,Lead,33,Male,3.4,13794,No,4,3,2,29,2,3.4,30,3,2.4,No
+EMP-1140,Engineering,Platform Engineer,Mid,26,Female,4.1,8912,No,2,2,4,12,1,0.8,26,3,2.9,No
+EMP-1141,Product,Product Analyst,Junior,26,Female,6.7,5870,No,2,1,1,10,3,6.2,36,5,3.6,No
+EMP-1142,Product,Product Designer,Lead,38,Female,3.8,13923,Yes,4,4,3,8,0,0.9,36,4,2.9,No
+EMP-1143,Finance,FP&A Manager,Mid,30,Non-binary,2.4,9055,Yes,1,2,3,7,1,1.7,13,4,2.1,No
+EMP-1144,Customer Success,Support Lead,Senior,36,Female,3.8,9979,No,3,2,2,11,3,2.9,45,3,2.8,No
+EMP-1145,Product,Product Manager,Manager,38,Male,5.2,15251,No,1,1,1,49,3,5.2,23,5,2.5,No
+EMP-1146,Sales,Enterprise AE,Senior,41,Male,6.4,8645,No,1,3,1,10,2,0.2,48,4,4.3,No
+EMP-1147,Sales,Sales Development Rep,Mid,28,Male,4.3,7616,Yes,2,2,1,14,1,4.0,12,4,3.5,Yes
+EMP-1148,Product,Product Analyst,Mid,27,Male,3.0,7760,No,3,4,3,5,2,2.2,32,4,2.7,No
+EMP-1149,Product,Product Designer,Mid,31,Male,3.9,6583,No,3,3,2,20,0,1.3,26,3,1.7,No
+EMP-1150,Engineering,Platform Engineer,Junior,21,Female,7.4,6246,No,3,1,4,13,3,1.4,4,5,3.2,Yes
+EMP-1151,Operations,Operations Specialist,Lead,34,Female,6.1,11987,Yes,3,3,4,10,2,0.3,36,5,3.6,No
+EMP-1152,Operations,Operations Specialist,Lead,42,Male,4.5,12800,No,4,2,2,6,0,0.5,5,4,1.9,No
+EMP-1153,Engineering,Engineering Lead,Mid,21,Female,2.9,8584,No,2,1,2,7,0,0.5,24,3,2.7,Yes
+EMP-1154,Customer Success,Customer Success Mgr,Mid,34,Female,3.8,6015,No,2,3,3,9,0,0.8,41,4,2.3,No
+EMP-1155,Engineering,Platform Engineer,Lead,45,Female,6.9,16897,No,2,2,4,10,1,2.4,22,3,4.6,No
+EMP-1156,Customer Success,Customer Success Mgr,Junior,23,Female,1.6,3930,Yes,2,4,3,6,0,1.6,17,3,0.8,No
+EMP-1157,Sales,Account Executive,Mid,30,Female,5.1,6860,No,2,3,1,13,1,3.2,38,2,3.2,Yes
+EMP-1158,Customer Success,Onboarding Specialist,Mid,34,Female,3.1,5995,No,3,2,4,16,1,3.1,25,4,2.9,Yes
+EMP-1159,Marketing,Product Marketing Mgr,Senior,32,Male,4.2,11110,No,3,4,3,23,2,1.2,23,5,2.7,No
+EMP-1160,Marketing,Product Marketing Mgr,Junior,29,Female,11.3,5118,No,3,3,2,39,1,7.1,43,2,4.0,Yes
+EMP-1161,Engineering,Platform Engineer,Senior,31,Non-binary,5.6,14000,Yes,4,2,4,2,2,0.0,14,4,2.8,No
+EMP-1162,Operations,Supply Analyst,Mid,27,Non-binary,2.5,7857,No,3,3,4,18,3,2.5,22,5,2.3,No
+EMP-1163,Sales,Sales Manager,Senior,30,Female,5.0,9235,No,3,4,3,11,0,2.1,38,2,4.7,Yes
+EMP-1164,Engineering,Software Engineer,Junior,27,Male,5.0,3697,Yes,1,3,2,2,2,0.3,13,3,2.4,No
+EMP-1165,Customer Success,Support Lead,Mid,34,Male,4.8,7437,Yes,3,3,3,8,1,4.7,49,3,3.5,Yes
+EMP-1166,Sales,Account Executive,Mid,28,Male,1.2,6448,Yes,2,3,2,21,0,1.2,25,4,0.5,Yes
+EMP-1167,Operations,Operations Specialist,Junior,21,Female,2.6,3903,No,4,2,3,19,1,2.6,38,3,1.8,No
+EMP-1168,Marketing,Content Strategist,Junior,21,Female,3.6,4304,No,3,2,2,15,2,0.4,38,2,1.5,No
+EMP-1169,Sales,Account Executive,Junior,27,Female,3.4,4475,Yes,1,3,3,8,1,0.5,26,3,2.9,Yes
+EMP-1170,Finance,FP&A Manager,Mid,37,Male,2.6,8471,No,2,4,3,33,3,1.3,22,3,2.4,No
+EMP-1171,Sales,Sales Manager,Junior,27,Non-binary,4.2,4872,No,3,3,4,5,3,0.3,27,1,1.9,No
+EMP-1172,Product,Product Designer,Manager,39,Male,7.9,20286,No,4,1,4,10,2,1.3,37,4,5.0,No
+EMP-1173,Sales,Sales Manager,Mid,32,Male,1.4,7150,No,2,3,1,12,1,1.4,16,1,0.6,Yes
+EMP-1174,Finance,FP&A Manager,Lead,37,Non-binary,2.8,12690,No,2,1,2,13,4,0.7,14,4,1.5,No
+EMP-1175,Engineering,Engineering Lead,Manager,39,Male,5.9,16912,No,3,2,3,55,2,2.6,46,4,2.3,No
+EMP-1176,Engineering,Engineering Lead,Junior,21,Female,4.4,6010,Yes,4,3,2,37,5,0.6,19,5,2.2,No
+EMP-1177,Product,Product Analyst,Senior,40,Male,3.3,12108,No,4,2,1,19,3,0.8,32,2,3.1,Yes
+EMP-1178,Finance,Financial Analyst,Lead,27,Female,2.6,14699,No,2,4,3,14,0,2.6,26,4,1.0,No
+EMP-1179,Operations,Program Coordinator,Senior,38,Female,4.2,9080,No,3,3,2,13,0,0.0,26,4,3.6,No
+EMP-1180,Marketing,Content Strategist,Mid,27,Male,4.1,7106,Yes,3,3,1,22,1,3.0,45,3,1.6,No
+EMP-1181,Operations,Program Coordinator,Mid,27,Male,2.8,6965,Yes,3,4,3,29,3,1.6,27,2,1.9,Yes
+EMP-1182,Operations,Program Coordinator,Junior,33,Female,5.0,4344,No,3,3,4,5,0,1.4,24,2,3.1,Yes
+EMP-1183,Product,Product Manager,Mid,26,Male,3.9,6863,Yes,2,4,3,40,3,0.6,25,4,3.5,No
+EMP-1184,Sales,Sales Development Rep,Manager,38,Female,4.0,13193,No,3,4,2,18,1,2.1,22,3,1.9,No
+EMP-1185,Marketing,Growth Marketer,Manager,40,Female,4.2,13945,No,2,3,3,9,4,0.9,20,5,1.9,No
+EMP-1186,Customer Success,Customer Success Mgr,Junior,27,Female,2.7,4608,Yes,1,2,4,12,2,0.8,22,4,2.2,Yes
+EMP-1187,Sales,Sales Manager,Senior,32,Male,3.6,11367,Yes,2,2,1,19,0,0.8,48,4,2.8,No
+EMP-1188,Engineering,Engineering Lead,Mid,22,Male,1.4,6632,No,1,4,3,20,2,0.7,37,5,1.1,No
+EMP-1189,Marketing,Product Marketing Mgr,Manager,37,Female,5.5,13651,No,3,1,3,6,2,0.1,24,4,2.0,No
+EMP-1190,Sales,Sales Manager,Junior,31,Female,1.8,4373,Yes,4,4,3,13,3,1.8,40,2,0.9,Yes
+EMP-1191,Finance,Accounting Specialist,Manager,41,Female,4.4,17104,No,4,2,2,16,2,0.8,9,2,3.8,No
+EMP-1192,Sales,Enterprise AE,Lead,40,Female,3.3,11742,Yes,1,3,4,29,1,1.6,45,4,2.3,No
+EMP-1193,Engineering,Engineering Lead,Junior,24,Male,6.8,5576,Yes,1,2,2,31,4,2.0,44,3,4.8,Yes
+EMP-1194,Operations,Supply Analyst,Junior,22,Male,3.9,3707,Yes,3,4,1,5,1,0.2,55,5,2.1,No
+EMP-1195,Engineering,QA Engineer,Lead,46,Male,10.0,17521,No,3,1,1,14,0,6.8,40,2,5.1,No
+EMP-1196,Engineering,Software Engineer,Junior,24,Female,2.2,5298,No,2,2,3,8,4,1.0,33,2,2.0,Yes
+EMP-1197,Customer Success,Support Lead,Mid,27,Male,4.8,6090,No,4,4,1,19,1,0.4,43,4,3.8,No
+EMP-1198,Operations,Program Coordinator,Manager,46,Female,5.5,13654,Yes,2,2,4,53,3,0.4,20,4,2.3,No
+EMP-1199,Engineering,QA Engineer,Senior,31,Female,3.2,13057,No,1,2,4,27,2,1.0,23,5,2.9,No
+EMP-1200,Sales,Sales Development Rep,Mid,26,Male,2.8,6098,No,3,4,1,20,2,1.3,27,2,2.0,Yes
+EMP-1201,Marketing,Growth Marketer,Mid,29,Male,4.6,6314,No,3,4,4,24,2,0.9,44,3,2.5,No
+EMP-1202,Finance,Financial Analyst,Junior,25,Male,1.2,5512,No,3,1,4,36,1,0.2,18,4,0.7,No
+EMP-1203,Product,Product Analyst,Manager,42,Male,7.5,17616,Yes,2,3,1,25,0,0.1,16,5,5.9,No
+EMP-1204,Engineering,QA Engineer,Mid,38,Male,3.6,8924,No,4,2,3,5,3,3.0,31,3,2.1,No
+EMP-1205,Engineering,Engineering Lead,Junior,27,Male,4.7,5934,No,1,2,4,42,1,3.5,37,4,3.3,Yes
+EMP-1206,Engineering,Engineering Lead,Mid,21,Female,4.1,8301,No,3,3,4,15,2,0.3,20,2,3.2,No
+EMP-1207,Engineering,Platform Engineer,Manager,42,Female,3.2,16180,Yes,2,1,3,18,2,2.1,36,4,1.5,No
+EMP-1208,Customer Success,Support Lead,Junior,25,Female,2.6,4686,No,3,3,4,31,1,2.6,44,2,2.4,Yes
+EMP-1209,Engineering,QA Engineer,Lead,38,Female,7.2,17989,No,3,2,3,51,3,4.2,42,5,4.1,No
+EMP-1210,Product,Product Designer,Senior,35,Female,4.4,12714,No,3,4,2,10,3,4.4,32,2,2.6,Yes
+EMP-1211,Customer Success,Support Lead,Lead,38,Female,4.7,10134,Yes,2,3,2,30,2,1.3,27,4,3.6,No
+EMP-1212,Customer Success,Customer Success Mgr,Manager,41,Male,5.3,15888,No,4,2,3,10,1,1.2,49,4,3.8,No
+EMP-1213,Engineering,QA Engineer,Lead,41,Male,2.7,13920,No,2,4,3,17,2,2.7,28,3,1.7,No
+EMP-1214,Marketing,Product Marketing Mgr,Manager,39,Male,7.9,13951,No,4,4,2,4,0,1.8,39,3,5.8,No
+EMP-1215,Marketing,Content Strategist,Junior,21,Female,0.5,4275,No,2,2,2,10,2,0.5,51,4,0.4,No
+EMP-1216,Marketing,Product Marketing Mgr,Lead,52,Male,8.3,14772,Yes,4,4,4,17,4,0.0,38,4,6.9,No
+EMP-1217,Engineering,Software Engineer,Senior,31,Female,3.6,12340,Yes,3,2,3,21,2,3.6,16,4,3.0,No
+EMP-1218,Engineering,QA Engineer,Senior,34,Female,5.1,11548,No,3,2,2,20,5,0.8,13,4,2.6,No
+EMP-1219,Finance,FP&A Manager,Lead,31,Female,2.7,14476,No,3,3,2,27,0,0.7,24,2,1.6,No
+EMP-1220,Sales,Enterprise AE,Manager,42,Female,6.8,15621,No,3,2,2,11,2,5.1,37,5,4.6,No
+EMP-1221,Sales,Sales Manager,Senior,30,Female,5.4,9505,No,3,3,1,13,2,1.3,33,2,2.0,Yes
+EMP-1222,Product,Product Designer,Mid,27,Male,4.4,7337,No,3,3,3,14,3,0.3,54,3,3.6,No
+EMP-1223,Customer Success,Support Lead,Mid,34,Male,1.3,6491,No,3,4,1,11,2,1.3,33,5,0.7,No
+EMP-1224,Finance,Accounting Specialist,Mid,31,Male,2.2,7203,No,3,2,4,7,0,0.2,24,5,1.1,No
+EMP-1225,Sales,Sales Manager,Mid,32,Female,4.1,5932,No,3,2,2,15,2,4.1,14,2,2.1,No
+EMP-1226,Finance,Financial Analyst,Mid,21,Male,6.1,8613,Yes,2,2,1,24,1,1.6,42,3,3.2,No
+EMP-1227,Engineering,Platform Engineer,Junior,33,Male,1.3,5004,No,3,2,4,18,2,1.3,28,4,0.7,No
+EMP-1228,Customer Success,Customer Success Mgr,Junior,21,Female,1.4,4959,No,3,4,2,10,0,1.4,10,3,1.0,No
+EMP-1229,Customer Success,Support Lead,Senior,41,Male,4.8,7711,No,3,3,2,15,0,1.5,28,4,3.4,No
+EMP-1230,Engineering,Software Engineer,Mid,34,Male,11.4,9257,No,4,4,1,10,4,1.3,16,3,5.7,No
+EMP-1231,Engineering,Platform Engineer,Manager,44,Female,4.1,15729,No,2,3,3,21,2,1.8,23,3,1.9,No
+EMP-1232,Sales,Sales Manager,Senior,30,Female,3.6,8719,No,2,2,2,25,1,0.6,28,3,3.0,No
+EMP-1233,Finance,Accounting Specialist,Junior,26,Male,1.8,4565,No,2,2,4,25,0,1.8,17,4,0.7,Yes
+EMP-1234,Customer Success,Customer Success Mgr,Junior,23,Female,2.4,5146,No,3,3,3,12,2,0.4,22,4,1.6,No
+EMP-1235,Finance,Financial Analyst,Junior,25,Female,5.7,5303,No,3,4,4,10,2,0.5,19,3,3.8,No
+EMP-1236,Marketing,Growth Marketer,Manager,40,Female,4.9,13164,Yes,3,2,3,27,5,2.2,19,2,3.4,No
+EMP-1237,Product,Group PM,Junior,21,Male,11.3,4737,No,2,1,4,12,3,4.2,16,3,10.0,Yes
+EMP-1238,Marketing,Content Strategist,Mid,34,Female,3.5,5461,No,4,3,3,15,1,3.5,22,4,2.5,No
+EMP-1239,Engineering,Engineering Lead,Manager,41,Female,8.5,17373,No,3,2,3,18,0,0.3,17,4,7.9,No
+EMP-1240,Engineering,Software Engineer,Manager,39,Female,4.6,16012,No,3,3,3,14,1,0.8,35,5,4.0,No
+EMP-1241,Operations,Supply Analyst,Mid,26,Male,1.7,6202,No,1,1,3,23,2,1.7,30,5,0.8,No
+EMP-1242,Marketing,Growth Marketer,Junior,27,Male,2.5,3299,No,1,3,1,4,5,2.5,42,3,1.2,No
+EMP-1243,Sales,Sales Development Rep,Junior,21,Male,3.8,4693,Yes,1,3,3,20,0,3.8,51,5,2.1,Yes
+EMP-1244,Product,Product Analyst,Junior,21,Female,1.5,5727,No,2,4,2,8,2,1.5,36,3,0.9,Yes
+EMP-1245,Customer Success,Support Lead,Junior,27,Female,5.4,5361,Yes,2,3,3,11,2,5.3,33,3,3.7,Yes
+EMP-1246,Operations,Supply Analyst,Senior,36,Male,3.4,7136,No,2,1,1,16,2,0.4,37,3,1.7,No
+EMP-1247,Customer Success,Support Lead,Manager,40,Female,3.6,12034,Yes,1,4,1,3,2,1.0,34,4,1.7,No
+EMP-1248,Sales,Enterprise AE,Mid,24,Male,10.7,7154,Yes,1,4,1,13,1,3.9,29,4,6.2,Yes
+EMP-1249,Sales,Sales Development Rep,Senior,34,Male,3.0,9935,Yes,1,3,2,11,0,0.9,28,3,2.3,Yes
+EMP-1250,Sales,Sales Manager,Junior,21,Male,1.8,3900,No,1,4,1,13,1,1.4,16,5,1.4,No
+EMP-1251,Customer Success,Onboarding Specialist,Lead,33,Non-binary,6.3,14616,No,2,4,2,11,1,0.9,38,5,5.9,No
+EMP-1252,Operations,Operations Specialist,Senior,31,Male,3.6,9319,No,1,2,3,15,2,0.7,28,5,1.7,No
+EMP-1253,Product,Group PM,Lead,42,Female,3.3,13863,No,3,3,3,10,1,3.3,45,3,1.9,No
+EMP-1254,Sales,Sales Manager,Manager,39,Male,4.1,17430,No,4,2,4,14,1,1.2,39,5,3.8,No
+EMP-1255,Sales,Account Executive,Mid,27,Female,8.9,7720,No,3,3,4,16,4,1.9,20,4,6.8,No
+EMP-1256,Marketing,Product Marketing Mgr,Junior,34,Male,3.9,4881,No,1,4,2,28,2,2.4,43,4,2.8,No
+EMP-1257,Operations,Program Coordinator,Mid,31,Female,5.1,6181,Yes,3,3,3,32,0,0.7,4,3,3.4,No
+EMP-1258,Engineering,Engineering Lead,Mid,31,Female,3.8,6927,No,4,2,3,5,5,0.8,51,4,1.5,No
+EMP-1259,Engineering,Platform Engineer,Manager,39,Male,6.0,16473,No,3,4,2,29,1,3.7,12,4,5.3,No
+EMP-1260,Customer Success,Onboarding Specialist,Mid,26,Female,2.6,8008,No,1,3,3,7,2,2.3,34,4,1.9,No
+EMP-1261,Engineering,QA Engineer,Senior,24,Female,4.4,12655,No,3,2,3,14,0,1.8,33,5,3.0,No
+EMP-1262,Operations,Supply Analyst,Senior,38,Male,2.1,9308,No,4,4,3,4,3,0.1,41,3,1.4,No
+EMP-1263,Sales,Enterprise AE,Junior,27,Female,4.9,4275,No,3,2,2,2,0,2.0,24,4,2.9,No
+EMP-1264,Engineering,QA Engineer,Mid,28,Male,2.6,8992,No,3,3,3,51,2,0.7,4,3,1.3,No
+EMP-1265,Finance,Accounting Specialist,Senior,33,Female,2.6,8609,No,3,3,2,14,4,2.6,24,3,2.1,No
+EMP-1266,Engineering,QA Engineer,Senior,37,Female,4.6,9585,Yes,3,4,4,12,3,0.5,25,3,3.0,No
+EMP-1267,Sales,Enterprise AE,Mid,22,Female,3.0,6493,Yes,1,2,4,18,0,3.0,4,3,1.1,No
+EMP-1268,Engineering,Software Engineer,Mid,26,Male,5.5,10558,Yes,2,2,2,12,0,3.2,29,3,3.2,Yes
+EMP-1269,Engineering,Software Engineer,Senior,29,Male,4.1,14360,Yes,3,3,4,25,0,3.9,15,1,3.7,Yes
+EMP-1270,Engineering,Engineering Lead,Junior,33,Female,1.7,5061,No,2,4,4,17,1,1.7,36,1,1.0,Yes
+EMP-1271,Engineering,Engineering Lead,Manager,45,Male,5.0,16045,No,3,1,3,22,2,1.5,25,4,3.0,No
+EMP-1272,Engineering,QA Engineer,Junior,21,Male,6.5,4697,Yes,2,2,1,8,2,3.7,52,3,4.7,Yes
+EMP-1273,Engineering,Software Engineer,Junior,21,Male,4.9,5735,No,2,4,4,4,5,4.5,25,1,4.1,No
+EMP-1274,Customer Success,Support Lead,Mid,28,Male,4.5,6700,Yes,1,4,3,27,2,3.5,33,2,3.4,Yes
+EMP-1275,Customer Success,Customer Success Mgr,Mid,27,Male,5.7,7354,No,3,2,2,18,3,0.8,25,2,4.9,Yes
+EMP-1276,Sales,Sales Development Rep,Mid,23,Male,4.7,7968,No,3,2,3,5,1,1.0,9,1,2.0,Yes
+EMP-1277,Sales,Sales Development Rep,Mid,38,Male,2.0,6667,No,3,3,3,6,1,2.0,26,5,1.8,Yes
+EMP-1278,Product,Product Manager,Manager,42,Male,6.8,18395,No,2,3,1,16,3,2.0,37,3,6.1,No
+EMP-1279,Operations,Program Coordinator,Mid,31,Female,6.1,6335,No,4,3,4,21,1,4.4,35,3,4.0,No
+EMP-1280,Operations,Supply Analyst,Mid,26,Female,6.3,7388,No,3,4,2,7,0,0.5,24,3,4.6,No
+EMP-1281,Engineering,Platform Engineer,Mid,32,Male,1.8,7497,No,4,1,3,37,4,1.4,11,2,0.9,No
+EMP-1282,Engineering,QA Engineer,Junior,23,Female,1.8,5657,No,2,4,3,23,3,1.8,36,4,1.1,No
+EMP-1283,Sales,Account Executive,Senior,33,Female,3.2,10247,No,1,1,1,28,1,3.2,33,5,1.5,No
+EMP-1284,Sales,Sales Development Rep,Mid,32,Female,2.8,6991,Yes,3,4,3,15,1,1.5,38,2,1.0,No
+EMP-1285,Customer Success,Onboarding Specialist,Senior,27,Female,5.1,10212,No,4,1,3,14,0,1.8,25,2,4.8,No
+EMP-1286,Sales,Sales Development Rep,Junior,32,Male,3.0,3794,Yes,1,1,3,5,1,1.9,8,4,1.5,Yes
+EMP-1287,Engineering,Engineering Lead,Manager,42,Male,5.4,15337,Yes,3,2,3,8,2,1.3,34,2,3.8,No
+EMP-1288,Sales,Account Executive,Mid,35,Female,1.6,6557,Yes,3,2,4,13,3,1.6,28,2,0.8,Yes
+EMP-1289,Product,Product Manager,Lead,33,Female,3.9,11765,No,2,3,4,18,2,0.9,45,4,2.2,No
+EMP-1290,Engineering,QA Engineer,Mid,25,Female,6.6,8296,No,3,3,1,16,2,2.1,28,4,3.9,No
+EMP-1291,Operations,Program Coordinator,Junior,21,Female,5.5,4389,Yes,2,4,2,3,2,2.6,27,2,3.0,Yes
+EMP-1292,Engineering,Platform Engineer,Lead,39,Male,4.6,17438,No,1,3,3,7,4,2.5,33,4,3.4,No
+EMP-1293,Finance,Financial Analyst,Senior,34,Male,5.9,11117,No,4,3,4,17,3,0.2,21,2,5.5,No
+EMP-1294,Engineering,Engineering Lead,Lead,36,Male,5.5,17210,No,3,2,4,19,2,0.0,20,3,3.3,No
+EMP-1295,Operations,Supply Analyst,Mid,24,Male,5.4,7077,Yes,2,4,3,11,1,2.9,27,4,5.0,No
+EMP-1296,Operations,Operations Specialist,Senior,28,Non-binary,6.1,9079,Yes,3,1,4,22,2,1.4,17,4,4.6,Yes
+EMP-1297,Finance,Accounting Specialist,Lead,38,Male,4.7,13872,No,4,2,3,21,3,0.8,25,4,3.4,No
+EMP-1298,Marketing,Growth Marketer,Senior,32,Male,5.4,10874,No,3,1,2,49,5,5.4,51,4,2.7,No
+EMP-1299,Marketing,Product Marketing Mgr,Mid,26,Male,4.2,7971,No,3,2,3,14,2,0.4,41,4,1.6,No
+EMP-1300,Customer Success,Customer Success Mgr,Senior,41,Female,4.2,9025,No,2,3,2,10,2,1.3,32,5,3.6,No
+EMP-1301,Marketing,Content Strategist,Senior,34,Male,3.9,7805,No,3,1,3,7,1,0.6,47,3,2.7,Yes
+EMP-1302,Engineering,QA Engineer,Manager,47,Female,10.0,15118,No,3,1,3,5,0,3.4,18,3,6.0,No
+EMP-1303,Product,Product Manager,Mid,27,Female,3.4,7563,No,3,4,4,21,1,3.4,58,4,2.8,No
+EMP-1304,Product,Product Designer,Mid,30,Non-binary,4.9,5822,No,2,1,4,19,0,0.9,22,3,2.6,No
+EMP-1305,Operations,Operations Specialist,Lead,38,Male,9.2,15887,Yes,1,3,2,5,1,1.1,52,4,7.5,No
+EMP-1306,Product,Product Analyst,Mid,21,Female,4.5,8609,No,4,2,3,21,2,0.5,52,3,2.5,No
+EMP-1307,Sales,Sales Manager,Senior,40,Female,5.3,9411,Yes,3,4,3,16,2,1.6,7,3,4.8,No
+EMP-1308,Customer Success,Support Lead,Mid,28,Female,3.4,5582,No,2,3,2,11,2,1.6,46,4,1.7,Yes
+EMP-1309,Sales,Sales Development Rep,Junior,28,Male,3.6,5311,Yes,2,1,4,2,0,0.9,25,4,1.6,Yes
+EMP-1310,Engineering,Platform Engineer,Senior,31,Female,3.7,10058,No,3,4,3,19,3,3.5,21,2,2.8,Yes
+EMP-1311,Product,Product Analyst,Junior,24,Male,12.3,5414,No,3,3,2,40,1,2.0,34,3,5.5,Yes
+EMP-1312,Sales,Enterprise AE,Junior,21,Male,1.0,4085,Yes,2,2,4,8,0,1.0,16,4,0.9,Yes
+EMP-1313,Sales,Sales Manager,Senior,40,Male,4.0,10085,Yes,3,3,3,16,4,0.7,34,5,3.0,No
+EMP-1314,Sales,Account Executive,Senior,35,Male,5.4,10967,Yes,1,3,2,20,0,4.6,17,3,2.6,Yes
+EMP-1315,Sales,Account Executive,Lead,40,Female,5.8,15002,Yes,1,2,2,1,1,5.8,30,2,2.8,Yes
+EMP-1316,Sales,Sales Development Rep,Mid,35,Female,2.9,7818,Yes,2,2,4,7,2,1.6,44,3,2.6,No
+EMP-1317,Sales,Sales Development Rep,Junior,30,Male,0.7,4472,No,3,2,4,4,1,0.7,33,3,0.5,Yes
+EMP-1318,Customer Success,Onboarding Specialist,Manager,44,Female,3.5,14917,Yes,1,3,3,40,1,0.5,24,2,3.1,Yes
+EMP-1319,Sales,Sales Manager,Junior,21,Female,3.1,4306,No,2,4,1,1,2,3.1,34,5,1.3,Yes
+EMP-1320,Finance,Financial Analyst,Junior,22,Female,0.6,3701,No,3,3,1,11,2,0.6,11,3,0.5,No
+EMP-1321,Operations,Program Coordinator,Mid,24,Female,4.8,6212,No,3,4,3,17,1,1.0,18,3,3.2,No
+EMP-1322,Product,Product Analyst,Mid,32,Female,6.4,7509,No,2,2,3,8,4,1.9,23,3,4.8,No
+EMP-1323,Sales,Enterprise AE,Lead,39,Male,6.7,12324,No,3,4,3,2,0,2.0,37,1,3.8,No
+EMP-1324,Product,Product Analyst,Senior,28,Male,6.7,10376,No,4,4,2,12,2,0.2,33,3,2.6,No
+EMP-1325,Operations,Operations Specialist,Senior,33,Male,2.1,8513,No,2,3,3,8,0,2.1,34,3,1.9,No
+EMP-1326,Customer Success,Support Lead,Junior,21,Male,2.3,4551,No,4,1,3,18,0,1.7,28,3,2.2,No
+EMP-1327,Marketing,Growth Marketer,Mid,29,Female,2.0,8066,No,2,2,3,23,5,1.5,19,4,1.1,No
+EMP-1328,Product,Product Analyst,Mid,22,Male,1.5,6019,No,3,1,2,5,3,0.6,46,3,1.4,No
+EMP-1329,Customer Success,Support Lead,Junior,27,Male,1.9,3554,No,1,3,3,8,0,1.7,20,3,0.9,Yes
+EMP-1330,Sales,Enterprise AE,Mid,31,Female,7.7,6858,No,1,4,3,9,1,0.4,33,5,3.4,No
+EMP-1331,Marketing,Growth Marketer,Mid,38,Male,9.0,8287,No,1,2,3,23,1,1.1,27,3,3.5,No
+EMP-1332,Engineering,Platform Engineer,Junior,29,Female,1.4,5189,No,1,2,1,15,3,1.4,35,3,0.8,Yes
+EMP-1333,Customer Success,Onboarding Specialist,Senior,32,Female,4.4,8405,No,4,2,2,5,1,4.2,21,5,1.7,Yes
+EMP-1334,Operations,Operations Specialist,Senior,38,Female,5.1,10350,No,3,3,3,28,3,0.0,41,3,3.0,Yes
+EMP-1335,Engineering,QA Engineer,Junior,21,Female,2.3,6034,No,4,3,2,8,1,0.8,45,3,1.0,No
+EMP-1336,Customer Success,Customer Success Mgr,Mid,25,Female,6.7,6823,No,3,2,3,9,1,0.4,40,4,5.3,No
+EMP-1337,Engineering,Platform Engineer,Lead,39,Male,4.0,13444,No,3,3,3,6,5,4.0,30,4,3.4,No
+EMP-1338,Marketing,Content Strategist,Senior,24,Male,3.3,9932,No,2,1,2,15,4,0.6,23,5,2.5,No
+EMP-1339,Engineering,Software Engineer,Lead,38,Female,3.5,14353,No,3,3,3,11,1,0.8,62,3,1.6,No
+EMP-1340,Finance,FP&A Manager,Mid,24,Male,2.9,7159,No,3,3,3,33,1,1.7,16,3,2.3,No
+EMP-1341,Engineering,Platform Engineer,Lead,38,Female,2.4,13573,No,4,1,2,15,4,0.4,39,1,1.2,No
+EMP-1342,Finance,Financial Analyst,Mid,24,Male,3.0,8206,Yes,4,3,4,7,2,1.3,32,2,2.4,No
+EMP-1343,Marketing,Content Strategist,Mid,31,Female,3.7,7115,No,2,3,3,14,3,3.7,27,3,2.6,No
+EMP-1344,Customer Success,Onboarding Specialist,Junior,25,Female,3.1,4836,Yes,2,3,4,37,2,0.3,30,2,1.8,No
+EMP-1345,Marketing,Content Strategist,Mid,35,Male,1.9,7747,No,3,4,2,5,5,0.1,22,3,0.8,No
+EMP-1346,Marketing,Product Marketing Mgr,Mid,29,Male,3.7,7288,No,3,3,4,19,2,0.2,33,3,3.1,No
+EMP-1347,Finance,Accounting Specialist,Mid,26,Male,3.7,7029,No,2,2,4,2,0,1.9,32,1,3.4,No
+EMP-1348,Sales,Sales Manager,Senior,33,Male,4.6,11315,No,3,4,1,32,1,4.5,60,3,3.4,Yes
+EMP-1349,Customer Success,Onboarding Specialist,Mid,23,Male,5.3,7042,No,3,4,3,10,2,1.3,41,4,4.9,No
+EMP-1350,Engineering,QA Engineer,Mid,31,Female,1.9,10496,Yes,1,1,3,7,2,1.6,34,3,1.7,Yes
+EMP-1351,Customer Success,Customer Success Mgr,Junior,28,Female,2.3,4394,No,3,4,3,35,0,0.8,35,4,1.1,No
+EMP-1352,Engineering,QA Engineer,Mid,40,Female,1.4,8584,No,1,4,3,13,3,1.3,50,2,1.1,No
+EMP-1353,Customer Success,Customer Success Mgr,Mid,26,Female,5.0,6864,No,4,1,4,13,1,4.3,16,2,2.8,Yes
+EMP-1354,Customer Success,Support Lead,Mid,28,Female,2.0,6197,No,1,3,3,10,4,1.8,26,5,1.3,No
+EMP-1355,Product,Group PM,Mid,26,Male,5.8,7969,No,2,1,4,10,2,5.8,5,5,2.6,No
+EMP-1356,Product,Group PM,Senior,35,Female,6.8,12161,No,2,3,4,2,3,3.0,35,3,6.4,No
+EMP-1357,Marketing,Product Marketing Mgr,Manager,43,Male,4.9,15456,No,4,4,4,19,3,2.9,38,3,3.8,No
+EMP-1358,Marketing,Growth Marketer,Mid,29,Male,3.0,7762,No,3,2,3,4,0,2.8,16,4,1.5,No
+EMP-1359,Product,Product Manager,Senior,39,Male,2.4,11238,No,1,3,3,25,2,2.4,45,3,1.4,No
+EMP-1360,Customer Success,Support Lead,Lead,35,Male,4.9,11200,Yes,1,2,4,6,0,3.7,19,2,3.0,Yes
+EMP-1361,Finance,Accounting Specialist,Manager,45,Female,7.0,15720,No,3,3,3,14,2,0.7,24,2,5.6,No
+EMP-1362,Engineering,Software Engineer,Senior,36,Female,4.9,9985,Yes,2,4,1,8,3,0.9,29,2,4.4,No
+EMP-1363,Engineering,Platform Engineer,Lead,38,Male,8.6,19398,No,1,2,3,10,0,3.0,47,4,4.7,No
+EMP-1364,Engineering,Engineering Lead,Manager,40,Male,4.5,16175,Yes,3,3,1,11,2,4.5,18,4,2.9,No
+EMP-1365,Customer Success,Onboarding Specialist,Lead,49,Female,4.2,13066,No,2,2,4,17,4,1.1,31,3,3.0,No
+EMP-1366,Sales,Account Executive,Mid,25,Female,2.1,7069,No,3,3,3,34,0,0.7,37,2,1.2,No
+EMP-1367,Marketing,Product Marketing Mgr,Junior,26,Male,9.3,5310,No,2,3,3,9,4,0.3,35,2,6.1,Yes
+EMP-1368,Customer Success,Customer Success Mgr,Junior,22,Male,0.9,4065,No,3,3,2,2,0,0.2,35,4,0.4,No
+EMP-1369,Sales,Sales Development Rep,Mid,37,Female,5.1,6552,No,3,2,3,30,0,1.8,37,5,2.3,No
+EMP-1370,Operations,Operations Specialist,Mid,33,Female,5.4,6036,Yes,3,3,2,21,1,0.6,21,3,3.2,No
+EMP-1371,Marketing,Content Strategist,Mid,26,Male,5.2,8574,No,3,3,3,5,1,5.0,48,4,4.7,No
+EMP-1372,Sales,Sales Development Rep,Senior,36,Female,3.0,9898,No,4,3,3,5,3,0.3,27,3,1.7,No
+EMP-1373,Sales,Sales Manager,Senior,35,Male,4.0,11292,No,4,3,3,18,2,1.3,25,4,2.0,No
+EMP-1374,Sales,Sales Development Rep,Lead,36,Female,6.1,15388,No,3,4,2,15,2,2.8,44,3,4.9,No
+EMP-1375,Engineering,Software Engineer,Junior,28,Male,1.7,5087,Yes,3,2,3,40,3,0.9,20,2,1.6,Yes
+EMP-1376,Engineering,Software Engineer,Mid,31,Female,2.9,8566,No,4,1,3,19,3,1.1,32,3,1.8,Yes
+EMP-1377,Finance,Financial Analyst,Lead,39,Female,3.8,13501,Yes,1,4,4,8,2,3.8,19,4,1.3,No
+EMP-1378,Product,Product Designer,Lead,38,Male,5.0,12504,No,1,1,4,7,3,0.3,58,1,3.8,No
+EMP-1379,Sales,Account Executive,Manager,43,Female,5.2,14598,Yes,1,4,3,14,3,1.8,56,3,3.1,No
+EMP-1380,Marketing,Content Strategist,Lead,39,Male,9.3,14626,No,4,3,2,2,3,0.9,27,5,7.0,No
+EMP-1381,Customer Success,Support Lead,Lead,38,Female,6.1,11392,Yes,2,4,1,3,1,0.4,34,4,3.2,No
+EMP-1382,Finance,FP&A Manager,Mid,26,Male,1.7,6924,No,2,3,4,5,1,1.7,28,3,0.6,No
+EMP-1383,Marketing,Content Strategist,Mid,37,Male,1.8,6525,Yes,3,4,4,8,2,1.8,24,2,1.0,No
+EMP-1384,Product,Group PM,Mid,24,Male,5.1,10180,No,2,3,2,13,2,0.6,29,4,3.9,No
+EMP-1385,Sales,Sales Manager,Senior,36,Female,4.3,7802,Yes,2,3,3,20,1,1.4,28,2,2.5,No
+EMP-1386,Finance,Accounting Specialist,Manager,40,Male,11.4,18685,No,3,2,3,31,1,3.0,10,3,5.5,No
+EMP-1387,Marketing,Product Marketing Mgr,Mid,37,Male,9.6,7434,No,2,1,2,27,0,1.1,31,2,6.0,Yes
+EMP-1388,Finance,Financial Analyst,Senior,30,Male,2.9,9548,No,4,2,4,24,3,1.1,27,3,2.3,No
+EMP-1389,Engineering,Engineering Lead,Mid,26,Female,4.0,8044,Yes,1,4,4,9,3,1.6,32,4,1.7,No
+EMP-1390,Operations,Operations Specialist,Junior,21,Female,1.1,4570,No,4,2,4,7,1,0.7,27,4,0.8,No
+EMP-1391,Customer Success,Support Lead,Junior,26,Female,4.4,4790,Yes,2,3,2,17,3,0.0,24,3,3.3,No
+EMP-1392,Engineering,Engineering Lead,Junior,21,Male,7.9,6126,Yes,1,3,3,18,5,5.1,38,5,4.5,Yes
+EMP-1393,Customer Success,Onboarding Specialist,Manager,39,Non-binary,5.5,15594,Yes,1,2,4,5,3,0.1,34,4,5.1,No
+EMP-1394,Customer Success,Customer Success Mgr,Mid,21,Female,2.7,7323,Yes,2,4,3,11,0,1.9,45,4,2.4,No
+EMP-1395,Engineering,Platform Engineer,Lead,39,Male,5.7,16879,No,2,1,3,6,2,0.2,34,2,3.1,No
+EMP-1396,Product,Product Designer,Senior,32,Male,6.5,10918,No,2,3,3,3,2,0.2,26,2,2.4,No
+EMP-1397,Operations,Program Coordinator,Junior,21,Female,5.0,4824,No,4,3,1,16,2,1.4,35,3,2.7,No
+EMP-1398,Sales,Sales Manager,Junior,30,Female,2.1,4870,No,3,1,3,24,2,0.5,4,4,1.0,No
+EMP-1399,Product,Product Analyst,Lead,32,Male,3.8,12813,No,4,2,4,38,3,3.8,53,2,2.6,No
+EMP-1400,Product,Group PM,Mid,33,Male,3.9,6449,No,2,3,1,12,3,0.6,31,3,3.5,No
+EMP-1401,Sales,Sales Development Rep,Manager,38,Female,4.6,11183,Yes,1,1,2,3,3,4.4,54,3,4.0,Yes
+EMP-1402,Operations,Supply Analyst,Junior,32,Male,6.0,4676,Yes,2,4,3,42,1,3.8,18,3,3.2,Yes
+EMP-1403,Marketing,Product Marketing Mgr,Senior,37,Male,3.7,10038,No,2,3,3,44,4,3.7,15,3,2.2,No
+EMP-1404,Engineering,QA Engineer,Lead,33,Male,5.0,13027,Yes,2,1,2,55,4,2.0,32,2,1.9,No
+EMP-1405,Finance,Accounting Specialist,Mid,25,Male,4.2,8501,Yes,1,2,1,53,1,4.2,32,3,2.8,Yes
+EMP-1406,Operations,Supply Analyst,Mid,32,Male,1.6,6477,No,1,1,3,16,3,0.4,32,5,0.6,No
+EMP-1407,Sales,Enterprise AE,Manager,40,Male,4.3,17065,No,3,4,2,13,0,3.8,30,4,3.9,No
+EMP-1408,Operations,Program Coordinator,Mid,28,Female,9.4,7648,No,2,3,3,22,0,0.7,20,2,8.2,No
+EMP-1409,Engineering,Platform Engineer,Mid,35,Male,5.6,7472,Yes,3,1,3,4,5,4.2,10,2,2.7,No
+EMP-1410,Finance,Financial Analyst,Mid,26,Female,2.8,7763,No,2,3,3,7,1,2.5,31,3,2.2,No
+EMP-1411,Customer Success,Customer Success Mgr,Mid,29,Male,5.1,7179,Yes,2,3,3,12,1,1.7,13,3,3.5,Yes
+EMP-1412,Customer Success,Customer Success Mgr,Senior,38,Female,7.5,9090,Yes,2,3,3,28,4,2.1,11,4,6.2,No
+EMP-1413,Engineering,Platform Engineer,Senior,38,Male,3.9,9637,No,3,1,3,29,2,2.0,23,3,2.5,No
+EMP-1414,Operations,Supply Analyst,Mid,28,Female,5.4,6912,Yes,4,1,3,12,0,0.6,33,4,2.5,No
+EMP-1415,Engineering,Engineering Lead,Lead,37,Female,6.4,13697,No,4,2,3,4,0,2.0,52,2,4.7,No
+EMP-1416,Sales,Account Executive,Junior,21,Female,1.1,5113,No,1,3,3,24,1,1.1,40,5,0.4,Yes
+EMP-1417,Engineering,Engineering Lead,Junior,21,Male,2.4,5158,No,3,3,3,4,1,1.9,45,4,1.7,No
+EMP-1418,Marketing,Content Strategist,Senior,35,Male,8.9,12830,No,4,2,3,9,0,0.3,36,4,4.3,No
+EMP-1419,Engineering,Software Engineer,Manager,40,Female,11.0,14426,No,1,2,3,16,4,4.0,32,5,8.4,No
+EMP-1420,Operations,Supply Analyst,Junior,25,Male,4.9,4619,Yes,3,3,2,3,1,0.6,58,3,4.1,No
+EMP-1421,Customer Success,Customer Success Mgr,Junior,30,Male,1.8,4915,No,2,1,3,7,2,1.8,12,2,0.7,No
+EMP-1422,Engineering,Engineering Lead,Mid,24,Female,1.2,7047,Yes,3,3,2,26,0,0.1,23,3,0.7,Yes
+EMP-1423,Engineering,Engineering Lead,Lead,37,Male,3.7,14538,Yes,3,3,4,22,2,0.8,24,4,2.9,No
+EMP-1424,Engineering,Engineering Lead,Junior,26,Female,1.0,5023,Yes,2,2,3,5,3,0.1,39,4,0.4,No
+EMP-1425,Customer Success,Onboarding Specialist,Mid,26,Female,8.4,6465,No,4,3,1,17,1,1.7,16,3,5.8,No
+EMP-1426,Marketing,Content Strategist,Senior,40,Male,2.2,9698,No,3,2,3,2,2,1.5,37,4,1.7,No
+EMP-1427,Sales,Sales Development Rep,Mid,33,Female,1.8,5745,No,4,3,2,21,0,1.5,35,3,1.0,No
+EMP-1428,Operations,Program Coordinator,Junior,26,Male,3.2,4346,No,3,2,4,8,0,3.2,38,3,2.7,No
+EMP-1429,Engineering,Software Engineer,Junior,33,Male,2.8,5803,Yes,1,3,4,11,0,1.0,38,4,1.8,No
+EMP-1430,Marketing,Growth Marketer,Mid,22,Male,7.8,7243,No,3,3,4,14,2,0.7,46,3,5.7,No
+EMP-1431,Finance,Financial Analyst,Mid,29,Male,4.8,6720,Yes,3,1,3,5,0,0.1,27,2,2.1,Yes
+EMP-1432,Marketing,Content Strategist,Lead,40,Male,4.6,14135,No,4,3,4,7,1,1.6,34,4,1.7,No
+EMP-1433,Customer Success,Customer Success Mgr,Senior,30,Non-binary,7.6,10600,Yes,2,3,3,39,0,3.1,19,3,2.9,Yes
+EMP-1434,Operations,Operations Specialist,Senior,35,Female,3.6,8112,No,4,4,4,11,3,3.6,16,3,3.2,No
+EMP-1435,Engineering,Platform Engineer,Manager,36,Female,9.9,16060,No,3,2,2,15,2,0.2,49,2,8.7,No
+EMP-1436,Engineering,Engineering Lead,Mid,32,Male,2.1,7111,No,3,2,4,15,3,0.3,18,3,1.8,No
+EMP-1437,Engineering,QA Engineer,Mid,34,Female,3.4,8767,Yes,2,2,3,31,3,0.6,36,4,1.6,No
+EMP-1438,Product,Group PM,Manager,42,Female,3.0,16623,No,3,4,2,23,2,3.0,34,4,2.0,No
+EMP-1439,Marketing,Product Marketing Mgr,Mid,21,Female,5.7,7845,No,3,3,4,5,1,1.0,42,2,4.7,No
+EMP-1440,Customer Success,Support Lead,Senior,30,Male,4.6,8877,Yes,2,2,3,34,1,2.1,8,4,3.5,No
+EMP-1441,Operations,Supply Analyst,Senior,37,Female,9.1,9088,Yes,2,3,4,42,1,0.6,39,4,3.8,No
+EMP-1442,Engineering,Engineering Lead,Junior,25,Female,2.3,6010,No,3,1,1,5,2,2.3,27,4,2.0,Yes
+EMP-1443,Marketing,Product Marketing Mgr,Mid,21,Female,1.6,6197,No,2,3,3,10,0,0.0,21,4,0.7,No
+EMP-1444,Engineering,Engineering Lead,Junior,31,Female,3.8,5693,No,3,3,3,12,4,1.6,25,3,1.7,No
+EMP-1445,Sales,Sales Development Rep,Junior,26,Male,1.9,3726,No,3,3,1,10,2,0.3,40,4,1.7,No
+EMP-1446,Customer Success,Customer Success Mgr,Mid,25,Female,5.3,6213,Yes,1,3,3,21,0,5.3,37,3,3.4,Yes
+EMP-1447,Finance,Accounting Specialist,Mid,33,Male,2.2,8156,No,3,2,3,11,3,0.5,26,3,1.3,No
+EMP-1448,Customer Success,Support Lead,Lead,35,Male,8.7,11589,Yes,2,3,2,9,0,0.2,14,3,5.9,No
+EMP-1449,Engineering,Engineering Lead,Manager,38,Female,5.3,19268,No,3,3,3,21,0,4.0,15,3,5.0,No
+EMP-1450,Customer Success,Onboarding Specialist,Lead,40,Male,4.6,8495,No,3,1,2,2,0,0.2,37,3,1.9,No
+EMP-1451,Engineering,Software Engineer,Mid,37,Male,7.1,8208,Yes,3,4,4,16,5,0.8,13,5,5.7,No
+EMP-1452,Operations,Supply Analyst,Mid,36,Male,5.8,6738,No,3,3,4,19,0,5.8,27,3,3.2,No
+EMP-1453,Customer Success,Support Lead,Mid,31,Female,2.3,7626,No,2,4,3,33,2,1.3,60,3,1.0,No
+EMP-1454,Engineering,QA Engineer,Junior,27,Female,5.0,4894,No,1,3,3,14,3,3.4,34,5,3.0,No
+EMP-1455,Engineering,Platform Engineer,Manager,45,Non-binary,6.8,19480,No,3,2,3,3,2,0.2,37,3,4.6,No
+EMP-1456,Engineering,Platform Engineer,Mid,23,Male,3.3,9255,No,2,3,2,15,2,0.7,15,1,1.6,No
+EMP-1457,Finance,Financial Analyst,Mid,32,Male,5.4,7052,No,1,3,4,2,0,3.8,13,4,3.2,No
+EMP-1458,Product,Product Designer,Lead,35,Male,8.7,14802,Yes,1,1,2,18,3,0.3,38,5,6.4,No
+EMP-1459,Marketing,Product Marketing Mgr,Mid,30,Female,3.3,6973,No,2,3,3,29,2,0.4,25,4,2.3,No
+EMP-1460,Customer Success,Customer Success Mgr,Junior,24,Male,2.7,3510,No,4,2,2,13,1,0.3,42,3,2.1,Yes
+EMP-1461,Customer Success,Support Lead,Junior,27,Female,2.6,4028,Yes,1,1,3,11,0,2.6,30,3,2.2,Yes
+EMP-1462,Engineering,Software Engineer,Senior,35,Male,3.1,13238,Yes,2,4,4,23,3,2.0,71,4,1.8,No
+EMP-1463,Finance,Accounting Specialist,Lead,24,Female,4.7,14509,No,4,2,2,17,2,0.5,22,5,2.8,No
+EMP-1464,Sales,Sales Development Rep,Junior,26,Female,2.4,4535,No,4,3,2,22,1,2.4,33,2,1.6,Yes
+EMP-1465,Customer Success,Support Lead,Manager,44,Male,4.8,13797,Yes,2,4,1,53,1,1.0,18,5,3.3,Yes
+EMP-1466,Customer Success,Support Lead,Lead,40,Male,4.4,12570,No,4,3,2,9,1,0.2,42,4,1.8,No
+EMP-1467,Customer Success,Onboarding Specialist,Lead,38,Male,3.2,12556,No,2,2,3,18,1,3.2,34,1,1.7,No
+EMP-1468,Finance,Accounting Specialist,Mid,36,Female,6.1,7296,No,3,3,4,34,0,3.2,18,2,2.8,No
+EMP-1469,Engineering,QA Engineer,Junior,26,Female,1.8,6349,Yes,1,3,3,35,3,1.8,25,1,1.0,Yes
+EMP-1470,Product,Product Analyst,Lead,40,Non-binary,9.0,18036,Yes,2,4,1,20,0,0.5,46,5,8.4,No
+EMP-1471,Sales,Account Executive,Mid,34,Female,2.0,7384,No,2,2,3,11,0,2.0,44,3,1.4,No
+EMP-1472,Product,Product Designer,Senior,36,Female,9.5,11060,No,3,1,4,21,0,1.0,12,4,5.8,No
+EMP-1473,Engineering,Software Engineer,Senior,30,Male,3.7,10189,No,1,3,3,22,1,1.7,24,1,2.6,No
+EMP-1474,Engineering,Platform Engineer,Junior,21,Female,5.1,5479,No,3,2,2,24,3,5.1,51,4,3.8,No
+EMP-1475,Sales,Enterprise AE,Lead,36,Male,5.1,13054,No,3,4,3,5,2,4.3,27,3,3.1,No
+EMP-1476,Sales,Account Executive,Manager,44,Female,3.5,11400,Yes,1,3,1,42,1,1.6,31,5,2.2,No
+EMP-1477,Sales,Account Executive,Senior,32,Male,2.6,10266,No,4,4,4,35,1,1.2,42,3,2.0,No
+EMP-1478,Customer Success,Support Lead,Mid,33,Male,2.4,7296,Yes,2,4,4,13,2,2.3,13,4,0.9,Yes
+EMP-1479,Customer Success,Onboarding Specialist,Lead,39,Male,4.1,12494,No,2,3,4,32,2,3.5,18,4,2.8,No
+EMP-1480,Sales,Account Executive,Mid,35,Male,3.4,6444,No,2,4,1,12,3,2.6,25,3,2.3,No
+EMP-1481,Sales,Enterprise AE,Senior,33,Female,5.1,9184,No,2,3,1,37,3,1.0,44,5,4.1,No
+EMP-1482,Engineering,QA Engineer,Lead,40,Male,4.5,15583,No,2,2,4,15,4,0.2,41,3,4.2,No
+EMP-1483,Customer Success,Support Lead,Senior,36,Male,4.9,9118,No,3,4,3,7,3,1.3,38,5,4.1,No
+EMP-1484,Sales,Sales Manager,Mid,36,Male,4.5,7537,Yes,2,3,3,48,3,0.0,28,1,2.9,Yes
+EMP-1485,Engineering,Engineering Lead,Junior,21,Male,2.4,5815,No,3,4,3,24,3,0.3,43,4,1.1,No
+EMP-1486,Sales,Enterprise AE,Mid,27,Male,5.0,8169,Yes,2,2,1,12,2,2.8,27,5,3.5,No
+EMP-1487,Product,Product Designer,Mid,33,Male,5.6,7082,No,3,2,3,40,3,1.6,36,5,4.8,No
+EMP-1488,Engineering,Engineering Lead,Mid,36,Male,4.5,8622,No,2,4,4,22,1,1.6,40,3,4.1,No
+EMP-1489,Customer Success,Customer Success Mgr,Senior,35,Female,5.5,8981,Yes,2,1,3,11,1,1.5,50,3,4.6,No
+EMP-1490,Customer Success,Customer Success Mgr,Mid,28,Male,3.9,6423,Yes,3,3,3,40,3,1.8,29,4,1.8,Yes
+EMP-1491,Customer Success,Support Lead,Lead,41,Male,7.8,13780,Yes,1,3,4,24,1,2.4,25,3,6.1,Yes
+EMP-1492,Customer Success,Support Lead,Manager,45,Female,5.2,15313,No,3,2,3,18,0,3.6,45,5,4.6,No
+EMP-1493,Customer Success,Onboarding Specialist,Mid,27,Male,2.4,7380,No,4,2,1,14,1,2.4,46,3,1.8,Yes
+EMP-1494,Sales,Enterprise AE,Senior,35,Male,4.3,10515,No,3,4,3,6,0,0.9,23,2,3.3,No
+EMP-1495,Marketing,Product Marketing Mgr,Senior,39,Female,2.6,9368,No,4,1,1,1,2,0.6,16,4,1.7,No
+EMP-1496,Product,Group PM,Mid,38,Male,1.6,7375,Yes,1,3,2,23,2,1.6,44,3,1.2,No
+EMP-1497,Product,Product Manager,Junior,28,Male,5.0,4312,No,3,3,3,5,2,0.5,9,3,2.6,No
+EMP-1498,Customer Success,Onboarding Specialist,Lead,38,Male,9.0,14793,No,2,3,2,6,1,8.2,9,3,3.6,Yes
+EMP-1499,Sales,Account Executive,Manager,41,Female,4.6,14198,No,1,3,1,12,0,4.6,26,5,3.9,No
+EMP-1500,Product,Group PM,Senior,37,Male,6.5,12394,No,4,1,3,12,2,1.0,29,3,6.0,No
+EMP-1501,Marketing,Growth Marketer,Manager,40,Female,3.1,15216,No,2,4,2,7,0,3.1,15,5,2.7,No
+EMP-1502,Operations,Program Coordinator,Manager,42,Male,6.3,12159,No,4,1,3,23,1,5.5,31,3,3.5,Yes
+EMP-1503,Finance,Financial Analyst,Mid,24,Female,3.4,6617,No,3,2,2,3,2,0.1,31,3,1.4,No
+EMP-1504,Product,Product Designer,Senior,40,Male,9.2,14515,No,4,4,3,22,0,2.0,22,2,4.8,No
+EMP-1505,Product,Product Manager,Mid,24,Male,3.2,8115,Yes,4,2,4,11,4,3.2,52,3,2.7,No
+EMP-1506,Marketing,Product Marketing Mgr,Manager,39,Male,3.7,13237,Yes,2,2,1,7,3,3.5,33,1,2.8,No
+EMP-1507,Sales,Sales Development Rep,Junior,25,Male,0.9,4421,No,4,4,4,3,0,0.2,42,1,0.8,No
+EMP-1508,Operations,Program Coordinator,Mid,38,Male,3.5,7455,No,3,1,2,16,1,2.1,11,3,1.9,No
+EMP-1509,Product,Product Manager,Lead,36,Male,5.3,16236,No,3,2,2,5,0,0.3,10,4,3.6,No
+EMP-1510,Engineering,Platform Engineer,Mid,26,Female,3.1,6743,Yes,3,3,2,4,0,2.7,34,3,2.6,No
+EMP-1511,Engineering,Engineering Lead,Lead,36,Male,7.2,18883,No,2,4,2,34,4,0.2,50,3,3.5,No
+EMP-1512,Operations,Program Coordinator,Mid,36,Male,7.2,7869,No,1,4,1,4,2,1.3,16,3,6.7,No
+EMP-1513,Engineering,Software Engineer,Manager,28,Non-binary,4.6,17013,No,2,3,3,3,3,1.3,30,3,3.2,No
+EMP-1514,Sales,Sales Development Rep,Lead,33,Non-binary,2.8,10643,Yes,3,4,4,21,2,0.7,13,4,1.0,No
+EMP-1515,Sales,Sales Development Rep,Mid,41,Male,4.1,8003,Yes,1,1,4,17,3,0.8,19,4,1.5,Yes
+EMP-1516,Engineering,QA Engineer,Senior,37,Male,7.4,13119,No,3,3,4,9,4,0.4,30,4,6.5,No
+EMP-1517,Sales,Enterprise AE,Mid,24,Male,2.9,5732,No,3,1,3,6,0,0.8,22,2,2.1,Yes
+EMP-1518,Marketing,Growth Marketer,Senior,34,Female,5.5,9738,Yes,2,4,2,7,1,4.0,12,3,4.4,No
+EMP-1519,Engineering,Engineering Lead,Senior,34,Male,2.7,15668,No,4,4,1,9,2,2.7,12,4,2.2,No
+EMP-1520,Operations,Operations Specialist,Lead,42,Male,5.4,12257,No,4,2,3,19,1,0.5,5,5,3.3,No
+EMP-1521,Operations,Operations Specialist,Junior,33,Male,4.0,4073,No,4,4,4,16,1,4.0,34,3,3.3,No
+EMP-1522,Sales,Sales Manager,Mid,31,Male,4.1,6245,No,3,3,2,10,0,4.1,35,3,3.7,No
+EMP-1523,Engineering,QA Engineer,Senior,32,Female,10.6,15888,No,2,1,2,10,3,2.6,35,4,4.8,No
+EMP-1524,Customer Success,Onboarding Specialist,Senior,38,Female,8.4,10887,No,4,3,3,22,0,2.8,17,5,6.8,No
+EMP-1525,Engineering,Engineering Lead,Mid,26,Male,5.2,9943,Yes,1,4,4,7,3,0.1,40,3,2.8,No
+EMP-1526,Sales,Sales Development Rep,Junior,21,Female,5.5,5041,Yes,2,2,3,3,1,1.7,36,2,3.0,No
+EMP-1527,Finance,Accounting Specialist,Mid,21,Female,4.0,8658,Yes,2,1,3,32,0,1.3,28,4,2.4,Yes
+EMP-1528,Finance,Financial Analyst,Lead,31,Female,4.8,12286,No,3,4,3,10,3,0.8,26,4,4.2,No
+EMP-1529,Marketing,Growth Marketer,Junior,21,Male,2.0,4580,No,3,3,3,45,2,2.0,20,2,0.7,Yes
+EMP-1530,Sales,Sales Development Rep,Mid,24,Male,1.9,7050,No,1,3,3,9,2,1.9,30,3,1.2,No
+EMP-1531,Customer Success,Onboarding Specialist,Manager,42,Female,9.6,17261,Yes,3,3,3,13,3,9.6,47,3,7.3,No
+EMP-1532,Customer Success,Support Lead,Junior,21,Female,9.3,4987,No,2,3,3,6,0,0.2,42,4,3.9,No
+EMP-1533,Sales,Sales Development Rep,Senior,21,Male,4.4,9270,Yes,2,2,3,16,0,2.2,25,4,3.6,No
+EMP-1534,Customer Success,Support Lead,Mid,24,Female,3.6,6514,Yes,2,1,2,10,0,0.9,34,2,3.3,Yes
+EMP-1535,Engineering,QA Engineer,Lead,36,Male,6.2,12391,No,2,4,2,11,0,4.0,15,2,2.5,No
+EMP-1536,Engineering,Software Engineer,Senior,31,Male,4.0,8423,Yes,2,3,1,14,5,0.5,37,4,1.8,No
+EMP-1537,Product,Product Analyst,Lead,45,Female,3.4,15504,No,1,3,1,9,4,3.4,18,2,3.2,No
+EMP-1538,Engineering,QA Engineer,Junior,22,Male,1.0,5041,No,2,4,2,16,2,1.0,36,3,0.5,No
+EMP-1539,Engineering,Platform Engineer,Mid,33,Female,9.7,8911,No,1,1,3,8,3,3.5,64,3,3.9,No
+EMP-1540,Operations,Supply Analyst,Senior,34,Female,2.3,9948,Yes,2,4,4,15,3,2.3,21,3,2.1,No
+EMP-1541,Finance,Financial Analyst,Mid,29,Male,4.2,8820,No,4,3,3,2,0,0.8,63,4,3.7,No
+EMP-1542,Customer Success,Onboarding Specialist,Mid,25,Male,1.5,6609,No,3,4,3,4,0,1.4,34,1,1.1,No
+EMP-1543,Operations,Supply Analyst,Junior,25,Male,2.6,5363,No,3,2,4,6,3,0.7,19,4,1.8,No
+EMP-1544,Finance,Accounting Specialist,Manager,38,Female,4.6,16618,No,4,2,4,5,2,1.8,18,4,4.1,No
+EMP-1545,Engineering,Platform Engineer,Senior,35,Female,2.5,11762,No,2,3,2,5,1,1.3,56,3,1.9,No
+EMP-1546,Product,Product Designer,Senior,33,Male,5.8,11872,Yes,1,4,2,19,2,1.2,34,5,4.3,No
+EMP-1547,Sales,Sales Development Rep,Senior,30,Male,2.8,8227,No,3,4,2,10,0,0.3,21,2,2.4,Yes
+EMP-1548,Engineering,Platform Engineer,Mid,33,Non-binary,1.5,8847,No,2,3,4,9,3,1.5,26,4,1.1,No
+EMP-1549,Marketing,Growth Marketer,Mid,31,Female,5.2,5017,Yes,2,3,1,16,3,0.2,33,2,3.4,Yes
+EMP-1550,Product,Product Analyst,Mid,27,Male,2.9,7249,No,3,2,2,17,1,0.1,28,5,1.7,No
+EMP-1551,Product,Product Manager,Senior,35,Male,3.1,11011,No,2,3,3,8,3,0.0,32,1,2.0,No
+EMP-1552,Engineering,QA Engineer,Junior,25,Male,4.8,5134,No,3,4,3,27,2,2.2,49,3,3.2,No
+EMP-1553,Engineering,Software Engineer,Lead,34,Female,3.3,13913,No,3,4,3,11,3,3.3,14,2,1.9,No
+EMP-1554,Operations,Supply Analyst,Lead,38,Male,2.8,14232,No,1,2,4,20,2,0.3,36,3,1.7,No
+EMP-1555,Engineering,Engineering Lead,Mid,26,Female,6.9,9930,No,4,4,3,8,2,0.2,27,2,5.7,No
+EMP-1556,Sales,Sales Manager,Senior,30,Male,9.8,10111,No,3,1,4,15,0,1.5,22,2,5.9,Yes
+EMP-1557,Sales,Enterprise AE,Junior,21,Male,2.6,4378,No,1,3,1,21,0,1.7,41,1,0.9,Yes
+EMP-1558,Product,Product Analyst,Manager,39,Male,5.0,14139,No,1,3,4,20,3,5.0,10,1,2.6,No
+EMP-1559,Customer Success,Customer Success Mgr,Manager,44,Male,7.4,15464,No,1,3,3,18,2,0.1,4,4,3.6,Yes
+EMP-1560,Product,Product Designer,Manager,38,Male,8.2,17140,No,1,3,2,7,1,3.0,31,3,6.8,No
+EMP-1561,Engineering,QA Engineer,Mid,40,Male,2.0,6122,Yes,1,3,4,4,5,1.0,26,1,1.2,No
+EMP-1562,Sales,Sales Manager,Junior,29,Male,2.3,4669,Yes,1,1,4,4,3,1.1,12,5,1.2,Yes
+EMP-1563,Operations,Supply Analyst,Junior,31,Male,3.3,4646,Yes,4,2,4,9,0,3.3,7,4,2.8,Yes
+EMP-1564,Customer Success,Support Lead,Junior,29,Female,4.7,4943,No,4,3,4,8,0,0.7,51,3,1.7,No
+EMP-1565,Customer Success,Customer Success Mgr,Junior,33,Non-binary,4.4,4368,No,3,3,3,17,1,2.2,34,3,2.0,No
+EMP-1566,Customer Success,Customer Success Mgr,Junior,21,Male,4.0,4178,Yes,2,3,2,13,0,0.1,28,3,3.4,Yes
+EMP-1567,Marketing,Growth Marketer,Manager,29,Male,8.2,19096,No,3,2,2,4,5,0.1,54,3,5.6,No
+EMP-1568,Engineering,QA Engineer,Junior,23,Male,2.7,5459,Yes,2,1,4,24,3,2.7,40,4,2.2,Yes
+EMP-1569,Sales,Enterprise AE,Junior,28,Male,7.2,5481,No,4,4,4,15,0,0.4,49,4,6.1,No
+EMP-1570,Product,Product Designer,Lead,39,Female,3.9,13308,No,3,3,4,7,2,2.7,14,5,3.6,No
+EMP-1571,Sales,Sales Manager,Senior,35,Male,6.0,11172,No,3,3,4,8,0,0.7,13,4,2.3,No
+EMP-1572,Operations,Program Coordinator,Senior,40,Female,3.6,7651,No,4,3,3,32,1,3.6,35,5,3.0,No
+EMP-1573,Product,Product Designer,Senior,36,Female,4.1,10568,Yes,3,2,2,5,1,2.7,33,3,3.2,Yes
+EMP-1574,Marketing,Growth Marketer,Lead,42,Female,4.9,10815,No,2,2,2,33,4,1.9,43,4,2.3,No
+EMP-1575,Operations,Program Coordinator,Senior,30,Female,3.5,8582,No,1,1,3,10,2,2.9,8,4,3.2,No
+EMP-1576,Product,Product Analyst,Mid,24,Female,6.6,9595,Yes,2,3,3,11,4,6.6,36,4,3.9,Yes
+EMP-1577,Operations,Operations Specialist,Senior,41,Male,3.7,8605,No,1,2,2,16,0,1.0,40,1,3.3,No
+EMP-1578,Customer Success,Customer Success Mgr,Mid,29,Female,3.4,6995,Yes,2,2,4,3,1,3.4,39,2,2.4,No
+EMP-1579,Operations,Supply Analyst,Mid,26,Male,4.8,7986,No,1,4,3,15,3,2.0,23,3,3.2,No
+EMP-1580,Sales,Enterprise AE,Mid,26,Female,12.3,8154,Yes,2,3,2,21,1,0.0,34,3,5.5,No
+EMP-1581,Product,Product Manager,Junior,22,Male,4.2,6006,No,4,3,4,9,2,2.6,19,5,3.8,No
+EMP-1582,Product,Group PM,Lead,35,Male,5.0,15445,Yes,2,3,3,12,5,1.0,24,4,3.4,No
+EMP-1583,Engineering,Platform Engineer,Mid,23,Female,1.3,8016,Yes,2,2,3,46,3,0.2,15,2,0.5,Yes
+EMP-1584,Sales,Sales Development Rep,Junior,21,Male,2.5,5047,No,3,1,3,22,3,0.3,19,3,0.9,Yes
+EMP-1585,Operations,Operations Specialist,Mid,28,Male,2.4,7886,No,2,4,3,6,1,0.0,25,3,2.0,No
+EMP-1586,Customer Success,Support Lead,Lead,35,Male,4.3,10832,Yes,2,3,1,8,2,4.3,22,4,1.9,No
+EMP-1587,Engineering,Software Engineer,Mid,34,Female,2.7,7186,No,3,3,3,10,2,0.7,19,5,1.9,No
+EMP-1588,Sales,Sales Manager,Senior,35,Male,5.6,8992,No,1,4,3,23,1,4.8,12,2,4.2,No
+EMP-1589,Engineering,Platform Engineer,Lead,39,Male,4.6,16868,No,3,1,4,6,0,2.8,52,3,2.4,No
+EMP-1590,Engineering,Engineering Lead,Junior,22,Female,1.5,6053,Yes,1,3,4,20,4,0.2,22,5,1.0,No
+EMP-1591,Finance,Financial Analyst,Senior,33,Male,6.6,10353,No,3,1,1,20,1,0.8,32,4,3.3,No
+EMP-1592,Product,Product Manager,Mid,31,Female,1.8,5678,No,4,3,4,13,3,1.3,7,5,1.7,No
+EMP-1593,Sales,Sales Manager,Junior,28,Male,2.8,4280,Yes,3,4,2,24,3,1.2,44,3,2.4,No
+EMP-1594,Customer Success,Support Lead,Senior,34,Female,4.1,9756,No,2,1,1,6,2,1.3,30,2,2.1,Yes
+EMP-1595,Engineering,QA Engineer,Manager,46,Female,6.0,17632,No,3,4,3,27,1,2.0,23,4,4.0,No
+EMP-1596,Sales,Account Executive,Mid,29,Non-binary,6.5,7580,Yes,2,3,4,2,2,6.0,23,2,4.2,Yes
+EMP-1597,Customer Success,Support Lead,Senior,38,Male,14.3,10196,Yes,3,3,4,6,1,0.8,38,4,13.2,No
+EMP-1598,Customer Success,Onboarding Specialist,Mid,27,Male,3.6,7251,Yes,2,1,4,2,0,0.6,4,4,2.1,Yes
+EMP-1599,Finance,FP&A Manager,Senior,26,Male,3.2,10830,No,3,3,2,7,0,0.0,18,3,2.2,No
+EMP-1600,Customer Success,Support Lead,Senior,35,Female,3.1,9617,No,2,3,2,20,2,1.5,27,3,2.8,Yes
+EMP-1601,Product,Group PM,Senior,37,Female,3.1,11191,No,1,2,1,16,3,2.1,26,4,1.4,Yes
+EMP-1602,Marketing,Product Marketing Mgr,Senior,37,Female,5.0,10551,No,3,3,3,15,5,0.7,58,5,3.4,No
+EMP-1603,Operations,Program Coordinator,Junior,27,Male,0.5,4411,No,3,1,3,6,1,0.3,24,3,0.2,Yes
+EMP-1604,Marketing,Content Strategist,Senior,32,Female,2.6,8436,Yes,2,4,1,12,2,1.5,40,4,1.9,Yes
+EMP-1605,Finance,Financial Analyst,Senior,30,Male,5.0,11235,Yes,3,2,3,28,0,0.7,50,2,2.8,No
+EMP-1606,Marketing,Content Strategist,Senior,36,Female,6.8,11225,Yes,3,3,3,7,5,1.8,36,5,6.3,Yes
+EMP-1607,Operations,Program Coordinator,Junior,27,Female,5.3,5214,Yes,4,4,3,7,3,5.3,20,4,3.2,Yes
+EMP-1608,Engineering,Engineering Lead,Mid,26,Female,3.7,8688,No,3,3,3,7,5,3.7,13,2,1.6,No
+EMP-1609,Marketing,Content Strategist,Mid,34,Female,5.5,6313,Yes,4,4,2,14,2,2.8,37,4,4.7,No
+EMP-1610,Product,Product Analyst,Junior,21,Female,5.9,4995,Yes,3,4,3,19,1,2.8,48,4,5.0,No
+EMP-1611,Customer Success,Customer Success Mgr,Mid,26,Male,2.8,6035,Yes,1,2,3,22,2,2.8,35,4,2.1,No
+EMP-1612,Customer Success,Onboarding Specialist,Mid,36,Female,6.2,6932,Yes,1,3,2,10,1,0.6,43,3,5.0,Yes
+EMP-1613,Finance,Accounting Specialist,Senior,38,Male,2.3,10076,Yes,4,3,1,9,1,2.3,59,4,1.2,Yes
+EMP-1614,Finance,FP&A Manager,Mid,27,Male,1.7,6233,Yes,1,1,4,8,0,1.7,38,4,1.2,Yes
+EMP-1615,Sales,Sales Development Rep,Lead,39,Male,4.3,11040,Yes,2,3,3,18,0,1.8,15,3,1.6,Yes
+EMP-1616,Marketing,Growth Marketer,Senior,35,Male,2.3,7062,No,3,1,2,3,2,0.0,29,2,1.1,No
+EMP-1617,Marketing,Content Strategist,Senior,22,Female,5.7,6290,No,2,4,3,11,5,1.1,44,5,5.2,No
+EMP-1618,Sales,Account Executive,Mid,25,Female,2.6,6798,No,2,3,3,11,2,2.6,25,4,2.1,No
+EMP-1619,Engineering,QA Engineer,Mid,29,Female,3.2,10481,No,3,3,2,20,3,3.2,46,3,1.6,No
+EMP-1620,Engineering,QA Engineer,Senior,32,Non-binary,4.2,14245,No,2,3,2,4,1,2.5,27,5,1.8,No
+EMP-1621,Marketing,Product Marketing Mgr,Manager,42,Male,4.6,12769,No,3,4,4,21,3,0.2,32,2,4.2,No
+EMP-1622,Product,Group PM,Mid,34,Female,2.3,7848,No,1,3,3,17,2,1.6,24,4,1.0,No
+EMP-1623,Finance,Financial Analyst,Mid,28,Female,4.7,6283,No,3,4,2,39,0,1.6,30,3,2.4,No
+EMP-1624,Product,Product Manager,Senior,29,Male,3.4,9304,No,2,4,4,34,2,0.1,31,1,1.6,No
+EMP-1625,Finance,Financial Analyst,Senior,35,Male,4.1,9058,No,3,1,3,26,0,0.9,9,5,1.5,No
+EMP-1626,Sales,Account Executive,Junior,24,Male,3.6,4600,Yes,1,1,3,2,3,1.8,23,4,1.9,No
+EMP-1627,Marketing,Product Marketing Mgr,Mid,28,Male,6.5,7109,Yes,2,2,2,4,4,2.2,13,2,6.1,Yes
+EMP-1628,Engineering,Software Engineer,Mid,28,Male,6.2,8923,No,4,3,1,24,1,2.9,23,5,3.4,No
+EMP-1629,Customer Success,Customer Success Mgr,Manager,51,Male,4.4,14588,Yes,1,3,2,11,2,0.5,18,5,2.9,No
+EMP-1630,Marketing,Product Marketing Mgr,Mid,21,Female,2.2,6444,No,3,2,4,34,2,2.2,40,4,1.8,No
+EMP-1631,Finance,FP&A Manager,Mid,27,Female,7.3,8020,No,2,4,3,13,0,1.0,40,2,5.0,No
+EMP-1632,Operations,Operations Specialist,Manager,41,Non-binary,4.3,11978,No,2,1,4,19,2,0.2,35,2,3.4,No
+EMP-1633,Engineering,Platform Engineer,Mid,25,Male,4.6,7056,Yes,1,4,1,18,3,1.4,13,4,3.4,Yes
+EMP-1634,Sales,Enterprise AE,Junior,29,Female,0.7,3667,No,4,3,3,13,2,0.7,27,5,0.5,No
+EMP-1635,Engineering,QA Engineer,Junior,29,Male,0.5,5634,No,3,3,3,24,0,0.5,12,2,0.4,No
+EMP-1636,Engineering,Engineering Lead,Junior,25,Female,2.9,5253,No,2,1,3,20,2,2.6,26,3,2.4,No
+EMP-1637,Customer Success,Onboarding Specialist,Junior,24,Male,2.4,3291,No,3,3,2,5,0,2.1,36,2,1.9,Yes
+EMP-1638,Marketing,Growth Marketer,Mid,28,Female,5.3,7060,No,3,4,3,48,0,0.7,40,3,4.4,Yes
+EMP-1639,Marketing,Content Strategist,Senior,34,Male,3.1,8147,No,3,2,1,4,0,0.1,34,4,1.4,Yes
+EMP-1640,Operations,Supply Analyst,Senior,34,Male,4.9,11387,No,4,3,1,7,0,2.1,43,1,3.7,No
+EMP-1641,Marketing,Content Strategist,Junior,24,Female,4.4,4374,No,3,3,4,19,2,1.9,31,4,3.5,No
+EMP-1642,Marketing,Content Strategist,Senior,35,Female,3.2,10387,Yes,3,2,2,17,2,0.4,25,4,1.7,No
+EMP-1643,Engineering,Engineering Lead,Junior,28,Male,2.2,6109,Yes,1,3,1,22,3,0.3,38,3,1.9,Yes
+EMP-1644,Sales,Sales Manager,Manager,35,Female,3.6,12836,Yes,4,3,4,11,1,0.7,39,5,1.9,No
+EMP-1645,Customer Success,Customer Success Mgr,Junior,21,Female,4.7,4471,No,3,4,2,18,0,2.0,22,2,2.3,No
+EMP-1646,Operations,Supply Analyst,Senior,26,Male,5.6,10255,No,2,3,3,7,3,0.4,33,1,4.9,No
+EMP-1647,Engineering,QA Engineer,Mid,33,Female,4.9,8577,No,4,1,4,13,4,3.0,24,3,2.4,No
+EMP-1648,Product,Product Designer,Senior,35,Female,3.9,11630,No,4,4,3,32,0,3.2,4,3,2.3,No
+EMP-1649,Customer Success,Onboarding Specialist,Mid,31,Female,4.7,5544,No,3,2,1,4,1,0.5,33,3,2.7,Yes
+EMP-1650,Engineering,Software Engineer,Senior,28,Male,4.0,12451,Yes,2,4,3,25,1,0.2,12,5,3.6,Yes
+EMP-1651,Sales,Sales Development Rep,Mid,37,Female,8.1,7185,Yes,3,3,3,11,4,0.4,32,3,5.0,Yes
+EMP-1652,Operations,Program Coordinator,Manager,38,Female,5.2,14604,No,4,1,2,6,1,5.2,10,3,4.0,No
+EMP-1653,Customer Success,Support Lead,Mid,30,Female,6.0,7499,No,3,3,3,6,0,0.4,19,4,5.0,No
+EMP-1654,Sales,Sales Manager,Senior,38,Female,3.9,10728,No,2,1,4,11,2,0.4,23,5,2.8,No
+EMP-1655,Operations,Operations Specialist,Lead,34,Female,8.5,13457,No,2,4,2,26,2,0.2,42,3,7.8,No
+EMP-1656,Sales,Account Executive,Manager,39,Female,4.0,15731,No,2,4,2,18,0,0.1,22,1,3.3,No
+EMP-1657,Operations,Operations Specialist,Mid,30,Female,4.4,7260,No,1,3,3,4,1,0.2,15,3,2.6,No
+EMP-1658,Sales,Sales Development Rep,Mid,42,Female,2.4,8116,No,3,3,3,25,1,2.4,32,3,2.2,No
+EMP-1659,Customer Success,Onboarding Specialist,Mid,30,Male,4.0,6486,Yes,1,3,4,22,0,0.0,25,3,2.7,Yes
+EMP-1660,Sales,Sales Manager,Mid,36,Female,2.5,7030,No,3,3,2,2,0,1.4,37,4,0.9,No
+EMP-1661,Sales,Sales Manager,Senior,39,Female,4.3,11123,No,4,1,1,6,3,0.2,16,3,2.2,No
+EMP-1662,Operations,Operations Specialist,Manager,43,Male,4.5,13024,No,3,4,3,28,2,1.8,31,3,3.3,No
+EMP-1663,Engineering,QA Engineer,Manager,37,Male,6.8,15140,No,2,2,4,13,3,0.3,58,4,3.0,No
+EMP-1664,Engineering,Platform Engineer,Mid,34,Male,4.5,8896,No,4,2,1,24,3,4.1,25,3,3.2,No
+EMP-1665,Sales,Account Executive,Senior,27,Female,3.2,9559,No,2,2,4,1,1,3.2,30,2,1.8,No
+EMP-1666,Marketing,Content Strategist,Lead,45,Female,3.7,10580,No,4,4,3,1,2,2.9,8,4,2.5,No
+EMP-1667,Marketing,Growth Marketer,Manager,42,Female,3.9,15139,No,1,4,1,20,3,2.0,18,1,1.4,No
+EMP-1668,Finance,Accounting Specialist,Junior,21,Female,1.2,5615,Yes,3,2,3,8,0,1.2,34,2,1.0,Yes
+EMP-1669,Sales,Enterprise AE,Mid,27,Female,5.2,5831,Yes,2,2,2,21,0,1.6,24,1,2.9,Yes
+EMP-1670,Sales,Sales Development Rep,Lead,41,Male,3.4,14100,No,2,4,3,25,0,0.9,35,3,1.5,No
+EMP-1671,Engineering,QA Engineer,Mid,28,Female,4.2,5809,Yes,3,3,2,8,3,0.2,33,4,2.6,No
+EMP-1672,Customer Success,Onboarding Specialist,Mid,32,Male,2.6,6039,Yes,1,4,3,12,2,2.6,12,3,1.7,Yes
+EMP-1673,Finance,FP&A Manager,Manager,37,Female,7.7,20220,No,3,4,2,10,1,2.2,40,3,5.6,No
+EMP-1674,Customer Success,Customer Success Mgr,Manager,35,Female,11.0,14555,No,2,3,4,8,1,0.6,13,3,7.3,No
+EMP-1675,Customer Success,Customer Success Mgr,Manager,41,Male,2.8,13257,Yes,2,1,4,15,3,1.5,19,2,1.1,No
+EMP-1676,Sales,Enterprise AE,Lead,38,Male,3.6,13761,Yes,2,3,3,23,0,0.0,31,4,3.1,No
+EMP-1677,Operations,Operations Specialist,Mid,27,Female,2.6,5149,No,3,4,3,7,1,1.3,47,5,1.6,No
+EMP-1678,Product,Product Analyst,Mid,35,Male,3.1,7895,No,1,2,4,7,3,0.9,16,3,1.2,Yes
+EMP-1679,Engineering,Software Engineer,Senior,30,Female,3.8,11721,No,3,4,2,8,3,0.1,30,3,3.1,No
+EMP-1680,Sales,Enterprise AE,Senior,35,Female,2.6,11857,No,3,3,4,19,1,0.0,30,4,1.9,No
+EMP-1681,Engineering,Engineering Lead,Mid,29,Male,9.4,7796,Yes,2,4,3,25,1,0.7,36,2,7.0,Yes
+EMP-1682,Engineering,Software Engineer,Senior,27,Female,3.9,11120,No,3,3,4,10,5,3.9,42,3,2.4,No
+EMP-1683,Engineering,Platform Engineer,Mid,23,Female,4.5,7463,Yes,1,1,2,2,2,4.5,23,5,2.7,Yes
+EMP-1684,Product,Group PM,Senior,34,Male,5.4,10035,No,2,3,2,5,4,5.4,40,2,3.6,No
+EMP-1685,Customer Success,Onboarding Specialist,Mid,38,Female,1.5,7051,Yes,3,1,2,9,2,1.5,44,2,0.6,Yes
+EMP-1686,Sales,Account Executive,Mid,32,Female,2.8,6956,Yes,1,3,1,6,3,2.5,49,3,1.5,Yes
+EMP-1687,Sales,Account Executive,Junior,21,Female,4.5,4486,Yes,1,4,2,4,0,0.5,34,4,4.2,Yes
+EMP-1688,Finance,FP&A Manager,Junior,21,Male,6.7,4977,No,3,2,4,13,1,0.1,30,4,5.0,No
+EMP-1689,Marketing,Product Marketing Mgr,Lead,41,Male,4.3,11665,Yes,2,4,2,55,1,4.0,22,2,2.6,No
+EMP-1690,Product,Product Designer,Mid,29,Female,1.7,7187,No,1,1,1,6,1,1.7,10,4,0.8,Yes
+EMP-1691,Sales,Sales Development Rep,Mid,34,Female,2.5,5848,Yes,2,3,2,15,0,1.2,25,3,2.0,Yes
+EMP-1692,Operations,Program Coordinator,Senior,30,Male,3.6,8983,No,3,4,3,19,1,1.1,29,5,1.8,No
+EMP-1693,Sales,Account Executive,Senior,36,Female,3.6,9450,No,3,3,3,20,1,1.0,27,3,1.6,No
+EMP-1694,Sales,Account Executive,Junior,29,Male,1.4,4121,No,3,4,1,12,2,0.5,35,1,0.6,Yes
+EMP-1695,Operations,Program Coordinator,Mid,27,Male,1.6,6480,No,3,4,4,4,0,1.6,11,3,1.3,No
+EMP-1696,Product,Product Manager,Junior,23,Female,1.2,5215,No,3,3,4,23,1,1.2,26,2,0.9,No
+EMP-1697,Marketing,Product Marketing Mgr,Senior,34,Female,3.3,8977,No,4,4,2,3,2,0.9,52,4,1.3,No
+EMP-1698,Customer Success,Onboarding Specialist,Mid,31,Female,5.1,6530,Yes,2,1,4,11,2,0.0,40,3,2.1,No
+EMP-1699,Customer Success,Support Lead,Junior,25,Female,5.6,5670,No,2,3,2,10,0,2.8,35,3,4.1,No
+EMP-1700,Sales,Account Executive,Junior,29,Female,3.0,5864,No,2,2,3,5,2,2.7,33,2,2.1,Yes
+EMP-1701,Sales,Sales Manager,Senior,32,Male,2.7,8481,Yes,2,4,4,8,1,2.7,24,3,2.1,No
+EMP-1702,Sales,Account Executive,Junior,21,Female,1.9,4075,No,3,3,4,19,2,1.9,7,2,0.9,Yes
+EMP-1703,Engineering,Software Engineer,Lead,47,Male,2.6,12672,Yes,4,3,3,11,3,2.6,33,3,2.0,No
+EMP-1704,Operations,Program Coordinator,Junior,22,Male,6.8,5300,No,2,4,3,3,1,0.9,4,2,6.2,No
+EMP-1705,Sales,Enterprise AE,Senior,31,Female,3.2,9333,No,2,1,2,21,2,0.7,24,4,2.3,Yes
+EMP-1706,Customer Success,Support Lead,Mid,29,Female,4.3,6737,No,3,4,3,38,3,0.6,28,4,2.0,No
+EMP-1707,Marketing,Growth Marketer,Mid,29,Female,6.1,8946,No,4,1,3,4,0,0.4,23,2,4.6,No
+EMP-1708,Marketing,Growth Marketer,Junior,23,Male,8.0,5005,No,2,2,1,12,2,1.1,54,2,4.4,Yes
+EMP-1709,Product,Product Analyst,Lead,38,Female,6.9,16295,No,3,3,4,12,5,3.8,50,1,2.6,No
+EMP-1710,Product,Group PM,Lead,38,Male,4.1,15174,No,4,2,3,4,4,1.6,40,3,2.2,No
+EMP-1711,Finance,Accounting Specialist,Junior,26,Male,3.9,4689,No,3,3,1,29,2,0.4,17,3,3.5,No
+EMP-1712,Customer Success,Support Lead,Junior,21,Male,7.8,5277,No,3,4,4,13,0,0.0,51,3,4.7,No
+EMP-1713,Operations,Program Coordinator,Manager,49,Non-binary,4.1,12336,No,3,4,3,23,1,0.5,35,5,3.6,No
+EMP-1714,Operations,Program Coordinator,Senior,33,Male,2.4,10520,No,2,2,2,16,3,2.4,17,4,1.6,Yes
+EMP-1715,Marketing,Content Strategist,Junior,28,Male,1.4,4128,Yes,3,2,3,28,3,1.3,28,2,0.9,Yes
+EMP-1716,Engineering,QA Engineer,Junior,21,Male,3.8,5249,Yes,1,1,4,16,1,0.6,40,2,1.3,Yes
+EMP-1717,Customer Success,Onboarding Specialist,Senior,32,Male,3.6,7885,Yes,3,3,4,9,0,0.2,21,1,2.6,No
+EMP-1718,Engineering,QA Engineer,Senior,31,Male,4.1,10399,Yes,4,1,2,18,3,0.1,30,2,1.7,No
+EMP-1719,Customer Success,Onboarding Specialist,Senior,41,Male,5.7,8942,No,2,2,3,6,2,4.8,32,3,3.6,No
+EMP-1720,Finance,Accounting Specialist,Manager,38,Male,3.8,10937,No,3,4,4,19,4,0.6,15,2,1.9,No
+EMP-1721,Product,Product Designer,Mid,32,Male,3.2,7622,No,2,4,4,5,2,0.3,25,1,1.9,No
+EMP-1722,Product,Product Analyst,Mid,26,Male,2.5,7267,No,2,4,1,12,2,2.5,16,2,1.7,No
+EMP-1723,Engineering,Engineering Lead,Mid,27,Male,8.3,9836,No,3,1,3,10,1,1.1,38,4,3.0,No
+EMP-1724,Finance,FP&A Manager,Mid,28,Female,5.4,8112,No,2,3,4,15,1,3.9,17,1,2.8,No
+EMP-1725,Engineering,QA Engineer,Mid,35,Male,2.8,7446,No,3,2,1,31,2,0.3,32,5,2.6,No
+EMP-1726,Engineering,Software Engineer,Junior,21,Male,2.0,5086,No,2,2,3,8,0,2.0,11,3,0.8,No
+EMP-1727,Sales,Enterprise AE,Mid,23,Non-binary,8.9,7517,Yes,4,3,3,22,0,0.2,14,3,4.8,No
+EMP-1728,Engineering,Platform Engineer,Senior,25,Female,9.3,15107,No,2,4,3,29,1,0.3,14,3,5.0,No
+EMP-1729,Product,Product Manager,Junior,21,Male,3.7,4792,No,2,3,3,22,4,0.0,25,3,2.1,No
+EMP-1730,Product,Product Manager,Mid,25,Male,3.4,7191,Yes,3,2,1,15,1,2.3,30,3,2.6,Yes
+EMP-1731,Sales,Enterprise AE,Senior,27,Male,2.6,8379,No,3,3,4,14,1,0.5,32,3,1.3,No
+EMP-1732,Engineering,Engineering Lead,Senior,31,Male,3.0,9421,No,2,4,2,8,3,3.0,7,3,1.9,No
+EMP-1733,Engineering,QA Engineer,Senior,25,Male,2.5,11769,No,4,1,4,3,0,0.2,26,3,1.8,No
+EMP-1734,Sales,Sales Development Rep,Lead,33,Male,7.6,13877,No,2,4,3,13,1,1.7,19,1,4.1,No
+EMP-1735,Engineering,Software Engineer,Senior,39,Female,2.6,13123,No,1,2,1,30,4,2.6,34,4,2.4,No
+EMP-1736,Customer Success,Support Lead,Junior,27,Non-binary,2.0,4738,No,3,2,4,33,2,0.4,25,4,1.9,No
+EMP-1737,Engineering,Software Engineer,Mid,30,Female,1.3,10179,No,3,4,4,3,2,0.7,27,4,0.5,No
+EMP-1738,Sales,Sales Manager,Senior,29,Male,2.3,9550,No,3,1,2,32,3,2.3,19,5,1.3,Yes
+EMP-1739,Sales,Sales Manager,Mid,22,Male,5.0,6997,No,4,3,2,19,3,5.0,49,3,2.4,Yes
+EMP-1740,Sales,Sales Manager,Junior,21,Female,3.4,3975,Yes,3,1,3,17,3,1.4,13,5,1.6,Yes
+EMP-1741,Engineering,Platform Engineer,Mid,29,Female,3.4,8917,No,2,3,4,30,2,1.1,23,3,2.2,No
+EMP-1742,Engineering,Software Engineer,Mid,33,Female,2.7,8237,No,2,3,2,25,3,2.4,29,3,1.9,No
+EMP-1743,Operations,Operations Specialist,Mid,33,Male,1.4,6832,Yes,1,4,4,5,1,1.4,25,4,0.8,No
+EMP-1744,Engineering,Engineering Lead,Junior,28,Male,1.8,4628,No,3,4,2,7,2,0.4,19,2,0.9,Yes
+EMP-1745,Product,Product Manager,Lead,35,Female,4.5,14995,Yes,1,3,3,2,2,4.1,6,2,2.3,No
+EMP-1746,Product,Group PM,Manager,41,Male,6.5,17576,No,3,3,3,17,4,0.1,20,3,6.1,No
+EMP-1747,Sales,Account Executive,Junior,24,Female,5.3,4959,No,3,2,1,6,0,0.5,16,1,4.8,Yes
+EMP-1748,Product,Product Manager,Manager,40,Male,6.8,15831,No,3,3,4,9,4,2.3,48,3,2.7,No
+EMP-1749,Marketing,Growth Marketer,Junior,34,Female,3.3,5262,No,1,3,2,28,5,1.4,55,4,2.5,No
+EMP-1750,Operations,Program Coordinator,Manager,33,Female,5.1,17433,No,2,1,4,18,0,1.5,27,3,3.2,No
+EMP-1751,Sales,Enterprise AE,Manager,40,Female,5.5,13011,Yes,4,4,1,19,0,0.3,11,1,4.2,No
+EMP-1752,Sales,Sales Development Rep,Junior,30,Male,1.7,4954,Yes,3,2,2,47,4,1.7,37,1,1.2,Yes
+EMP-1753,Sales,Enterprise AE,Senior,27,Female,4.4,6561,No,3,1,4,1,0,0.6,16,5,3.9,No
+EMP-1754,Product,Product Analyst,Manager,38,Male,4.8,17972,Yes,3,4,3,6,3,2.4,21,5,1.9,No
+EMP-1755,Customer Success,Onboarding Specialist,Manager,39,Male,12.8,12099,No,4,3,2,10,0,0.0,20,4,7.2,No
+EMP-1756,Engineering,QA Engineer,Manager,40,Female,5.6,16536,No,2,3,3,7,1,1.4,22,2,5.3,No
+EMP-1757,Sales,Account Executive,Senior,27,Female,2.0,8071,No,4,2,2,23,0,1.7,24,3,0.9,Yes
+EMP-1758,Finance,Financial Analyst,Junior,28,Female,1.9,4732,No,1,3,4,11,0,1.9,12,3,0.8,No
+EMP-1759,Engineering,QA Engineer,Lead,41,Male,4.3,16495,No,4,3,1,5,4,4.0,20,4,3.4,No
+EMP-1760,Product,Product Manager,Senior,36,Female,6.3,9048,Yes,2,2,3,16,1,6.3,40,3,5.1,Yes
+EMP-1761,Marketing,Content Strategist,Senior,30,Non-binary,5.0,9498,No,2,3,1,18,1,0.6,28,4,3.8,No
+EMP-1762,Engineering,Software Engineer,Mid,29,Female,4.0,7809,No,1,2,3,5,3,3.7,30,3,3.3,No
+EMP-1763,Engineering,Engineering Lead,Senior,30,Female,7.8,14867,No,4,2,4,11,5,0.9,4,5,6.0,No
+EMP-1764,Engineering,Software Engineer,Junior,24,Female,7.8,6292,Yes,3,1,4,18,2,0.4,39,3,3.4,No
+EMP-1765,Operations,Operations Specialist,Senior,44,Female,5.8,8288,Yes,2,2,3,29,2,3.9,20,3,4.1,Yes
+EMP-1766,Engineering,QA Engineer,Junior,25,Male,2.1,5087,No,2,2,2,7,0,2.1,41,3,1.7,Yes
+EMP-1767,Engineering,Software Engineer,Senior,29,Male,3.6,13752,Yes,2,4,2,19,4,3.6,30,4,3.1,No
+EMP-1768,Engineering,Platform Engineer,Lead,39,Female,7.8,17320,No,2,3,4,8,3,0.7,21,5,3.9,No
+EMP-1769,Engineering,Platform Engineer,Mid,23,Male,2.8,7240,No,3,2,1,14,4,1.7,8,3,1.2,No
+EMP-1770,Customer Success,Customer Success Mgr,Mid,24,Male,3.3,6222,No,1,3,3,6,2,1.8,54,5,2.7,No
+EMP-1771,Sales,Sales Manager,Mid,24,Male,2.6,6713,No,4,2,2,19,3,0.7,38,3,1.3,No
+EMP-1772,Customer Success,Support Lead,Manager,39,Non-binary,3.6,12455,Yes,4,3,4,26,1,3.6,38,3,1.3,No
+EMP-1773,Customer Success,Customer Success Mgr,Senior,38,Male,11.4,8257,No,1,4,3,12,2,0.4,50,3,9.6,No
+EMP-1774,Operations,Program Coordinator,Mid,32,Male,3.3,6037,No,3,3,3,11,2,3.3,31,1,2.2,No
+EMP-1775,Engineering,QA Engineer,Junior,27,Male,6.9,6871,Yes,4,3,4,10,1,6.9,44,4,3.8,Yes
+EMP-1776,Operations,Supply Analyst,Junior,21,Male,2.1,4117,No,4,2,4,4,3,0.5,22,2,0.7,No
+EMP-1777,Customer Success,Onboarding Specialist,Mid,27,Male,2.4,6241,No,3,1,3,22,2,0.8,37,3,0.9,Yes
+EMP-1778,Engineering,Engineering Lead,Manager,42,Female,6.5,18236,Yes,1,3,4,28,4,1.6,20,3,5.4,No
+EMP-1779,Marketing,Content Strategist,Senior,31,Male,6.8,12980,No,1,3,3,7,2,6.8,22,4,4.4,No
+EMP-1780,Operations,Supply Analyst,Junior,24,Non-binary,5.5,4600,Yes,3,3,3,15,3,0.2,29,5,2.4,No
+EMP-1781,Sales,Enterprise AE,Lead,40,Female,4.4,14475,No,2,4,1,19,0,0.6,13,4,2.5,No
+EMP-1782,Operations,Program Coordinator,Mid,27,Male,5.0,6294,No,3,2,3,8,4,1.7,32,3,2.2,No
+EMP-1783,Product,Product Analyst,Lead,39,Male,3.9,13787,No,3,4,3,33,0,0.2,24,3,1.6,No
+EMP-1784,Customer Success,Customer Success Mgr,Mid,36,Female,3.5,6462,No,3,3,1,15,2,3.5,4,3,1.8,No
+EMP-1785,Finance,Accounting Specialist,Senior,33,Male,3.7,9524,Yes,2,2,2,3,0,0.4,23,5,2.5,No
+EMP-1786,Sales,Enterprise AE,Manager,46,Male,4.4,14354,No,3,1,3,26,2,0.1,24,2,2.1,No
+EMP-1787,Operations,Operations Specialist,Mid,32,Non-binary,3.6,7312,No,4,3,2,12,1,0.7,38,5,2.0,No
+EMP-1788,Sales,Sales Manager,Senior,27,Female,2.7,8777,No,2,2,3,9,3,2.7,31,4,1.7,No
+EMP-1789,Marketing,Product Marketing Mgr,Manager,36,Female,7.5,15235,Yes,1,3,3,20,4,0.4,45,4,4.5,No
+EMP-1790,Customer Success,Support Lead,Junior,21,Male,2.0,4570,Yes,4,3,2,8,1,0.2,34,4,0.9,No
+EMP-1791,Engineering,Software Engineer,Junior,21,Female,4.9,5120,Yes,2,3,2,32,4,1.0,21,3,1.8,Yes
+EMP-1792,Sales,Enterprise AE,Senior,34,Female,2.9,11027,Yes,3,3,3,27,2,2.9,27,3,1.1,No
+EMP-1793,Sales,Enterprise AE,Mid,32,Female,2.7,6981,Yes,3,3,2,34,1,0.6,24,3,1.5,Yes
+EMP-1794,Engineering,QA Engineer,Junior,31,Female,1.2,5194,Yes,3,3,3,45,2,1.2,34,2,0.9,Yes
+EMP-1795,Engineering,Engineering Lead,Mid,30,Male,1.8,6059,No,4,4,3,18,1,1.8,29,4,0.8,No
+EMP-1796,Sales,Sales Development Rep,Senior,32,Male,3.0,9327,No,4,1,4,13,0,0.7,20,3,2.5,No
+EMP-1797,Engineering,QA Engineer,Mid,21,Male,2.0,8371,Yes,1,4,1,8,2,1.4,28,5,1.6,No
+EMP-1798,Engineering,QA Engineer,Mid,29,Male,1.8,9654,No,2,1,3,20,2,0.7,34,5,0.6,No
+EMP-1799,Marketing,Product Marketing Mgr,Lead,38,Female,4.8,13486,No,2,2,2,45,2,0.6,16,2,1.8,Yes
+EMP-1800,Customer Success,Support Lead,Mid,30,Female,4.7,7488,No,3,3,4,4,4,1.9,32,2,2.2,Yes
+EMP-1801,Marketing,Content Strategist,Lead,47,Female,6.2,11070,No,3,1,1,16,0,6.2,9,3,2.4,No
+EMP-1802,Sales,Sales Manager,Mid,35,Female,1.4,6647,No,3,2,3,3,3,1.0,41,2,0.9,No
+EMP-1803,Operations,Operations Specialist,Manager,45,Female,4.6,15895,No,4,2,3,3,3,4.6,34,4,1.7,No
+EMP-1804,Customer Success,Onboarding Specialist,Senior,30,Female,3.6,8103,Yes,3,3,2,29,2,1.2,48,4,3.0,No
+EMP-1805,Engineering,QA Engineer,Junior,23,Female,6.4,6514,No,3,3,4,26,2,2.1,15,4,4.1,No
+EMP-1806,Engineering,Software Engineer,Lead,38,Female,4.3,16306,No,3,1,1,8,1,1.1,42,3,3.4,No
+EMP-1807,Customer Success,Onboarding Specialist,Mid,26,Male,3.2,6627,No,3,3,2,5,3,0.4,39,4,2.6,No
+EMP-1808,Engineering,QA Engineer,Junior,27,Male,0.9,5060,No,1,2,3,35,3,0.1,26,4,0.6,No
+EMP-1809,Product,Product Analyst,Junior,27,Male,1.5,4495,No,3,4,3,6,4,1.5,23,5,1.4,No
+EMP-1810,Finance,Financial Analyst,Senior,29,Male,2.4,12428,No,3,1,2,4,0,0.8,15,4,2.3,No
+EMP-1811,Engineering,Platform Engineer,Junior,30,Male,2.8,5879,Yes,2,3,2,6,3,2.8,12,4,1.6,Yes
+EMP-1812,Engineering,Software Engineer,Mid,29,Female,7.2,9175,Yes,2,3,2,17,2,1.2,19,2,3.1,No
+EMP-1813,Finance,Accounting Specialist,Junior,21,Male,1.5,4582,No,3,3,4,49,2,0.0,13,4,0.9,No
+EMP-1814,Customer Success,Customer Success Mgr,Mid,29,Female,3.0,6421,Yes,2,4,3,8,2,1.6,47,3,1.5,Yes
+EMP-1815,Engineering,QA Engineer,Mid,30,Female,2.1,8187,No,4,2,2,29,1,2.1,10,3,1.4,No
+EMP-1816,Operations,Program Coordinator,Mid,33,Female,2.4,6770,Yes,2,3,3,14,0,2.1,30,3,1.4,No
+EMP-1817,Operations,Program Coordinator,Mid,27,Female,3.6,7190,No,3,3,4,2,0,3.6,33,3,2.3,No
+EMP-1818,Product,Product Manager,Junior,29,Female,8.5,5248,No,3,3,4,8,1,1.5,32,2,6.9,No
+EMP-1819,Customer Success,Support Lead,Senior,35,Male,7.8,8059,No,1,2,1,26,0,0.5,33,2,4.0,No
+EMP-1820,Sales,Account Executive,Mid,23,Male,8.2,7720,No,3,2,3,25,0,1.1,39,4,5.5,Yes
+EMP-1821,Engineering,Software Engineer,Senior,28,Male,6.4,9637,No,2,1,2,7,2,2.0,23,4,3.5,No
+EMP-1822,Customer Success,Customer Success Mgr,Junior,30,Male,2.3,4072,No,2,1,2,21,2,2.3,29,5,1.9,Yes
+EMP-1823,Sales,Account Executive,Junior,30,Male,2.0,4306,No,3,4,4,12,2,0.3,24,4,1.5,No
+EMP-1824,Customer Success,Support Lead,Mid,30,Female,2.2,6667,No,1,4,4,17,1,2.2,44,3,0.8,No
+EMP-1825,Operations,Operations Specialist,Mid,36,Male,2.9,8073,Yes,3,2,1,30,0,0.1,53,4,2.2,Yes
+EMP-1826,Engineering,QA Engineer,Mid,34,Male,7.2,6758,No,3,3,4,8,3,0.0,14,3,3.3,No
+EMP-1827,Customer Success,Onboarding Specialist,Lead,41,Female,8.6,16112,No,2,3,3,10,1,0.6,4,3,6.7,No
+EMP-1828,Sales,Account Executive,Mid,25,Female,11.3,7825,No,4,2,4,30,0,2.7,35,5,7.8,No
+EMP-1829,Operations,Supply Analyst,Mid,37,Male,3.7,6896,No,3,3,4,46,1,0.3,41,5,2.2,No
+EMP-1830,Sales,Account Executive,Senior,36,Male,2.6,8046,No,3,3,3,24,4,2.6,51,2,2.0,No
+EMP-1831,Customer Success,Onboarding Specialist,Junior,23,Male,3.8,4879,No,3,2,4,16,1,2.7,37,4,3.3,No
+EMP-1832,Customer Success,Onboarding Specialist,Mid,26,Male,9.3,7187,No,4,3,2,24,4,0.4,45,2,7.6,No
+EMP-1833,Sales,Enterprise AE,Mid,30,Female,7.8,7534,No,2,2,3,8,0,0.5,48,5,5.3,No
+EMP-1834,Customer Success,Customer Success Mgr,Mid,21,Male,2.6,4869,No,1,1,2,14,0,0.4,46,4,2.0,Yes
+EMP-1835,Marketing,Product Marketing Mgr,Junior,28,Female,1.1,4454,Yes,4,3,4,3,1,1.1,39,2,0.7,Yes
+EMP-1836,Customer Success,Onboarding Specialist,Lead,34,Female,3.2,12658,No,1,3,1,8,2,2.8,13,4,2.6,No
+EMP-1837,Marketing,Growth Marketer,Manager,43,Male,4.0,13902,Yes,2,4,3,18,2,0.5,28,3,3.4,Yes
+EMP-1838,Finance,Accounting Specialist,Junior,23,Female,1.8,5532,No,3,2,4,15,2,0.6,32,1,0.8,No
+EMP-1839,Sales,Account Executive,Senior,33,Male,3.7,11239,Yes,3,3,2,1,4,1.1,27,4,1.8,No
+EMP-1840,Product,Group PM,Senior,31,Female,5.7,10633,No,3,4,2,11,2,0.1,28,4,2.9,No
+EMP-1841,Engineering,Engineering Lead,Mid,28,Male,2.8,9694,Yes,4,3,2,15,0,2.8,47,3,1.3,No
+EMP-1842,Marketing,Growth Marketer,Lead,47,Male,4.8,12695,No,1,4,3,15,3,0.2,19,4,2.8,No
+EMP-1843,Product,Product Analyst,Senior,40,Male,2.3,10880,Yes,3,4,2,4,1,1.3,38,1,1.1,No
+EMP-1844,Sales,Enterprise AE,Manager,43,Male,3.9,14752,No,3,4,3,22,2,1.7,32,3,2.8,No
+EMP-1845,Engineering,QA Engineer,Manager,41,Male,3.9,17250,No,2,4,3,42,4,1.0,18,4,1.6,No
+EMP-1846,Operations,Operations Specialist,Junior,29,Male,0.7,3000,No,4,3,4,24,1,0.7,15,3,0.4,No
+EMP-1847,Sales,Sales Manager,Mid,34,Male,2.7,6767,No,3,3,4,14,0,0.9,8,3,2.0,No
+EMP-1848,Customer Success,Support Lead,Senior,30,Male,2.3,7401,Yes,1,4,2,36,2,0.9,34,5,1.4,No
+EMP-1849,Engineering,Engineering Lead,Junior,25,Female,1.9,6420,No,4,4,4,8,0,1.9,27,4,1.1,No
+EMP-1850,Finance,FP&A Manager,Mid,21,Female,3.6,8891,Yes,4,1,4,20,0,1.3,18,3,3.0,No
+EMP-1851,Engineering,Engineering Lead,Manager,46,Female,9.1,20676,No,1,2,3,12,2,2.1,5,3,8.6,No
+EMP-1852,Engineering,QA Engineer,Junior,34,Female,1.4,5168,No,3,2,3,36,1,0.4,33,5,1.0,Yes
+EMP-1853,Operations,Operations Specialist,Mid,29,Female,3.5,5798,No,2,4,1,6,0,1.4,26,5,1.4,No
+EMP-1854,Operations,Supply Analyst,Lead,28,Female,3.7,10921,Yes,1,2,3,6,2,1.1,19,2,1.5,No
+EMP-1855,Engineering,Software Engineer,Mid,32,Male,1.5,9786,Yes,1,2,3,31,2,1.1,16,3,1.4,Yes
+EMP-1856,Product,Product Manager,Mid,25,Female,7.4,7758,No,4,3,2,19,2,0.8,25,2,5.6,No
+EMP-1857,Marketing,Product Marketing Mgr,Manager,38,Male,5.4,10530,No,2,1,1,32,5,1.3,34,2,4.3,No
+EMP-1858,Operations,Program Coordinator,Mid,32,Female,4.4,7535,No,2,4,2,6,0,1.0,24,3,3.3,Yes
+EMP-1859,Sales,Enterprise AE,Junior,26,Male,7.4,5974,No,3,3,3,7,0,7.4,14,4,3.4,Yes
+EMP-1860,Product,Product Analyst,Junior,23,Female,1.9,6161,No,3,2,1,17,4,1.9,27,4,1.2,Yes
+EMP-1861,Marketing,Growth Marketer,Manager,38,Male,3.4,15912,No,2,2,3,3,0,0.5,41,5,2.8,No
+EMP-1862,Marketing,Growth Marketer,Mid,30,Female,2.1,7668,No,2,4,4,16,4,0.1,28,3,1.8,No
+EMP-1863,Marketing,Product Marketing Mgr,Mid,27,Male,1.6,6680,Yes,2,3,2,9,3,0.2,29,3,0.8,Yes
+EMP-1864,Customer Success,Onboarding Specialist,Junior,21,Female,5.5,3375,No,3,3,1,12,1,0.7,24,2,3.9,No
+EMP-1865,Engineering,QA Engineer,Mid,28,Male,9.5,9200,No,3,2,2,22,1,1.5,17,2,4.2,No
+EMP-1866,Operations,Supply Analyst,Manager,43,Female,5.3,15089,No,1,4,2,22,1,1.5,17,2,4.9,No
+EMP-1867,Operations,Operations Specialist,Mid,28,Male,4.9,6658,No,3,4,4,41,3,1.1,8,5,2.5,No
+EMP-1868,Marketing,Product Marketing Mgr,Manager,35,Female,7.5,14905,No,3,3,3,28,0,5.2,42,2,5.9,No
+EMP-1869,Engineering,Engineering Lead,Mid,33,Male,8.4,7958,No,2,3,4,2,3,3.9,34,4,4.1,No
+EMP-1870,Engineering,QA Engineer,Mid,21,Male,9.3,8040,No,2,4,4,6,4,5.0,29,3,6.7,No
+EMP-1871,Marketing,Content Strategist,Lead,36,Female,2.7,14820,No,3,3,2,7,3,0.3,32,3,2.0,No
+EMP-1872,Engineering,QA Engineer,Mid,26,Female,2.4,9891,No,2,3,3,26,0,0.3,32,5,1.3,No
+EMP-1873,Finance,FP&A Manager,Mid,30,Female,3.3,7426,No,2,4,3,37,2,2.8,19,5,2.8,No
+EMP-1874,Sales,Enterprise AE,Lead,41,Female,3.6,13033,Yes,4,4,3,5,2,0.3,24,3,3.2,No
+EMP-1875,Marketing,Content Strategist,Mid,34,Non-binary,2.9,6004,No,3,3,2,26,0,2.6,22,5,2.5,Yes
+EMP-1876,Operations,Operations Specialist,Mid,26,Female,4.2,7197,No,3,4,2,14,3,0.2,58,3,2.3,No
+EMP-1877,Sales,Enterprise AE,Manager,44,Female,5.9,18313,Yes,2,3,3,12,0,1.6,40,4,4.7,No
+EMP-1878,Sales,Sales Development Rep,Junior,26,Male,4.9,3954,No,3,3,3,8,4,0.1,30,1,3.4,No
+EMP-1879,Customer Success,Onboarding Specialist,Mid,21,Female,3.4,6799,Yes,3,2,2,11,0,0.7,44,3,2.4,Yes
+EMP-1880,Customer Success,Customer Success Mgr,Junior,34,Female,0.4,4346,Yes,3,3,1,16,0,0.4,43,4,0.3,Yes
+EMP-1881,Sales,Account Executive,Mid,23,Male,2.7,7359,Yes,2,2,3,9,2,2.7,11,4,1.9,Yes
+EMP-1882,Customer Success,Support Lead,Junior,27,Male,3.3,5168,No,3,2,3,18,0,0.2,25,4,1.4,Yes
+EMP-1883,Finance,Accounting Specialist,Senior,36,Male,6.7,13795,No,2,4,3,12,0,2.5,28,3,4.0,No
+EMP-1884,Product,Product Designer,Junior,26,Male,4.7,5264,No,3,2,1,11,0,0.7,35,4,2.1,No
+EMP-1885,Engineering,QA Engineer,Senior,32,Non-binary,4.0,12618,Yes,3,4,2,21,4,1.8,25,3,2.1,No
+EMP-1886,Sales,Sales Development Rep,Mid,33,Female,2.3,6937,Yes,3,2,4,17,0,2.3,27,3,1.0,Yes
+EMP-1887,Sales,Sales Manager,Mid,22,Non-binary,3.2,6456,Yes,2,1,3,1,2,3.1,22,1,1.5,No
+EMP-1888,Engineering,Software Engineer,Mid,29,Male,1.3,8162,No,4,1,1,19,3,1.3,41,3,1.1,No
+EMP-1889,Engineering,Engineering Lead,Senior,31,Male,3.3,12452,Yes,4,3,3,16,2,3.3,11,2,2.2,No
+EMP-1890,Customer Success,Customer Success Mgr,Mid,26,Female,6.5,6991,Yes,2,3,3,29,1,0.2,23,4,2.4,No
+EMP-1891,Sales,Sales Development Rep,Mid,31,Female,3.2,6247,Yes,2,2,3,17,0,3.2,6,2,2.6,Yes
+EMP-1892,Finance,Accounting Specialist,Lead,43,Male,5.5,13082,No,3,3,2,10,4,5.5,16,4,4.9,No
+EMP-1893,Sales,Sales Manager,Senior,32,Male,2.4,9126,No,4,3,3,8,2,1.7,32,2,2.1,No
+EMP-1894,Engineering,Software Engineer,Junior,29,Male,5.1,5126,No,3,1,4,3,5,4.0,32,4,4.3,No
+EMP-1895,Marketing,Content Strategist,Manager,41,Male,4.8,15066,No,2,2,3,13,3,0.0,24,3,4.5,No
+EMP-1896,Operations,Operations Specialist,Mid,25,Male,4.0,6991,No,3,1,2,7,3,1.6,41,3,2.8,Yes
+EMP-1897,Sales,Account Executive,Junior,24,Female,3.8,5303,No,1,1,1,32,4,1.3,44,4,3.5,No
+EMP-1898,Engineering,Engineering Lead,Mid,28,Female,5.7,7700,No,2,2,1,14,2,5.7,27,5,5.2,No
+EMP-1899,Engineering,QA Engineer,Junior,22,Female,3.0,5105,No,2,3,4,5,4,0.6,31,5,1.6,No
+EMP-1900,Product,Product Designer,Mid,31,Female,3.1,9287,Yes,1,3,4,2,0,1.6,23,3,2.7,Yes
+EMP-1901,Product,Product Analyst,Senior,35,Female,2.6,10663,No,3,4,1,3,0,0.4,36,5,2.1,No
+EMP-1902,Sales,Sales Development Rep,Junior,21,Male,0.8,4497,No,2,3,4,18,1,0.8,14,4,0.7,No
+EMP-1903,Engineering,Platform Engineer,Lead,31,Male,5.0,14861,No,2,3,2,34,2,3.4,50,5,4.4,No
+EMP-1904,Product,Product Designer,Manager,43,Male,5.8,19244,Yes,3,2,3,20,2,2.6,42,1,3.4,No
+EMP-1905,Finance,Financial Analyst,Senior,30,Female,5.3,12333,No,2,1,3,12,1,0.0,14,1,3.1,No
+EMP-1906,Customer Success,Support Lead,Senior,35,Male,2.9,10146,No,3,3,2,47,1,0.1,19,2,2.1,Yes
+EMP-1907,Product,Product Designer,Senior,38,Male,3.3,11058,Yes,2,2,3,23,4,2.3,33,4,2.6,No
+EMP-1908,Engineering,Platform Engineer,Manager,35,Male,5.3,15715,Yes,1,2,3,17,2,2.0,24,2,4.7,No
+EMP-1909,Sales,Enterprise AE,Mid,23,Male,2.6,8503,Yes,2,4,2,10,0,1.5,35,2,2.3,No
+EMP-1910,Sales,Sales Manager,Junior,33,Male,11.2,5953,No,1,2,4,35,2,0.6,24,4,8.8,No
+EMP-1911,Marketing,Growth Marketer,Mid,31,Male,2.4,6371,No,2,1,2,11,3,0.0,46,5,2.2,No
+EMP-1912,Operations,Program Coordinator,Mid,27,Male,4.2,7823,No,2,4,1,7,3,3.2,28,3,1.9,Yes
+EMP-1913,Operations,Supply Analyst,Junior,21,Male,4.6,4230,No,2,2,4,13,0,2.0,57,4,4.2,No
+EMP-1914,Finance,Accounting Specialist,Senior,32,Female,6.3,12871,No,2,3,3,15,0,3.1,35,2,2.4,No
+EMP-1915,Finance,FP&A Manager,Junior,21,Female,1.9,5720,No,2,1,3,25,3,1.9,12,5,1.3,No
+EMP-1916,Finance,Accounting Specialist,Manager,45,Female,6.3,14373,No,2,3,2,7,0,1.5,53,1,2.5,No
+EMP-1917,Engineering,Software Engineer,Mid,26,Male,4.2,8935,Yes,1,4,1,8,3,1.1,41,3,2.9,No
+EMP-1918,Engineering,QA Engineer,Junior,30,Male,4.0,6114,No,4,3,2,8,2,0.2,33,3,2.3,No
+EMP-1919,Sales,Account Executive,Junior,23,Male,2.9,6130,Yes,1,3,3,12,1,1.3,36,3,1.2,No
+EMP-1920,Customer Success,Onboarding Specialist,Mid,24,Female,5.3,6075,Yes,1,2,3,5,3,1.3,14,4,3.9,Yes
+EMP-1921,Engineering,Engineering Lead,Mid,27,Female,3.8,9716,No,3,2,3,31,2,0.6,6,4,3.0,No
+EMP-1922,Operations,Supply Analyst,Junior,21,Male,1.0,4232,No,2,3,4,3,0,1.0,27,2,0.5,No
+EMP-1923,Customer Success,Support Lead,Mid,28,Female,3.7,5511,Yes,3,2,4,36,2,2.3,45,1,2.8,Yes
+EMP-1924,Product,Product Analyst,Junior,24,Male,3.3,5201,No,1,2,2,23,0,0.3,33,2,1.5,Yes
+EMP-1925,Engineering,Software Engineer,Mid,33,Female,5.1,8493,No,3,3,4,6,1,5.1,49,1,2.2,No
+EMP-1926,Sales,Sales Development Rep,Mid,21,Male,3.6,6144,No,4,4,4,12,1,1.8,44,5,1.6,No
+EMP-1927,Engineering,QA Engineer,Mid,34,Male,8.5,9353,No,2,4,4,7,2,0.7,28,4,6.0,No
+EMP-1928,Operations,Operations Specialist,Mid,33,Male,3.1,7299,Yes,1,4,3,23,2,3.1,42,2,2.5,Yes
+EMP-1929,Customer Success,Onboarding Specialist,Junior,31,Female,1.8,4316,Yes,2,3,2,33,1,1.3,46,2,1.3,Yes
+EMP-1930,Marketing,Content Strategist,Junior,25,Male,6.3,4548,No,4,4,2,55,2,3.8,27,4,5.3,Yes
+EMP-1931,Sales,Sales Manager,Junior,30,Male,2.4,4539,No,3,4,4,19,1,2.1,25,4,1.7,No
+EMP-1932,Sales,Account Executive,Senior,27,Male,4.3,9999,No,3,1,3,3,3,0.6,30,5,3.6,No
+EMP-1933,Sales,Sales Manager,Manager,44,Male,5.7,15459,No,2,3,4,6,0,2.6,4,2,5.3,No
+EMP-1934,Marketing,Content Strategist,Manager,38,Female,5.6,16694,No,3,2,3,19,5,0.7,31,3,3.3,No
+EMP-1935,Marketing,Content Strategist,Mid,22,Male,4.6,7253,No,2,4,2,12,2,0.8,37,2,2.0,No
+EMP-1936,Engineering,QA Engineer,Mid,24,Female,4.9,7036,Yes,3,4,3,23,2,1.1,30,4,2.1,No
+EMP-1937,Finance,Financial Analyst,Mid,29,Female,2.4,6810,Yes,1,4,4,17,2,1.0,32,3,1.7,Yes
+EMP-1938,Engineering,Engineering Lead,Senior,30,Male,2.7,11621,No,3,2,1,6,2,1.9,27,4,1.8,No
+EMP-1939,Operations,Operations Specialist,Senior,36,Male,2.8,10364,No,2,4,3,11,2,2.8,4,1,1.3,No
+EMP-1940,Engineering,Software Engineer,Lead,30,Female,7.9,18469,No,3,1,4,24,4,1.2,48,4,6.9,No
+EMP-1941,Sales,Sales Manager,Lead,28,Female,4.4,15520,Yes,2,2,1,18,3,1.5,24,3,4.1,No
+EMP-1942,Operations,Supply Analyst,Mid,35,Female,5.2,6912,No,4,3,2,23,1,0.2,21,4,2.6,No
+EMP-1943,Engineering,Engineering Lead,Senior,38,Female,5.8,13169,Yes,4,4,3,4,3,1.6,44,2,2.7,No
+EMP-1944,Sales,Sales Development Rep,Lead,33,Male,4.8,10639,No,3,4,4,7,1,0.5,40,4,2.3,No
+EMP-1945,Product,Product Manager,Mid,29,Female,2.1,8076,Yes,3,2,3,30,3,0.8,31,2,1.2,Yes
+EMP-1946,Sales,Account Executive,Manager,46,Male,6.8,13381,No,1,3,1,4,0,0.9,37,4,5.9,No
+EMP-1947,Marketing,Content Strategist,Junior,27,Female,2.7,4519,Yes,3,3,2,22,0,1.6,14,4,1.9,No
+EMP-1948,Operations,Operations Specialist,Manager,42,Female,3.5,18524,Yes,2,1,3,4,1,2.8,27,3,1.4,No
+EMP-1949,Operations,Program Coordinator,Senior,39,Male,3.5,9590,No,3,4,2,15,0,1.3,44,3,2.2,No
+EMP-1950,Sales,Account Executive,Junior,22,Female,0.8,4016,Yes,3,2,2,9,2,0.1,20,3,0.3,Yes
+EMP-1951,Product,Group PM,Senior,34,Female,3.5,11605,No,3,2,4,6,0,3.5,16,3,2.1,No
+EMP-1952,Sales,Account Executive,Junior,25,Male,2.9,4376,Yes,4,3,1,16,0,0.5,29,4,1.7,Yes
+EMP-1953,Sales,Account Executive,Senior,33,Male,4.0,8802,No,4,3,4,29,2,1.3,29,1,3.0,No
+EMP-1954,Engineering,Platform Engineer,Lead,36,Male,4.4,18804,Yes,3,4,4,8,2,4.4,36,1,3.0,No
+EMP-1955,Finance,Financial Analyst,Senior,34,Female,4.4,11998,No,2,2,3,2,4,4.4,11,3,3.8,No
+EMP-1956,Operations,Supply Analyst,Lead,38,Male,5.9,12855,No,4,2,3,12,0,1.8,4,3,2.1,No
+EMP-1957,Marketing,Growth Marketer,Junior,21,Non-binary,4.8,4512,No,3,4,2,6,0,2.6,39,2,3.9,No
+EMP-1958,Product,Product Analyst,Mid,33,Male,5.9,7932,No,3,3,3,24,0,3.9,15,4,2.1,No
+EMP-1959,Product,Product Analyst,Mid,25,Female,2.2,9118,No,3,2,3,9,2,0.7,21,1,1.2,No
+EMP-1960,Product,Product Manager,Junior,24,Female,5.6,5707,Yes,3,2,2,8,0,2.6,4,5,4.9,No
+EMP-1961,Product,Product Manager,Mid,28,Female,3.4,4959,No,3,4,3,10,3,0.7,40,4,2.6,No
+EMP-1962,Product,Product Manager,Mid,31,Female,2.8,10044,No,3,3,1,29,0,2.8,32,3,1.3,No
+EMP-1963,Engineering,Software Engineer,Mid,21,Male,1.9,8173,No,4,2,2,18,5,1.1,32,4,1.2,No
+EMP-1964,Engineering,Software Engineer,Mid,33,Female,4.3,8712,No,4,1,3,6,2,0.7,32,4,3.4,No
+EMP-1965,Finance,Financial Analyst,Lead,35,Female,5.6,15687,Yes,3,2,3,4,2,3.7,4,3,5.1,No
+EMP-1966,Product,Product Analyst,Mid,34,Female,2.5,8171,Yes,2,2,2,36,0,0.4,16,3,1.8,No
+EMP-1967,Finance,Financial Analyst,Lead,36,Male,3.9,14659,No,3,1,1,8,0,2.2,23,4,1.4,No
+EMP-1968,Engineering,Platform Engineer,Mid,29,Female,3.1,7767,No,3,2,2,29,2,0.0,19,2,2.0,No
+EMP-1969,Customer Success,Onboarding Specialist,Mid,38,Female,2.8,5428,Yes,3,1,3,12,1,1.3,25,3,1.2,Yes
+EMP-1970,Engineering,QA Engineer,Mid,28,Female,2.2,8315,No,4,2,3,7,3,2.2,31,2,0.8,No
+EMP-1971,Sales,Sales Development Rep,Mid,35,Male,1.8,7971,No,1,3,2,7,1,1.8,40,3,1.3,No
+EMP-1972,Engineering,Software Engineer,Mid,29,Female,6.3,8001,No,2,3,3,12,1,1.5,10,4,5.1,No
+EMP-1973,Engineering,Platform Engineer,Mid,31,Male,2.6,7398,No,4,4,4,2,5,0.9,28,2,1.0,No
+EMP-1974,Operations,Operations Specialist,Junior,25,Female,3.5,5079,Yes,3,2,3,7,0,0.5,37,3,2.9,Yes
+EMP-1975,Sales,Sales Development Rep,Mid,33,Female,4.7,6789,Yes,2,4,3,44,0,0.3,17,4,3.6,Yes
+EMP-1976,Customer Success,Support Lead,Senior,31,Female,5.2,8880,No,2,4,3,53,1,0.1,26,3,4.2,Yes
+EMP-1977,Product,Product Designer,Mid,25,Female,4.8,7716,No,3,4,4,8,2,0.8,34,2,2.4,No
+EMP-1978,Sales,Account Executive,Lead,35,Female,5.7,12998,Yes,2,2,4,21,1,0.3,28,3,3.3,No
+EMP-1979,Product,Product Analyst,Mid,29,Male,2.4,6265,No,3,2,1,18,3,2.4,36,5,1.0,Yes
+EMP-1980,Engineering,Software Engineer,Manager,40,Male,4.6,16208,No,2,3,2,5,3,0.0,29,4,2.3,No
+EMP-1981,Finance,Financial Analyst,Lead,41,Female,7.6,14774,No,2,2,1,22,2,3.5,24,3,4.0,No
+EMP-1982,Operations,Operations Specialist,Manager,47,Female,4.3,14157,No,3,1,4,10,0,0.5,14,4,2.3,No
+EMP-1983,Marketing,Product Marketing Mgr,Lead,34,Male,4.8,14380,Yes,3,1,1,14,0,4.1,31,4,2.2,Yes
+EMP-1984,Product,Group PM,Junior,22,Female,3.8,6502,No,3,3,4,25,3,2.6,29,4,1.8,No
+EMP-1985,Engineering,QA Engineer,Mid,23,Female,7.5,10469,No,2,4,1,11,1,0.4,16,4,6.7,No
+EMP-1986,Finance,Accounting Specialist,Junior,34,Female,5.2,5734,No,2,2,3,10,0,2.2,35,5,4.3,No
+EMP-1987,Sales,Enterprise AE,Lead,39,Female,3.4,12336,No,2,4,2,20,1,3.4,43,4,1.9,No
+EMP-1988,Engineering,QA Engineer,Senior,36,Male,5.0,11002,No,4,4,3,30,3,1.1,20,3,4.6,No
+EMP-1989,Sales,Enterprise AE,Mid,23,Non-binary,3.8,7080,No,3,1,3,19,0,0.8,19,1,1.9,No
+EMP-1990,Marketing,Product Marketing Mgr,Manager,41,Non-binary,4.6,15483,No,3,3,3,11,4,2.6,19,2,2.7,No
+EMP-1991,Customer Success,Support Lead,Junior,27,Non-binary,2.8,4699,Yes,3,1,3,28,1,2.8,8,3,2.3,Yes
+EMP-1992,Marketing,Growth Marketer,Senior,33,Female,3.2,10319,No,4,4,3,18,5,1.6,52,5,2.0,No
+EMP-1993,Marketing,Content Strategist,Senior,39,Female,3.9,9586,No,2,3,3,34,1,0.1,23,4,1.9,No
+EMP-1994,Engineering,Engineering Lead,Junior,35,Female,1.9,5879,No,3,3,4,41,3,0.0,18,4,1.1,No
+EMP-1995,Finance,Accounting Specialist,Senior,30,Female,4.4,12246,No,4,3,4,19,1,4.4,14,4,2.9,No
+EMP-1996,Product,Product Manager,Lead,33,Female,4.2,15820,No,2,2,3,33,4,1.7,23,5,3.0,No
+EMP-1997,Customer Success,Support Lead,Junior,21,Female,7.2,4615,No,3,4,3,33,1,0.8,20,4,4.3,No
+EMP-1998,Engineering,QA Engineer,Mid,36,Female,3.6,7433,Yes,2,4,4,13,4,1.8,45,3,2.2,No
+EMP-1999,Finance,Accounting Specialist,Mid,34,Female,3.3,6663,Yes,4,3,3,33,2,1.6,13,3,1.7,No
+EMP-2000,Sales,Sales Development Rep,Senior,33,Female,3.8,9102,No,3,3,4,15,2,0.1,10,3,2.6,No
+EMP-2001,Engineering,Software Engineer,Junior,25,Male,2.1,5559,No,1,1,4,23,1,0.2,35,2,1.0,Yes
+EMP-2002,Product,Product Designer,Manager,37,Female,3.5,17256,No,4,1,2,14,1,0.9,27,3,3.0,No
+EMP-2003,Engineering,Platform Engineer,Lead,42,Male,6.6,12970,No,3,1,1,4,5,6.6,25,3,5.3,No
+EMP-2004,Engineering,Engineering Lead,Junior,23,Female,6.3,5475,Yes,3,3,3,48,5,0.9,35,2,3.8,Yes
+EMP-2005,Customer Success,Customer Success Mgr,Mid,28,Male,2.5,6516,No,2,4,3,22,0,2.1,30,2,2.0,Yes
+EMP-2006,Sales,Account Executive,Senior,37,Female,7.0,9368,No,2,4,3,24,0,0.1,27,5,2.5,No
+EMP-2007,Finance,Accounting Specialist,Senior,33,Male,12.6,12877,No,3,2,4,16,0,0.9,11,3,7.0,No
+EMP-2008,Sales,Sales Manager,Mid,28,Female,9.3,7500,No,3,2,3,33,0,0.9,8,4,5.7,No
+EMP-2009,Marketing,Content Strategist,Junior,25,Female,6.1,4426,No,4,1,2,13,1,2.5,20,1,3.9,No
+EMP-2010,Product,Product Designer,Junior,29,Male,1.2,5101,No,2,4,3,13,4,0.7,15,5,1.0,No
+EMP-2011,Customer Success,Support Lead,Manager,48,Female,3.6,13941,Yes,2,4,1,6,0,3.6,31,4,3.3,No
+EMP-2012,Customer Success,Onboarding Specialist,Mid,32,Female,4.8,5936,No,2,3,3,17,3,0.3,6,5,2.8,No
+EMP-2013,Product,Product Designer,Lead,42,Male,4.8,14046,No,3,3,4,32,5,4.3,23,3,2.7,No
+EMP-2014,Finance,FP&A Manager,Mid,28,Female,1.2,7536,No,1,3,1,13,0,0.3,26,4,0.9,No
+EMP-2015,Sales,Enterprise AE,Manager,38,Male,4.5,13393,No,3,2,4,5,1,4.1,28,3,2.3,No
+EMP-2016,Engineering,Software Engineer,Junior,28,Male,4.0,4477,No,2,2,4,28,2,1.3,33,3,1.7,No
+EMP-2017,Customer Success,Onboarding Specialist,Junior,26,Female,2.4,3462,Yes,3,2,1,20,0,2.4,24,4,2.2,Yes
+EMP-2018,Operations,Program Coordinator,Manager,35,Female,5.2,13313,No,2,2,4,45,2,0.2,20,1,4.3,No
+EMP-2019,Engineering,Platform Engineer,Manager,40,Female,3.6,14321,No,3,3,3,7,3,2.0,43,1,3.3,No
+EMP-2020,Product,Product Analyst,Mid,29,Male,2.7,7444,No,1,2,3,23,0,2.7,24,5,1.3,Yes
+EMP-2021,Operations,Supply Analyst,Mid,27,Female,4.8,8105,Yes,3,3,2,5,3,1.7,45,2,1.7,No
+EMP-2022,Marketing,Product Marketing Mgr,Mid,36,Female,2.6,5647,Yes,3,3,2,14,2,2.6,24,4,1.6,No
+EMP-2023,Finance,FP&A Manager,Mid,31,Female,6.5,7607,No,1,3,3,16,0,0.3,28,2,5.9,No
+EMP-2024,Product,Product Manager,Junior,31,Male,2.8,6565,No,1,4,2,3,5,0.8,26,3,1.2,No
+EMP-2025,Customer Success,Onboarding Specialist,Lead,39,Male,5.7,12620,No,2,2,2,31,0,0.7,31,3,2.4,Yes
+EMP-2026,Sales,Enterprise AE,Mid,29,Male,4.7,6866,Yes,2,3,4,25,0,1.6,23,3,1.8,Yes
+EMP-2027,Finance,Financial Analyst,Senior,30,Male,5.5,10647,No,4,1,3,20,0,1.1,29,4,4.4,No
+EMP-2028,Sales,Enterprise AE,Junior,25,Male,1.3,4758,No,1,3,3,5,0,0.1,46,5,1.1,No
+EMP-2029,Marketing,Growth Marketer,Junior,25,Male,1.5,5355,Yes,2,3,4,8,2,1.5,41,3,1.2,No
+EMP-2030,Sales,Sales Development Rep,Senior,28,Male,2.1,8987,Yes,3,2,1,27,2,0.9,41,3,0.8,Yes
+EMP-2031,Customer Success,Customer Success Mgr,Mid,27,Male,2.8,5789,No,3,1,2,14,1,2.8,12,4,2.2,No
+EMP-2032,Marketing,Growth Marketer,Senior,33,Female,3.0,7983,Yes,2,3,3,12,3,0.7,14,2,1.9,No
+EMP-2033,Product,Group PM,Junior,27,Male,1.9,5202,No,4,3,3,33,0,1.9,31,2,0.8,Yes
+EMP-2034,Operations,Operations Specialist,Manager,43,Male,4.8,11568,No,3,3,1,16,1,1.6,37,3,2.5,No
+EMP-2035,Sales,Sales Development Rep,Senior,31,Female,4.6,9500,No,4,3,4,5,3,4.6,22,4,3.0,No
+EMP-2036,Customer Success,Support Lead,Lead,40,Female,4.5,10488,Yes,1,3,1,27,2,0.5,20,3,2.5,Yes
+EMP-2037,Sales,Sales Manager,Junior,24,Female,2.4,5217,No,4,3,3,5,2,0.2,45,1,2.2,No
+EMP-2038,Sales,Account Executive,Mid,21,Male,4.1,6671,No,4,2,3,14,0,0.3,36,5,2.6,No
+EMP-2039,Product,Product Designer,Mid,27,Female,3.3,8231,No,4,3,3,17,2,0.2,41,5,1.9,No
+EMP-2040,Engineering,QA Engineer,Mid,34,Male,5.4,6894,No,2,3,2,23,4,2.2,23,4,4.1,No
+EMP-2041,Engineering,Engineering Lead,Mid,21,Female,3.3,8343,No,4,4,1,4,4,0.8,22,4,2.4,No
+EMP-2042,Customer Success,Support Lead,Junior,26,Male,6.9,3943,No,1,3,4,1,2,3.5,39,5,2.4,No
+EMP-2043,Customer Success,Onboarding Specialist,Mid,36,Female,2.0,5951,No,3,3,4,1,1,1.6,25,4,1.4,No
+EMP-2044,Customer Success,Customer Success Mgr,Mid,26,Male,2.8,8057,No,2,4,3,36,0,2.8,21,4,1.4,Yes
+EMP-2045,Engineering,Engineering Lead,Mid,29,Male,2.4,8978,Yes,3,4,1,3,0,0.9,17,3,1.4,No
+EMP-2046,Sales,Account Executive,Junior,21,Female,3.1,4611,Yes,3,2,3,42,0,0.5,22,3,2.4,Yes
+EMP-2047,Engineering,Software Engineer,Mid,36,Female,2.0,11089,No,1,4,2,29,2,2.0,39,4,1.4,Yes
+EMP-2048,Marketing,Product Marketing Mgr,Senior,34,Female,2.4,8419,No,2,1,2,6,0,0.0,10,4,1.4,No
+EMP-2049,Operations,Supply Analyst,Mid,29,Female,2.1,7321,No,1,4,2,2,1,2.1,36,3,0.9,Yes
+EMP-2050,Sales,Account Executive,Mid,35,Male,1.6,5530,No,3,2,2,15,2,0.0,20,4,1.0,Yes
+EMP-2051,Customer Success,Customer Success Mgr,Mid,32,Male,3.0,6205,No,4,3,2,9,2,1.8,25,4,1.6,No
+EMP-2052,Engineering,QA Engineer,Senior,30,Male,4.5,9877,Yes,3,4,2,33,3,2.2,26,3,4.0,No
+EMP-2053,Sales,Sales Development Rep,Mid,26,Male,1.5,6972,No,3,1,4,17,0,1.5,25,4,1.0,No
+EMP-2054,Engineering,QA Engineer,Senior,36,Female,3.6,11666,Yes,4,4,3,14,2,0.7,25,2,3.1,No
+EMP-2055,Sales,Sales Development Rep,Manager,38,Male,7.6,15004,No,2,3,3,12,4,1.3,23,4,4.4,No
+EMP-2056,Customer Success,Onboarding Specialist,Mid,21,Male,6.9,7761,No,3,1,2,23,1,0.6,21,5,5.8,No
+EMP-2057,Operations,Supply Analyst,Manager,41,Female,6.8,13441,No,3,4,4,13,3,0.3,44,5,2.6,No
+EMP-2058,Engineering,Platform Engineer,Lead,31,Male,2.5,15058,No,1,3,1,47,2,2.5,28,5,1.3,No
+EMP-2059,Product,Product Designer,Junior,32,Female,2.8,5742,No,3,4,2,3,3,2.4,26,4,1.1,No
+EMP-2060,Customer Success,Support Lead,Mid,30,Male,6.3,5581,Yes,2,4,3,11,1,5.3,20,3,2.3,Yes
+EMP-2061,Finance,Accounting Specialist,Senior,30,Non-binary,3.4,9503,No,3,1,3,21,2,0.7,23,4,3.1,No
+EMP-2062,Customer Success,Onboarding Specialist,Manager,38,Male,3.5,13375,No,3,2,4,19,3,0.5,20,3,2.7,No
+EMP-2063,Sales,Enterprise AE,Mid,21,Female,6.0,7910,No,1,2,3,47,1,0.5,37,3,4.4,No
+EMP-2064,Customer Success,Customer Success Mgr,Junior,21,Male,5.8,5291,Yes,2,3,2,8,2,0.0,19,3,3.9,Yes
+EMP-2065,Sales,Sales Manager,Senior,39,Female,4.2,9727,Yes,1,1,2,1,3,2.2,4,3,2.9,Yes
+EMP-2066,Finance,Accounting Specialist,Junior,35,Male,1.1,4601,Yes,4,3,3,27,2,0.0,29,3,0.8,No
+EMP-2067,Sales,Enterprise AE,Senior,37,Female,2.3,8627,No,2,4,2,16,0,1.0,25,3,1.9,No
+EMP-2068,Customer Success,Support Lead,Mid,29,Male,4.0,6770,Yes,3,2,2,28,0,1.3,21,3,2.8,Yes
+EMP-2069,Engineering,Engineering Lead,Senior,32,Male,3.2,11092,No,3,3,1,18,4,1.5,39,3,2.6,No
+EMP-2070,Sales,Enterprise AE,Lead,34,Female,4.6,12420,Yes,2,3,4,1,2,4.6,4,3,2.4,No
+EMP-2071,Operations,Program Coordinator,Senior,43,Female,3.9,9218,No,2,1,1,19,4,0.0,47,2,3.7,No
+EMP-2072,Customer Success,Onboarding Specialist,Senior,33,Male,2.9,9543,Yes,2,2,2,8,0,0.4,41,5,1.1,No
+EMP-2073,Product,Product Analyst,Senior,44,Female,2.2,10065,No,3,2,4,11,3,2.2,20,1,1.3,No
+EMP-2074,Finance,Financial Analyst,Lead,44,Female,4.0,12230,Yes,4,3,3,13,3,3.3,23,4,3.5,No
+EMP-2075,Operations,Program Coordinator,Lead,30,Female,5.0,12773,No,2,1,3,5,3,4.1,34,3,2.3,No
+EMP-2076,Sales,Account Executive,Junior,22,Female,3.0,3000,No,3,4,3,7,2,2.8,34,4,1.3,No
+EMP-2077,Product,Group PM,Senior,31,Male,3.2,10205,No,4,4,1,24,0,0.7,20,4,1.8,No
+EMP-2078,Product,Product Manager,Junior,25,Male,5.7,4752,No,3,1,4,24,3,2.6,9,5,3.5,Yes
+EMP-2079,Customer Success,Onboarding Specialist,Lead,38,Female,3.2,13150,Yes,4,4,2,3,2,3.2,53,5,2.9,No
+EMP-2080,Sales,Account Executive,Senior,47,Female,6.5,9859,No,3,4,4,17,1,3.3,39,4,5.5,No
+EMP-2081,Sales,Account Executive,Mid,24,Female,3.5,6553,No,3,1,2,26,0,0.3,30,2,2.2,No
+EMP-2082,Operations,Program Coordinator,Junior,26,Female,2.0,4280,Yes,2,4,3,15,3,0.5,30,3,1.9,Yes
+EMP-2083,Finance,FP&A Manager,Mid,32,Male,4.3,7027,No,2,2,3,17,0,0.3,35,3,3.2,No
+EMP-2084,Operations,Operations Specialist,Senior,34,Female,3.8,8856,Yes,3,3,2,3,1,3.8,37,5,3.3,No
+EMP-2085,Finance,Financial Analyst,Junior,25,Male,0.9,4820,No,4,2,2,32,2,0.9,4,5,0.4,No
+EMP-2086,Marketing,Product Marketing Mgr,Junior,21,Male,1.1,4191,No,2,4,4,5,5,0.8,24,3,0.7,No
+EMP-2087,Marketing,Product Marketing Mgr,Lead,38,Male,4.2,11844,No,4,4,2,10,3,0.4,23,4,1.5,No
+EMP-2088,Marketing,Growth Marketer,Senior,36,Male,3.3,8454,No,2,4,4,26,2,0.2,26,3,1.2,No
+EMP-2089,Product,Product Analyst,Junior,26,Female,4.9,4683,No,3,4,2,40,0,2.6,37,4,3.8,No
+EMP-2090,Product,Product Designer,Mid,32,Female,2.4,7780,Yes,3,1,3,11,2,0.2,7,4,1.0,Yes
+EMP-2091,Sales,Enterprise AE,Manager,47,Female,4.1,15171,No,4,3,3,55,0,1.8,12,3,2.8,No
+EMP-2092,Customer Success,Onboarding Specialist,Senior,38,Male,3.0,7431,Yes,3,2,3,16,3,0.6,20,5,2.3,No
+EMP-2093,Sales,Account Executive,Senior,34,Male,2.9,10635,Yes,2,1,3,14,1,0.3,30,3,1.1,Yes
+EMP-2094,Sales,Sales Development Rep,Mid,24,Female,2.1,7469,Yes,2,2,3,6,0,0.0,38,4,1.3,No
+EMP-2095,Customer Success,Onboarding Specialist,Mid,26,Female,1.7,6964,No,2,4,3,11,3,0.9,48,4,1.3,No
+EMP-2096,Sales,Sales Manager,Junior,24,Female,2.9,4834,Yes,3,3,3,17,0,1.1,25,3,2.6,Yes
+EMP-2097,Engineering,Software Engineer,Senior,35,Male,3.9,12544,No,2,1,3,21,0,3.9,38,3,2.1,No
+EMP-2098,Operations,Program Coordinator,Junior,23,Male,2.3,5466,No,3,4,3,20,1,0.9,37,1,2.1,No
+EMP-2099,Operations,Supply Analyst,Junior,21,Male,0.8,4054,No,2,4,1,10,0,0.3,35,4,0.7,No
+EMP-2100,Engineering,Engineering Lead,Senior,29,Male,4.9,10380,Yes,2,2,2,35,1,2.0,28,5,3.6,No
+EMP-2101,Engineering,Engineering Lead,Manager,34,Female,6.1,14528,Yes,2,3,3,15,5,0.1,23,2,3.6,No
+EMP-2102,Sales,Account Executive,Senior,33,Male,8.2,12982,Yes,2,3,4,14,3,6.1,15,2,6.4,Yes
+EMP-2103,Marketing,Growth Marketer,Mid,22,Male,4.2,8452,No,3,3,1,6,3,4.2,14,3,3.5,No
+EMP-2104,Operations,Program Coordinator,Mid,24,Female,8.2,6379,No,4,3,3,23,2,2.8,32,3,4.4,No
+EMP-2105,Engineering,Software Engineer,Mid,27,Male,2.3,7356,Yes,4,3,2,13,0,2.3,27,3,2.2,Yes
+EMP-2106,Marketing,Growth Marketer,Mid,23,Female,7.6,7122,Yes,2,1,3,11,4,1.3,23,4,6.8,No
+EMP-2107,Engineering,Platform Engineer,Mid,31,Male,4.3,9597,No,2,3,3,4,2,3.7,36,3,2.8,No
+EMP-2108,Sales,Sales Manager,Mid,32,Male,4.0,5996,Yes,3,2,3,4,0,1.4,26,4,3.1,Yes
+EMP-2109,Finance,FP&A Manager,Senior,32,Male,3.8,8037,No,4,2,3,18,0,3.8,17,3,2.5,No
+EMP-2110,Engineering,QA Engineer,Lead,36,Male,4.0,18781,No,4,2,4,39,2,1.6,25,4,3.2,No
+EMP-2111,Engineering,Software Engineer,Manager,43,Female,4.1,17815,Yes,3,3,1,12,0,1.8,38,3,3.5,No
+EMP-2112,Sales,Sales Development Rep,Junior,22,Male,7.1,5311,No,2,3,3,12,0,1.6,16,3,2.6,No
+EMP-2113,Customer Success,Support Lead,Mid,25,Male,2.9,6223,No,3,3,2,23,1,2.0,31,3,1.2,No
+EMP-2114,Finance,Financial Analyst,Junior,30,Male,3.6,5297,No,3,2,4,32,1,3.6,27,4,2.0,Yes
+EMP-2115,Finance,Accounting Specialist,Mid,33,Male,4.8,6249,No,2,4,4,9,0,0.3,19,5,4.3,No
+EMP-2116,Engineering,Software Engineer,Mid,32,Female,4.8,7593,No,3,2,1,6,3,0.4,24,1,2.8,Yes
+EMP-2117,Engineering,Platform Engineer,Junior,29,Male,2.9,5544,No,3,3,2,13,1,1.5,9,3,2.6,No
+EMP-2118,Marketing,Growth Marketer,Senior,25,Male,8.4,7668,No,2,2,3,20,3,1.6,29,4,5.3,No
+EMP-2119,Sales,Enterprise AE,Mid,35,Female,4.1,6847,No,3,3,4,1,0,0.9,12,2,2.1,No
+EMP-2120,Operations,Program Coordinator,Manager,43,Male,4.1,13137,No,3,3,1,10,1,0.3,41,4,3.7,No
+EMP-2121,Customer Success,Customer Success Mgr,Junior,30,Male,2.0,4059,No,3,3,3,12,2,2.0,27,3,1.4,Yes
+EMP-2122,Engineering,Engineering Lead,Junior,27,Male,0.8,4910,No,1,4,2,11,3,0.6,21,5,0.5,No
+EMP-2123,Operations,Supply Analyst,Mid,29,Male,3.8,5840,No,4,3,3,4,0,3.3,42,3,1.4,No
+EMP-2124,Engineering,Engineering Lead,Junior,24,Female,3.8,4351,Yes,3,3,3,10,2,3.8,16,2,1.6,Yes
+EMP-2125,Sales,Sales Manager,Mid,31,Non-binary,4.7,7308,Yes,2,3,2,12,3,4.7,19,4,2.0,No
+EMP-2126,Customer Success,Customer Success Mgr,Manager,40,Female,6.0,13409,Yes,3,4,4,7,0,0.5,6,2,3.4,No
+EMP-2127,Product,Product Analyst,Junior,29,Male,2.3,4323,No,2,4,1,17,2,0.6,44,4,1.6,No
+EMP-2128,Customer Success,Onboarding Specialist,Junior,21,Male,2.6,4293,No,3,3,4,25,1,0.8,50,4,1.4,No
+EMP-2129,Customer Success,Customer Success Mgr,Senior,32,Male,4.1,8830,Yes,1,4,2,26,3,2.8,8,3,1.6,No
+EMP-2130,Finance,Financial Analyst,Mid,38,Male,5.5,7307,No,4,4,3,8,1,3.3,18,3,2.8,No
+EMP-2131,Finance,FP&A Manager,Senior,31,Male,2.1,7550,No,1,4,2,20,3,0.1,29,3,1.2,No
+EMP-2132,Product,Product Analyst,Mid,28,Male,2.5,8373,Yes,3,1,3,19,3,1.1,22,3,2.4,No
+EMP-2133,Engineering,Platform Engineer,Lead,34,Female,3.3,12534,Yes,3,4,2,45,3,3.3,28,4,1.9,No
+EMP-2134,Marketing,Growth Marketer,Junior,27,Male,8.6,5101,No,1,3,3,20,1,1.8,27,4,3.5,No
+EMP-2135,Finance,FP&A Manager,Mid,26,Male,6.2,7072,No,3,3,1,21,2,1.9,33,3,4.3,No
+EMP-2136,Sales,Sales Development Rep,Senior,33,Female,3.4,9379,Yes,1,3,3,29,0,0.6,16,4,3.1,Yes
+EMP-2137,Product,Product Manager,Lead,42,Male,3.0,15927,No,4,2,4,5,2,1.1,30,4,2.5,No
+EMP-2138,Sales,Enterprise AE,Mid,26,Male,1.8,7236,Yes,2,4,3,15,0,1.8,15,4,1.5,Yes
+EMP-2139,Engineering,Engineering Lead,Senior,38,Male,6.4,13847,Yes,3,3,3,41,3,2.7,23,3,5.8,No
+EMP-2140,Customer Success,Customer Success Mgr,Junior,29,Male,0.8,4278,Yes,2,2,3,41,2,0.8,7,3,0.6,Yes
+EMP-2141,Sales,Sales Development Rep,Junior,30,Female,2.6,4860,No,4,3,3,10,3,0.2,23,3,2.5,Yes
+EMP-2142,Marketing,Content Strategist,Junior,26,Male,4.3,3689,Yes,3,2,4,40,1,2.2,21,4,1.6,Yes
+EMP-2143,Operations,Operations Specialist,Senior,49,Female,2.6,8751,Yes,3,3,3,11,3,1.7,39,4,2.2,Yes
+EMP-2144,Operations,Supply Analyst,Mid,34,Female,3.3,6393,No,3,3,4,17,3,0.3,27,5,2.9,No
+EMP-2145,Sales,Sales Development Rep,Senior,35,Male,3.5,11304,No,2,3,4,3,3,1.5,29,3,3.2,No
+EMP-2146,Sales,Account Executive,Junior,21,Female,1.8,4291,No,3,2,3,34,2,1.5,28,4,1.1,Yes
+EMP-2147,Marketing,Growth Marketer,Lead,38,Female,3.6,12742,No,3,1,2,11,1,0.3,4,5,3.0,No
+EMP-2148,Marketing,Product Marketing Mgr,Lead,44,Male,6.6,13394,No,4,2,3,4,4,0.9,4,2,3.1,No
+EMP-2149,Product,Group PM,Junior,33,Female,6.3,6348,Yes,2,3,3,13,3,5.4,24,1,4.5,Yes
+EMP-2150,Operations,Supply Analyst,Junior,32,Female,2.2,4253,No,3,4,2,1,2,2.2,31,2,1.2,No
+EMP-2151,Engineering,Platform Engineer,Junior,29,Female,3.3,6065,No,3,4,2,22,1,3.1,25,4,2.3,No
+EMP-2152,Operations,Program Coordinator,Lead,32,Male,4.7,9607,No,3,3,2,30,0,0.9,18,3,3.6,No
+EMP-2153,Engineering,Software Engineer,Mid,31,Female,1.3,6374,No,3,2,3,6,1,1.3,25,2,0.7,No
+EMP-2154,Engineering,QA Engineer,Senior,28,Male,3.6,8413,No,4,1,3,6,2,3.6,24,3,1.7,Yes
+EMP-2155,Product,Product Analyst,Mid,22,Male,1.3,8275,No,2,4,2,21,2,1.3,37,4,0.7,No
+EMP-2156,Engineering,QA Engineer,Lead,39,Female,3.9,16079,No,3,3,3,23,4,3.7,37,4,2.9,No
+EMP-2157,Engineering,Software Engineer,Mid,31,Male,3.2,9080,No,4,1,3,8,0,0.9,21,4,2.4,No
+EMP-2158,Engineering,QA Engineer,Mid,33,Female,4.8,7758,No,3,3,4,7,0,0.4,27,5,3.8,No
+EMP-2159,Product,Product Analyst,Manager,43,Female,5.5,15710,Yes,2,3,2,27,2,0.3,31,4,2.3,No
+EMP-2160,Marketing,Product Marketing Mgr,Junior,27,Female,4.6,4649,Yes,2,2,2,3,1,0.1,33,4,3.9,Yes
+EMP-2161,Engineering,Software Engineer,Lead,34,Male,3.5,17324,No,2,1,2,10,2,1.6,48,3,2.7,No
+EMP-2162,Customer Success,Onboarding Specialist,Junior,25,Female,5.8,5438,No,1,3,3,6,2,1.9,28,4,2.1,No
+EMP-2163,Operations,Program Coordinator,Mid,22,Male,6.9,7683,Yes,2,1,2,21,4,5.8,42,5,3.8,Yes
+EMP-2164,Engineering,Platform Engineer,Lead,29,Female,2.6,15094,No,4,3,2,7,1,2.0,14,4,1.6,No
+EMP-2165,Engineering,QA Engineer,Senior,37,Male,2.3,13119,No,1,4,4,29,1,0.5,20,3,1.3,No
+EMP-2166,Operations,Operations Specialist,Senior,31,Female,4.0,9053,No,4,4,3,9,2,3.2,4,3,1.7,No
+EMP-2167,Operations,Program Coordinator,Mid,33,Female,2.4,6157,No,3,2,2,18,0,0.5,30,3,1.1,No
+EMP-2168,Product,Product Analyst,Mid,34,Female,2.6,7633,No,4,1,3,7,3,2.6,36,2,0.9,No
+EMP-2169,Operations,Operations Specialist,Mid,26,Male,3.8,5854,Yes,3,3,2,16,2,0.1,4,1,1.5,Yes
+EMP-2170,Engineering,Software Engineer,Mid,32,Female,5.4,8358,No,4,2,2,8,4,0.6,30,3,2.8,No
+EMP-2171,Sales,Enterprise AE,Mid,26,Non-binary,2.0,5913,Yes,3,4,3,5,0,2.0,35,1,1.7,No
+EMP-2172,Marketing,Growth Marketer,Mid,21,Male,5.9,8075,No,4,3,1,23,5,0.9,35,5,3.9,No
+EMP-2173,Sales,Sales Development Rep,Mid,30,Non-binary,2.2,7302,No,3,3,1,7,4,0.0,14,4,1.3,No
+EMP-2174,Marketing,Growth Marketer,Mid,27,Female,10.1,9058,No,2,4,4,7,0,0.8,37,4,7.5,Yes
+EMP-2175,Product,Group PM,Mid,27,Male,6.5,6700,No,3,2,4,15,2,1.0,28,3,4.4,No
+EMP-2176,Marketing,Content Strategist,Junior,34,Male,1.7,5486,No,3,3,1,17,2,0.6,35,3,0.7,Yes
+EMP-2177,Product,Group PM,Lead,31,Male,3.0,11352,No,2,4,3,5,1,2.6,26,3,1.5,No
+EMP-2178,Sales,Account Executive,Senior,36,Non-binary,3.2,8392,No,4,2,1,20,4,1.6,33,4,1.5,No
+EMP-2179,Engineering,Software Engineer,Junior,21,Male,1.5,4933,No,2,2,4,7,1,1.5,41,2,1.1,No
+EMP-2180,Engineering,QA Engineer,Senior,38,Male,5.3,13832,No,4,4,4,4,1,2.2,26,4,3.3,No
+EMP-2181,Marketing,Content Strategist,Lead,39,Male,2.6,12447,No,3,3,3,11,0,0.0,31,3,1.5,No
+EMP-2182,Engineering,Engineering Lead,Mid,31,Female,1.4,7689,No,4,2,3,11,3,0.5,43,3,1.0,No
+EMP-2183,Engineering,Engineering Lead,Junior,21,Male,3.7,5029,Yes,3,1,3,18,4,3.7,26,1,3.4,Yes
+EMP-2184,Engineering,Engineering Lead,Junior,22,Male,1.4,4442,Yes,2,3,2,46,3,1.4,14,3,0.8,Yes
+EMP-2185,Engineering,Software Engineer,Junior,29,Male,1.8,6090,No,3,3,3,15,3,1.4,36,2,1.2,No
+EMP-2186,Operations,Operations Specialist,Senior,42,Male,5.8,10576,No,2,3,2,20,0,1.0,45,4,3.7,No
+EMP-2187,Sales,Sales Manager,Manager,43,Female,7.3,18014,Yes,4,2,3,3,2,1.1,43,2,5.7,No
+EMP-2188,Finance,Accounting Specialist,Junior,21,Female,5.6,5452,No,4,2,3,30,1,1.1,37,3,4.4,No
+EMP-2189,Engineering,Engineering Lead,Senior,36,Female,5.6,8210,Yes,2,3,2,12,2,5.2,4,1,4.4,Yes
+EMP-2190,Customer Success,Onboarding Specialist,Junior,36,Male,2.2,3597,No,1,4,3,4,2,0.0,20,5,1.0,No
+EMP-2191,Product,Product Manager,Senior,34,Female,3.6,11703,Yes,3,3,4,29,5,1.9,21,4,2.2,Yes
+EMP-2192,Sales,Sales Development Rep,Senior,41,Male,3.5,9420,No,2,3,3,13,2,0.9,29,4,2.9,No
+EMP-2193,Operations,Program Coordinator,Mid,26,Male,1.7,5946,Yes,4,4,3,26,2,1.7,48,3,1.0,No
+EMP-2194,Finance,Accounting Specialist,Junior,25,Male,1.3,4166,No,2,2,4,49,1,1.3,15,5,1.2,Yes
+EMP-2195,Operations,Operations Specialist,Senior,37,Female,6.7,10922,Yes,3,2,1,3,0,1.2,55,2,3.8,Yes
+EMP-2196,Engineering,Software Engineer,Manager,43,Male,4.0,18078,No,4,1,3,7,2,2.6,23,4,2.6,No
+EMP-2197,Engineering,Engineering Lead,Mid,26,Female,1.7,8446,No,4,2,3,23,3,1.7,19,4,1.1,No
+EMP-2198,Customer Success,Support Lead,Junior,21,Male,5.4,4146,Yes,3,4,2,13,2,0.8,38,1,3.3,Yes
+EMP-2199,Sales,Sales Manager,Junior,29,Female,3.0,4773,No,2,2,4,1,2,2.2,39,2,2.6,Yes
+EMP-2200,Marketing,Growth Marketer,Senior,39,Female,8.7,8893,No,4,4,3,10,2,5.7,36,3,3.9,No

@@ -1,0 +1,111 @@
+{
+  "selected_model": "logistic_regression",
+  "selected_model_display": "Logistic Regression",
+  "dataset_notice": "Synthetic demonstration dataset generated programmatically; not actual employee records or validated causal evidence.",
+  "dataset_rows": 1200,
+  "attrition_rate_pct": 25.17,
+  "train_rows": 960,
+  "test_rows": 240,
+  "excluded_audit_columns": [
+    "employee_id",
+    "gender"
+  ],
+  "model_features": [
+    "age",
+    "tenure_years",
+    "monthly_income",
+    "work_life_balance",
+    "job_satisfaction",
+    "environment_satisfaction",
+    "distance_from_home",
+    "remote_days_per_week",
+    "years_since_last_promotion",
+    "training_hours",
+    "manager_rating",
+    "years_in_current_role",
+    "department",
+    "job_role",
+    "job_level",
+    "overtime"
+  ],
+  "selected_metrics": {
+    "accuracy": 0.8042,
+    "precision": 0.6383,
+    "recall": 0.5,
+    "f1_score": 0.5607,
+    "roc_auc": 0.8389,
+    "confusion_matrix": {
+      "tn": 163,
+      "fp": 17,
+      "fn": 30,
+      "tp": 30
+    }
+  },
+  "model_comparison": {
+    "logistic_regression": {
+      "accuracy": 0.8042,
+      "precision": 0.6383,
+      "recall": 0.5,
+      "f1_score": 0.5607,
+      "roc_auc": 0.8389,
+      "confusion_matrix": {
+        "tn": 163,
+        "fp": 17,
+        "fn": 30,
+        "tp": 30
+      }
+    },
+    "random_forest": {
+      "accuracy": 0.7917,
+      "precision": 0.5862,
+      "recall": 0.5667,
+      "f1_score": 0.5763,
+      "roc_auc": 0.8338,
+      "confusion_matrix": {
+        "tn": 156,
+        "fp": 24,
+        "fn": 26,
+        "tp": 34
+      }
+    }
+  },
+  "reference_profile": {
+    "age": 31.0,
+    "tenure_years": 3.95,
+    "monthly_income": 8062.5,
+    "work_life_balance": 3.0,
+    "job_satisfaction": 3.0,
+    "environment_satisfaction": 3.0,
+    "distance_from_home": 13.0,
+    "remote_days_per_week": 2.0,
+    "years_since_last_promotion": 1.4,
+    "training_hours": 28.0,
+    "manager_rating": 3.0,
+    "years_in_current_role": 2.5,
+    "department": "Engineering",
+    "job_role": "QA Engineer",
+    "job_level": "Mid",
+    "overtime": "No"
+  },
+  "fairness_audit_by_gender": [
+    {
+      "gender": "Female",
+      "count": 556,
+      "mean_predicted_probability_pct": 25.51,
+      "high_risk_rate_pct": 15.29
+    },
+    {
+      "gender": "Male",
+      "count": 602,
+      "mean_predicted_probability_pct": 25.25,
+      "high_risk_rate_pct": 12.29
+    },
+    {
+      "gender": "Non-binary",
+      "count": 42,
+      "mean_predicted_probability_pct": 23.54,
+      "high_risk_rate_pct": 11.9
+    }
+  ],
+  "trained_at": "2026-12-17T12:39:57.893530+00:00"
+}
