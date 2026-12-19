@@ -2,18 +2,68 @@ import { useState } from 'react';
 import { AlertCircle, RefreshCw, Terminal } from 'lucide-react';
 import { useDashboardData } from './hooks/useDashboardData';
 import DashboardLayout from './layouts/DashboardLayout';
+import DataUploadPage from './pages/DataUploadPage';
 import EarlyWarningPage from './pages/EarlyWarningPage';
 import OverviewPage from './pages/OverviewPage';
+import SignInPage from './pages/SignInPage';
 import SimulatorPage from './pages/SimulatorPage';
 import { API_BASE_URL } from './services/api';
 
+const SESSION_STORAGE_KEY = 'attritioniq_session';
+
+function readStoredSession() {
+  try {
+    const raw = window.localStorage.getItem(SESSION_STORAGE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    return parsed?.displayName ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
 export default function App() {
+  const [user, setUser] = useState(readStoredSession);
   const [activePage, setActivePage] = useState('overview');
   const [riskFilter, setRiskFilter] = useState('All');
   const [selectedEmployeeId, setSelectedEmployeeId] = useState('');
 
-  const { health, metrics, topEmployees, loading, error, refresh } =
-    useDashboardData();
+  const {
+    health,
+    metrics,
+    topEmployees,
+    datasetStatus,
+    loading,
+    error,
+    refresh,
+  } = useDashboardData(Boolean(user));
+
+  const handleSignIn = (sessionUser) => {
+    try {
+      window.localStorage.setItem(
+        SESSION_STORAGE_KEY,
+        JSON.stringify(sessionUser)
+      );
+    } catch {
+      // ignore storage quota failures
+    }
+    setUser(sessionUser);
+    setActivePage('overview');
+  };
+
+  const handleSignOut = () => {
+    try {
+      window.localStorage.removeItem(SESSION_STORAGE_KEY);
+    } catch {
+      // ignore storage errors
+    }
+    setUser(null);
+    setActivePage('overview');
+  };
+
+  if (!user) {
+    return <SignInPage onSignIn={handleSignIn} />;
+  }
 
   const handleNavigateRosterWithRisk = (category) => {
     setRiskFilter(category);
@@ -30,6 +80,9 @@ export default function App() {
       activePage={activePage}
       onNavigate={setActivePage}
       health={health}
+      user={user}
+      onSignOut={handleSignOut}
+      datasetStatus={datasetStatus}
     >
       {loading && !metrics ? (
         <div className="flex flex-col items-center justify-center rounded-xl border border-slate-200 bg-white py-20 text-center shadow-xs">
@@ -97,6 +150,13 @@ uvicorn main:app --reload --port 8000`}
               employees={topEmployees}
               selectedEmployeeId={selectedEmployeeId}
               onSelectEmployeeId={setSelectedEmployeeId}
+            />
+          )}
+
+          {activePage === 'data-upload' && (
+            <DataUploadPage
+              datasetStatus={datasetStatus}
+              onDatasetChanged={refresh}
             />
           )}
         </>

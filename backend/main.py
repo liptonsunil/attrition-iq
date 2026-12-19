@@ -7,7 +7,7 @@ import os
 from contextlib import asynccontextmanager
 from typing import Optional
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, File, HTTPException, Query, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 
 from schemas.employee import (
@@ -19,9 +19,23 @@ from schemas.employee import (
     SimulateRequest,
     SimulateResponse,
 )
+from schemas.upload import (
+    ActivateDatasetRequest,
+    DatasetStatusResponse,
+    DeleteUploadResponse,
+    UploadResponse,
+    UploadsListResponse,
+)
 from services.analytics import AnalyticsService
 from services.prediction import ModelNotTrainedError, PredictionService
 from services.simulation import EmployeeNotFoundError, run_simulation
+from services.upload import (
+    delete_uploaded_file,
+    ensure_uploads_dir,
+    list_uploaded_files,
+    resolve_uploaded_file_path,
+    save_uploaded_file,
+)
 
 logger = logging.getLogger("attritioniq")
 API_VERSION = "1.0.0"
@@ -32,6 +46,7 @@ analytics_service = AnalyticsService(prediction_service)
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
+    ensure_uploads_dir()
     try:
         prediction_service.load()
         analytics_service.load_dataset()
@@ -140,3 +155,69 @@ def simulate_retention(payload: SimulateRequest) -> SimulateResponse:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+@app.post("/upload", response_model=UploadResponse, tags=["Uploads"])
+async def upload_file(file: UploadFile = File(...)) -> UploadResponse:
+    if not file.filename:
+        raise HTTPException(status_code=400, detail="No filename was provided.")
+    content = await file.read()
+    try:
+        return save_uploaded_file(file.filename, content)
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+@app.get("/uploads", response_model=UploadsListResponse, tags=["Uploads"])
+def get_uploads() -> UploadsListResponse:
+    files = list_uploaded_files()
+    return UploadsListResponse(files=files, total=len(files))
+
+
+@app.delete("/uploads/{filename}", response_model=DeleteUploadResponse, tags=["Uploads"])
+def remove_upload(filename: str) -> DeleteUploadResponse:
+    try:
+        deleted_name = delete_uploaded_file(filename)
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+
+    # If the deleted file was the active dataset, revert cleanly to Sample HR Dataset
+    if (
+        not analytics_service.active_is_sample
+        and analytics_service.active_dataset_name == deleted_name
+        and prediction_service.loaded
+    ):
+        analytics_service.load_dataset()
+
+    return DeleteUploadResponse(
+        deleted=True,
+        filename=deleted_name,
+        message=f"Removed '{deleted_name}' from uploaded files.",
+    )
+
+
+@app.get("/datasets/active", response_model=DatasetStatusResponse, tags=["Datasets"])
+def get_active_dataset() -> DatasetStatusResponse:
+    _ensure_ready()
+    return analytics_service.get_dataset_status()
+
+
+@app.post("/datasets/activate", response_model=DatasetStatusResponse, tags=["Datasets"])
+def activate_dataset(payload: ActivateDatasetRequest) -> DatasetStatusResponse:
+    _ensure_ready()
+    try:
+        target = resolve_uploaded_file_path(payload.filename)
+        return analytics_service.load_uploaded_dataset(target, target.name)
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+@app.post("/datasets/reset", response_model=DatasetStatusResponse, tags=["Datasets"])
+def reset_dataset_to_sample() -> DatasetStatusResponse:
+    _ensure_ready()
+    analytics_service.load_dataset()
+    return analytics_service.get_dataset_status()

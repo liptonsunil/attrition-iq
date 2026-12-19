@@ -3,8 +3,10 @@ import {
   Activity,
   AlertTriangle,
   LayoutDashboard,
+  LogOut,
   Menu,
   SlidersHorizontal,
+  UploadCloud,
   X,
 } from 'lucide-react';
 
@@ -27,12 +29,21 @@ const NAV_ITEMS = [
     subtitle: 'Scenario modeling engine',
     icon: SlidersHorizontal,
   },
+  {
+    id: 'data-upload',
+    label: 'Data Upload',
+    subtitle: 'CSV, Excel, Word, PDF & files',
+    icon: UploadCloud,
+  },
 ];
 
 export default function DashboardLayout({
   activePage,
   onNavigate,
   health,
+  user,
+  onSignOut,
+  datasetStatus,
   children,
 }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -43,6 +54,10 @@ export default function DashboardLayout({
     onNavigate(id);
     setMobileMenuOpen(false);
   };
+
+  const userInitial = (user?.displayName || user?.identifier || 'U')
+    .charAt(0)
+    .toUpperCase();
 
   const sidebarContent = (
     <div className="flex h-full flex-col bg-slate-900 text-slate-200">
@@ -106,8 +121,8 @@ export default function DashboardLayout({
         })}
       </nav>
 
-      {/* Footer Status */}
-      <div className="border-t border-slate-800 px-4 py-4 text-xs">
+      {/* Footer Status & User Session */}
+      <div className="space-y-3 border-t border-slate-800 px-4 py-4 text-xs">
         <div className="flex items-center justify-between">
           <span className="text-slate-400">API Status</span>
           <span
@@ -123,9 +138,32 @@ export default function DashboardLayout({
             {health?.model_loaded ? 'Model Ready' : 'Offline'}
           </span>
         </div>
-        <p className="mt-2 text-[11px] leading-relaxed text-slate-500">
-          Demonstration environment using synthetic HR records.
-        </p>
+
+        {user && (
+          <div className="rounded-lg border border-slate-800 bg-slate-800/60 p-2.5">
+            <div className="flex items-center gap-2.5">
+              <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-semibold text-white">
+                {userInitial}
+              </div>
+              <div className="min-w-0 flex-1">
+                <p className="truncate font-medium text-white">
+                  {user.displayName}
+                </p>
+                <p className="truncate text-[11px] text-slate-400">
+                  {user.identifier}
+                </p>
+              </div>
+            </div>
+            <button
+              type="button"
+              onClick={onSignOut}
+              className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-md border border-slate-700 bg-slate-900/80 px-2.5 py-1.5 text-xs font-medium text-slate-300 transition hover:border-slate-600 hover:bg-slate-800 hover:text-white"
+            >
+              <LogOut className="h-3.5 w-3.5" />
+              Sign Out
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );
@@ -172,7 +210,25 @@ export default function DashboardLayout({
             </div>
 
             <div className="flex items-center gap-2 text-xs text-slate-500">
-              <span className="hidden rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 font-medium text-slate-600 sm:inline-block">
+              {datasetStatus && (
+                <button
+                  type="button"
+                  onClick={() => handleSelectPage('data-upload')}
+                  className={`hidden items-center gap-1.5 rounded-md border px-2.5 py-1 font-medium transition sm:inline-flex ${
+                    datasetStatus.is_sample
+                      ? 'border-slate-200 bg-slate-50 text-slate-600 hover:border-blue-300'
+                      : 'border-blue-200 bg-blue-50 text-blue-700 hover:bg-blue-100'
+                  }`}
+                >
+                  <span
+                    className={`h-1.5 w-1.5 rounded-full ${
+                      datasetStatus.is_sample ? 'bg-emerald-500' : 'bg-blue-600'
+                    }`}
+                  />
+                  {datasetStatus.active_dataset_name}
+                </button>
+              )}
+              <span className="hidden rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 font-medium text-slate-600 md:inline-block">
                 v{health?.api_version || '1.0.0'}
               </span>
             </div>

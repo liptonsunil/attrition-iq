@@ -3,14 +3,19 @@ export const API_BASE_URL = (
 ).replace(/\/+$/, '');
 
 async function request(path, options = {}) {
+  const isFormData =
+    typeof FormData !== 'undefined' && options.body instanceof FormData;
+
+  const headers = {
+    ...(isFormData ? {} : { 'Content-Type': 'application/json' }),
+    ...(options.headers || {}),
+  };
+
   let response;
   try {
     response = await fetch(`${API_BASE_URL}${path}`, {
-      headers: {
-        'Content-Type': 'application/json',
-        ...(options.headers || {}),
-      },
       ...options,
+      headers,
     });
   } catch {
     throw new Error(
@@ -79,5 +84,41 @@ export function simulateRetention(payload) {
   return request('/simulate', {
     method: 'POST',
     body: JSON.stringify(payload),
+  });
+}
+
+export function uploadFile(file) {
+  const formData = new FormData();
+  formData.append('file', file);
+  return request('/upload', {
+    method: 'POST',
+    body: formData,
+  });
+}
+
+export function fetchUploads() {
+  return request('/uploads');
+}
+
+export function deleteUpload(filename) {
+  return request(`/uploads/${encodeURIComponent(filename)}`, {
+    method: 'DELETE',
+  });
+}
+
+export function fetchActiveDataset() {
+  return request('/datasets/active');
+}
+
+export function activateUploadedDataset(filename) {
+  return request('/datasets/activate', {
+    method: 'POST',
+    body: JSON.stringify({ filename }),
+  });
+}
+
+export function resetToSampleDataset() {
+  return request('/datasets/reset', {
+    method: 'POST',
   });
 }

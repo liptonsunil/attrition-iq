@@ -14,9 +14,11 @@
 
 ## 2. Main Features
 
+- **Demo Sign-In Experience**: Clean entry Sign-In gate (`SignInPage.jsx`) supporting any non-empty name/email + password or one-click Demo Sign In, persisted in `localStorage` with sidebar user info and Sign Out.
 - **Overview Dashboard**: Live KPI summary (Overall Attrition Rate, Total Employees, High-Risk Employees, Model ROC-AUC), department-level attrition analytics bar chart, Low/Medium/High risk distribution chart, and holdout model evaluation metrics.
 - **Early Warning Roster**: Risk-ranked, paginated employee table with department filtering, risk category filtering (`Low < 30%`, `Medium 30%–59%`, `High >= 60%`), employee ID/role search, and an interactive detail drawer displaying top model-derived risk drivers via single-feature perturbation.
 - **Retention Simulator**: Real-time scenario modeling engine allowing HR teams to adjust salary increase %, overtime reduction, promotion simulation, and additional remote days, re-scoring modified inputs through the trained Scikit-learn pipeline via `POST /simulate`.
+- **Data Upload & Document Manager**: Drag-and-drop uploader for Excel (`.xlsx`, `.xls`), CSV (`.csv`), Word (`.docx`, `.doc`), PDF (`.pdf`), and general files (`POST /upload`), tabular row/column previews, uploaded files history (`GET /uploads`, `DELETE /uploads/{filename}`), and one-click switching between uploaded HR datasets and the default Sample HR Dataset.
 
 ---
 
@@ -47,14 +49,19 @@ attrition-iq/
 │   │   ├── attrition_model.joblib
 │   │   └── model_metadata.json
 │   ├── schemas/
-│   │   └── employee.py
+│   │   ├── employee.py
+│   │   └── upload.py
 │   ├── services/
 │   │   ├── analytics.py
 │   │   ├── prediction.py
-│   │   └── simulation.py
+│   │   ├── simulation.py
+│   │   └── upload.py
 │   ├── tests/
 │   │   ├── test_api.py
-│   │   └── test_prediction.py
+│   │   ├── test_prediction.py
+│   │   └── test_uploads.py
+│   ├── uploads/
+│   │   └── .gitkeep
 │   ├── .env.example
 │   ├── Dockerfile
 │   ├── main.py
@@ -76,8 +83,10 @@ attrition-iq/
 │   │   ├── layouts/
 │   │   │   └── DashboardLayout.jsx
 │   │   ├── pages/
+│   │   │   ├── DataUploadPage.jsx
 │   │   │   ├── EarlyWarningPage.jsx
 │   │   │   ├── OverviewPage.jsx
+│   │   │   ├── SignInPage.jsx
 │   │   │   └── SimulatorPage.jsx
 │   │   ├── services/
 │   │   │   └── api.js
@@ -220,6 +229,12 @@ npm run build
 | `GET` | `/employees` | Returns risk-sorted employee records with top 3 perturbation-derived drivers. Query params: `department`, `risk_category` (`Low`/`Medium`/`High`), `search`, `page`, `page_size`. |
 | `POST` | `/predict` | Accepts `EmployeeAttributes` JSON and returns `predicted_attrition_probability` (%), `risk_category`, `top_risk_drivers`, `potential_retention_factors`, and model limitation notes. |
 | `POST` | `/simulate` | Accepts `employee_id` (or `employee` attributes) and `interventions` (`salary_increase_pct`, `overtime_reduced`, `promotion`, `remote_days_added`), re-scores modified attributes via the trained model, and returns baseline vs. simulated probabilities and deltas. |
+| `POST` | `/upload` | Accepts multipart file upload (`UploadFile`), saves safely to `backend/uploads/`, and returns file metadata plus tabular row/column preview for CSV/Excel files. |
+| `GET` | `/uploads` | Lists uploaded files stored in `backend/uploads/`. |
+| `DELETE` | `/uploads/{filename}` | Removes an uploaded file from `backend/uploads/` and reverts to the sample dataset if that file was active. |
+| `GET` | `/datasets/active` | Returns active dataset status (defaults to `Sample HR Dataset`). |
+| `POST` | `/datasets/activate` | Activates an uploaded HR-compatible CSV/Excel file across dashboard views without modifying `hr_attrition.csv`. |
+| `POST` | `/datasets/reset` | Switches active dataset back to the default `Sample HR Dataset` (`backend/data/hr_attrition.csv`). |
 
 ---
 

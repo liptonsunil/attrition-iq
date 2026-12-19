@@ -17,7 +17,9 @@ from schemas.employee import (
     MetricsResponse,
     RiskDistributionItem,
 )
-from services.prediction import DATA_PATH, PredictionService
+from schemas.upload import DatasetStatusResponse
+from services.prediction import DATA_PATH, MODEL_FEATURES, PredictionService
+from services.upload import CORE_HR_COLUMNS, read_tabular_dataframe
 
 DEPARTMENTS = [
     "Engineering",
@@ -39,21 +41,66 @@ class AnalyticsService:
         self.scored_df: Optional[pd.DataFrame] = None
         self.risk_drivers_cache: dict[str, list] = {}
         self.retention_factors_cache: dict[str, list] = {}
+        self.active_dataset_name: str = "Sample HR Dataset"
+        self.active_is_sample: bool = True
 
-    def load_dataset(self) -> None:
-        if not DATA_PATH.exists():
-            raise FileNotFoundError(
-                f"Dataset not found at '{DATA_PATH}'. Run 'python train_model.py' first."
+    def _score_and_cache(self, df: pd.DataFrame, dataset_name: str, is_sample: bool) -> None:
+        scored = df.copy()
+        scored.columns = [str(c).strip() for c in scored.columns]
+
+        if "employee_id" not in scored.columns:
+            scored["employee_id"] = [f"EMP-{2001 + i}" for i in range(len(scored))]
+
+        # Fill any missing model columns safely using cohort reference defaults
+        ref = self.prediction_service.reference_profile
+        for col in MODEL_FEATURES:
+            if col not in scored.columns:
+                scored[col] = ref.get(col)
+
+        for int_col in [
+            "monthly_income",
+            "work_life_balance",
+            "job_satisfaction",
+            "environment_satisfaction",
+            "distance_from_home",
+            "remote_days_per_week",
+            "training_hours",
+            "manager_rating",
+        ]:
+            scored[int_col] = (
+                pd.to_numeric(scored[int_col], errors="coerce")
+                .fillna(ref.get(int_col, 0))
+                .round()
+                .astype(int)
             )
 
-        df = pd.read_csv(DATA_PATH)
-        probs_pct = self.prediction_service.predict_probabilities_pct(df)
+        for float_col in ["tenure_years", "years_since_last_promotion", "years_in_current_role"]:
+            scored[float_col] = (
+                pd.to_numeric(scored[float_col], errors="coerce")
+                .fillna(ref.get(float_col, 1.0))
+                .astype(float)
+            )
+
+        scored["overtime"] = (
+            scored["overtime"]
+            .astype(str)
+            .str.strip()
+            .apply(lambda v: "Yes" if v.lower() in {"yes", "true", "1"} else "No")
+        )
+
+        probs_pct = self.prediction_service.predict_probabilities_pct(scored)
         risk_cats = [self.prediction_service.classify_risk(float(p)) for p in probs_pct]
 
-        scored = df.copy()
         scored["predicted_attrition_probability"] = probs_pct
         scored["risk_category"] = risk_cats
-        scored["attrition_binary"] = (scored["attrition"] == "Yes").astype(int)
+
+        if "attrition" in scored.columns:
+            scored["attrition_binary"] = (
+                scored["attrition"].astype(str).str.strip().str.lower().isin({"yes", "1", "true"})
+            ).astype(int)
+        else:
+            scored["attrition_binary"] = (probs_pct >= 60.0).astype(int)
+
         scored = scored.sort_values(
             by="predicted_attrition_probability", ascending=False
         ).reset_index(drop=True)
@@ -69,6 +116,45 @@ class AnalyticsService:
             str(scored.iloc[i]["employee_id"]): retention_factors[i] for i in range(len(scored))
         }
         self.scored_df = scored
+        self.active_dataset_name = dataset_name
+        self.active_is_sample = is_sample
+
+    def load_dataset(self) -> None:
+        if not DATA_PATH.exists():
+            raise FileNotFoundError(
+                f"Dataset not found at '{DATA_PATH}'. Run 'python train_model.py' first."
+            )
+        df = pd.read_csv(DATA_PATH)
+        self._score_and_cache(df, dataset_name="Sample HR Dataset", is_sample=True)
+
+    def load_uploaded_dataset(self, file_path: Path, filename: str) -> DatasetStatusResponse:
+        df = read_tabular_dataframe(file_path)
+        df.columns = [str(c).strip().lower() for c in df.columns]
+        missing = sorted(CORE_HR_COLUMNS - set(df.columns))
+        if missing:
+            raise ValueError(
+                f"'{filename}' cannot replace the ML roster because it is missing required HR columns: "
+                f"{', '.join(missing)}."
+            )
+        if len(df) == 0:
+            raise ValueError(f"'{filename}' contains zero rows.")
+
+        self._score_and_cache(df, dataset_name=filename, is_sample=False)
+        return self.get_dataset_status()
+
+    def get_dataset_status(self) -> DatasetStatusResponse:
+        count = int(len(self.scored_df)) if self.scored_df is not None else 0
+        label = (
+            f"Sample HR Dataset — active ({count:,} records)"
+            if self.active_is_sample
+            else f"{self.active_dataset_name} — active ({count:,} records)"
+        )
+        return DatasetStatusResponse(
+            active_dataset_name=self.active_dataset_name,
+            is_sample=self.active_is_sample,
+            row_count=count,
+            source_label=label,
+        )
 
     def get_metrics(self) -> MetricsResponse:
         if self.scored_df is None:
@@ -131,7 +217,7 @@ class AnalyticsService:
             roc_auc=float(selected_metrics.get("roc_auc", 0.0)),
             confusion_matrix=ConfusionMatrixMetric(**cm),
             model_comparison=meta.get("model_comparison", {}),
-            departments=DEPARTMENTS,
+            departments=sorted(df["department"].astype(str).unique().tolist()),
             job_levels=JOB_LEVELS,
             dataset_notice=meta.get(
                 "dataset_notice",

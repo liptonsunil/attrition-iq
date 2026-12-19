@@ -4,6 +4,11 @@ __pycache__/
 .venv/
 venv/
 .env
+.pytest_cache/
+
+# Uploaded user files
+backend/uploads/*
+!backend/uploads/.gitkeep
 
 # Node / Frontend
 node_modules/
